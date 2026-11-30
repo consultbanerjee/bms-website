@@ -8,10 +8,10 @@
   var I18N = {
     en: { media: "Media", home: "Home", about: "About", whos: "Who's Who", kk: "Karya Karini", fed: "Federations", press: "Press", blog: "Blog", videos: "Videos", gallery: "Gallery", dl: "Downloads", contact: "Contact", library: "Library", mail: "Mail", eoffice: "eOffice",
       heroEyebrow: "India's largest trade union", heroH: "Industrialise the Nation. Labourise the Industry. Nationalise the Labour.", heroP: "Bharatiya Mazdoor Sangh — the organised voice of Indian workers since 1955, with federations in every major industry and affiliated unions across the country.",
-      ctaA: "Latest Press Notifications", ctaB: "Know Our Leadership", latest: "Latest Press Notifications", all: "View all →", whosH: "Who's Who — National Office Bearers", kkH: "National Karya Karini — Structure", fedH: "Federations", galH: "From Our Gallery", minH: "With Union Ministers", contactH: "Contact Us", aboutH: "About BMS", blogH: "From the Blog", vidH: "Videos & Reels", quickH: "Quick Links", dirH: "Directories", connH: "Connect with BMS", newsH: "News & Spotlight", search: "Search BMS…" },
+      ctaA: "Latest Press Notifications", ctaB: "Know Our Leadership", latest: "Latest Press Notifications", all: "View all →", whosH: "Who's Who — National Office Bearers", kkH: "National Karya Karini", fedH: "Federations", galH: "From Our Gallery", minH: "With Union Ministers", contactH: "Contact Us", aboutH: "About BMS", blogH: "From the Blog", vidH: "Videos & Reels", quickH: "Quick Links", dirH: "Directories", connH: "Connect with BMS", newsH: "News & Spotlight", search: "Search BMS…" },
     hi: { media: "मीडिया", home: "मुख्य पृष्ठ", about: "परिचय", whos: "हू'ज़ हू", kk: "राष्ट्रीय कार्यकारिणी", fed: "महासंघ", press: "प्रेस", blog: "ब्लॉग", videos: "वीडियो", gallery: "गैलरी", dl: "डाउनलोड", contact: "संपर्क", library: "पुस्तकालय", mail: "मेल", eoffice: "ई-ऑफिस",
       heroEyebrow: "भारत का सबसे बड़ा श्रमिक संगठन", heroH: "राष्ट्र का औद्योगीकरण। उद्योगों का श्रमिकीकरण। श्रमिकों का राष्ट्रीयकरण।", heroP: "भारतीय मज़दूर संघ — 1955 से भारतीय श्रमिकों की संगठित आवाज़; प्रत्येक प्रमुख उद्योग में महासंघ और देशभर में सम्बद्ध यूनियनें।",
-      ctaA: "ताज़ा प्रेस विज्ञप्तियाँ", ctaB: "हमारा नेतृत्व", latest: "ताज़ा प्रेस विज्ञप्तियाँ", all: "सभी देखें →", whosH: "हू'ज़ हू — राष्ट्रीय पदाधिकारी", kkH: "राष्ट्रीय कार्यकारिणी — संरचना", fedH: "महासंघ", galH: "हमारी गैलरी", minH: "केंद्रीय मंत्रियों के साथ", contactH: "संपर्क करें", aboutH: "भारतीय मज़दूर संघ के बारे में", blogH: "ब्लॉग से", vidH: "वीडियो एवं रील्स", quickH: "त्वरित लिंक", dirH: "निर्देशिकाएँ", connH: "हमसे जुड़ें", newsH: "समाचार एवं विशेष", search: "खोजें…" }
+      ctaA: "ताज़ा प्रेस विज्ञप्तियाँ", ctaB: "हमारा नेतृत्व", latest: "ताज़ा प्रेस विज्ञप्तियाँ", all: "सभी देखें →", whosH: "हू'ज़ हू — राष्ट्रीय पदाधिकारी", kkH: "राष्ट्रीय कार्यकारिणी", fedH: "महासंघ", galH: "हमारी गैलरी", minH: "केंद्रीय मंत्रियों के साथ", contactH: "संपर्क करें", aboutH: "भारतीय मज़दूर संघ के बारे में", blogH: "ब्लॉग से", vidH: "वीडियो एवं रील्स", quickH: "त्वरित लिंक", dirH: "निर्देशिकाएँ", connH: "हमसे जुड़ें", newsH: "समाचार एवं विशेष", search: "खोजें…" }
   };
   var LANGS = [["en","English"],["hi","हिन्दी"],["bn","বাংলা"],["mr","मराठी"],["gu","ગુજરાતી"],["ta","தமிழ்"],["te","తెలుగు"],["kn","ಕನ್ನಡ"],["ml","മലയാളം"],["or","ଓଡ଼ିଆ"],["pa","ਪੰਜਾਬੀ"],["as","অসমীয়া"],["ur","اردو"],["ne","नेपाली"], ["sd","سنڌي"], ["sa","संस्कृतम्"], ["kok","कोंकणी"], ["doi","डोगरी"], ["mai","मैथिली"], ["mni-Mtei","ꯃꯤꯇꯩꯂꯣꯟ"], ["sat","ᱥᱟᱱᱛᱟᱲᱤ"], ["ar","العربية"], ["zh-CN","简体中文"], ["zh-TW","繁體中文"], ["es","Español"], ["fr","Français"], ["de","Deutsch"], ["pt","Português"], ["ru","Русский"], ["ja","日本語"], ["ko","한국어"], ["id","Bahasa Indonesia"], ["ms","Bahasa Melayu"], ["th","ไทย"], ["vi","Tiếng Việt"], ["tr","Türkçe"], ["fa","فارسی"], ["he","עברית"], ["it","Italiano"], ["nl","Nederlands"], ["pl","Polski"], ["uk","Українська"], ["ro","Română"], ["el","Ελληνικά"], ["cs","Čeština"], ["sv","Svenska"], ["da","Dansk"], ["fi","Suomi"], ["no","Norsk"], ["hu","Magyar"], ["bg","Български"], ["sr","Српски"], ["hr","Hrvatski"], ["sk","Slovenčina"], ["sl","Slovenščina"], ["lt","Lietuvių"], ["lv","Latviešu"], ["et","Eesti"], ["sq","Shqip"], ["mk","Македонски"], ["be","Беларуская"], ["ka","ქართული"], ["hy","Հայերեն"], ["az","Azərbaycan"], ["kk","Қазақ"], ["uz","Oʻzbek"], ["ky","Кыргызча"], ["tg","Тоҷикӣ"], ["tk","Türkmen"], ["mn","Монгол"], ["ps","پښتو"], ["ku","Kurdî"], ["si","සිංහල"], ["my","မြန်မာ"], ["km","ខ្មែរ"], ["lo","ລາວ"], ["tl","Filipino"], ["jw","Basa Jawa"], ["su","Basa Sunda"], ["ceb","Cebuano"], ["sw","Kiswahili"], ["am","አማርኛ"], ["ha","Hausa"], ["yo","Yorùbá"], ["ig","Igbo"], ["zu","isiZulu"], ["xh","isiXhosa"], ["af","Afrikaans"], ["so","Soomaali"], ["mg","Malagasy"], ["rw","Kinyarwanda"], ["sn","chiShona"], ["st","Sesotho"], ["ny","Chichewa"], ["ln","Lingála"], ["om","Oromoo"], ["ti","ትግርኛ"], ["ca","Català"], ["eu","Euskara"], ["gl","Galego"], ["cy","Cymraeg"], ["ga","Gaeilge"], ["gd","Gàidhlig"], ["is","Íslenska"], ["mt","Malti"], ["lb","Lëtzebuergesch"], ["fy","Frysk"], ["eo","Esperanto"], ["la","Latina"], ["ht","Kreyòl ayisyen"], ["haw","ʻŌlelo Hawaiʻi"], ["mi","Māori"], ["sm","Gagana Samoa"], ["yi","ייִדיש"], ["ug","ئۇيغۇرچە"], ["bho","भोजपुरी"], ["gom","कोंकणी"], ["ckb","کوردیی ناوەندی"], ["dv","ދިވެހި"], ["qu","Runasimi"], ["gn","Avañe'ẽ"]];
   var cur = "en"; try { cur = localStorage.getItem("bms-lang") || "en"; } catch (e) {}
@@ -176,7 +176,7 @@
     return (items || []).filter(function (b) { return b.date < d || (b.date === d && tm >= (b.time || "00:00")); });
   }
   function blogCard(b) {
-    return '<article class="card"><a class="im" href="blog.html#' + esc(b.slug) + '">' + (b.cover ? '<img loading="lazy" src="' + esc(b.cover) + '" alt="" onerror="this.remove()">' : '<div class="ph-b">✍</div>') + '</a><div class="bd"><time>' + fmtDate(b.date, false) + (b.category ? " · " + esc(b.category) : "") + '</time><h3><a href="blog.html#' + esc(b.slug) + '">' + esc(b.title) + "</a></h3><p>" + esc(b.summary || "") + '</p><span class="src">By ' + esc(b.author || "BMS") + "</span></div></article>";
+    return '<article class="card"><a class="im" href="blog.html#' + esc(b.slug) + '">' + ('<img loading="lazy" src="' + esc(b.cover || blogArt(b)) + '" alt="" onerror="this.onerror=null;this.src=\'assets/img/blog-general.svg\'">') + '</a><div class="bd"><time>' + fmtDate(b.date, false) + (b.category ? " · " + esc(b.category) : "") + '</time><h3><a href="blog.html#' + esc(b.slug) + '">' + esc(b.title) + "</a></h3><p>" + esc(b.summary || "") + '</p><span class="src">By ' + esc(b.author || "BMS") + "</span></div></article>";
   }
   function vidCard(v, i) {
     return '<button class="card vid' + (v.type === "reel" ? " reel" : "") + '" data-i="' + i + '" aria-label="Play ' + esc(v.title) + '"><span class="im">' + (v.thumb ? '<img loading="lazy" src="' + esc(v.thumb) + '" alt="" onerror="this.remove()">' : "") + '<b class="play">▶</b>' + (v.type === "reel" ? '<em class="rl">REEL</em>' : "") + '</span><span class="bd"><time>' + (v.date ? fmtDate(v.date, false) : (v.source === "facebook" ? "Facebook" : "YouTube")) + "</time><h3>" + esc(v.title) + "</h3></span></button>";
@@ -328,6 +328,11 @@
     };
   }
 
+  function blogArt(b) {
+    var c = String(b.category || "").toLowerCase(), m = [["law|social security|safety", "law"], ["government|institution|announce", "gov"], ["federation|organisation|history|year in review", "fed"], ["philosoph|thengadi|guide", "phil"], ["scheme|unorganised|gig|employment|industry|labour", "workers"], ["ilo|international", "world"]];
+    for (var i = 0; i < m.length; i++) if (new RegExp(m[i][0]).test(c)) return "assets/img/blog-" + m[i][1] + ".svg";
+    return "assets/img/blog-general.svg";
+  }
   function ea(s) { return String(s == null ? "" : s).replace(/&/g, "&amp;").replace(/"/g, "&quot;").replace(/</g, "&lt;").replace(/>/g, "&gt;"); }
   function adminInit() {
     var site = data.site || {}, panel = $("#apanel"), cache = {}, GROUPS = ["President", "Vice Presidents", "General Secretary", "Secretaries", "Finance Secretary", "Organising Secretary", "Office Secretary", "Karyalay Pramukh"];
@@ -480,9 +485,23 @@
       var SL = ["Tyag, Tapasya aur Balidan", "Workers Unite the World", "Bharat Mata Ki Jai"], si = 0; $("#slogan").textContent = SL[0];
       setInterval(function () { si = (si + 1) % SL.length; $("#slogan").textContent = SL[si]; }, 4000);
       var people = (data.leaders || {}).people || [];
-      var top = [], ord = ["President", "Vice Presidents", "General Secretary"];
-      ord.forEach(function (g) { people.forEach(function (p) { if (p.group === g) top.push(p); }); });
-      $("#whoGrid").innerHTML = top.map(function (p) { return personCard(p, p.group === "President" || p.group === "General Secretary"); }).join("");
+      var rows = [[], [], []], wg = $("#whoGrid");
+      people.forEach(function (p) {
+        if (p.group === "President" || p.group === "General Secretary" || p.group === "Finance Secretary" || (p.group === "Organising Secretary" && !/deputy/i.test(p.role || ""))) rows[0].push(p);
+        else if (p.group === "Vice Presidents") rows[1].push(p);
+        else if (p.group === "Secretaries") rows[2].push(p);
+      });
+      var rk = { "President": 0, "General Secretary": 1, "Organising Secretary": 2, "Finance Secretary": 3 };
+      rows[0].sort(function (x, y) { return rk[x.group] - rk[y.group]; });
+      wg.className = "whorows";
+      wg.innerHTML = rows.map(function (r) { return r.length ? '<div class="wr"><button type="button" class="wb wl" aria-label="Scroll left">❮</button><div class="wrow">' + r.map(function (p) { return personCard(p, p.group === "President" || p.group === "General Secretary"); }).join("") + '</div><button type="button" class="wb wn" aria-label="Scroll right">❯</button></div>' : ""; }).join("");
+      Array.prototype.forEach.call(wg.querySelectorAll(".wr"), function (w) {
+        var rw = w.querySelector(".wrow"), l = w.querySelector(".wl"), n = w.querySelector(".wn");
+        function upd() { var m = rw.scrollWidth - rw.clientWidth; l.style.display = rw.scrollLeft > 4 ? "" : "none"; n.style.display = (m > 4 && rw.scrollLeft < m - 4) ? "" : "none"; }
+        l.onclick = function () { rw.scrollBy({ left: -rw.clientWidth * 0.8, behavior: "smooth" }); };
+        n.onclick = function () { rw.scrollBy({ left: rw.clientWidth * 0.8, behavior: "smooth" }); };
+        rw.addEventListener("scroll", upd); window.addEventListener("resize", upd); setTimeout(upd, 50); setTimeout(upd, 600);
+      });
       var st = (data.structure || {}).tiers || [];
       $("#kkChips").innerHTML = st.map(function (s) { return '<span class="chip">' + esc(s.title) + ' <b>' + s.count + "</b></span>"; }).join("");
       $("#fedChips").innerHTML = feds.slice(0, 14).map(function (f) { return '<a class="chip n" href="federation.html?id=' + f.no + '">' + esc(f.name) + "</a>"; }).join("") + '<a class="chip" href="federations.html">+ ' + Math.max(0, feds.length - 14) + " more</a>";
