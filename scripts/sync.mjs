@@ -275,7 +275,8 @@ const nts = await readJson("notices.json", { items: [] });
 await notices(nts);
 await writeJson("notices.json", nts);
 const byDate = (a, b) => (a.date < b.date ? 1 : -1);
-for (const g of gallery.items) g.ministers = isMinisterial(g.caption);
+const FOR_RE = /\bILO\b|international labour|ITUC|ambassador|embassy|foreign|BRICS|director[- ]general|\bIOE\b|OECD|delegates? from|दूतावास|राजदूत/i;
+for (const g of gallery.items) { g.ministers = isMinisterial(g.caption); g.cat = FOR_RE.test(g.caption || "") ? "foreign" : STATE_RE.test(g.caption || "") && !/union|central|केंद्र/i.test(g.caption || "") && MIN_RE.test(g.caption || "") ? "state" : g.ministers ? "union" : ""; }
 gallery.items = gallery.items.sort(byDate).slice(0, MAX_GALLERY); gallery.updated = new Date().toISOString().slice(0, 10);
 press.items = press.items.sort(byDate).slice(0, MAX_PRESS); press.updated = gallery.updated;
 await writeJson("gallery.json", gallery); await writeJson("press.json", press); await writeJson("leaders.json", leaders);
