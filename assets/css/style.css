@@ -17,3 +17,7 @@ body[data-page=home] .whorows{display:block;overflow:visible;margin:0;padding:0}
 footer.site .cols{display:block;text-align:center}footer.site .fone p{margin:6px 0 0}footer.site .fone a{white-space:nowrap}
 @media(max-width:900px){footer.site .fone a{white-space:normal}}
 .soc .xx:hover,.soc .ap:hover{color:#000}
+.slog{font-weight:700;letter-spacing:.3px}
+@keyframes slogc{0%{color:#fff}20%{color:#FFE24A}40%{color:#fff}60%{color:#9CFFB0}80%{color:#FFD0E6}100%{color:#fff}}
+.slog,#slogan{animation:slogc 4s linear infinite;text-shadow:0 0 12px rgba(255,255,255,.35)}
+@media(prefers-reduced-motion:reduce){.slog,#slogan{animation:none}}
