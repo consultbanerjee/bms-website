@@ -15,6 +15,7 @@
   };
   var LANGS = [["en","English"],["hi","हिन्दी"],["bn","বাংলা"],["mr","मराठी"],["gu","ગુજરાતી"],["ta","தமிழ்"],["te","తెలుగు"],["kn","ಕನ್ನಡ"],["ml","മലയാളം"],["or","ଓଡ଼ିଆ"],["pa","ਪੰਜਾਬੀ"],["as","অসমীয়া"],["ur","اردو"],["ne","नेपाली"], ["sd","سنڌي"], ["sa","संस्कृतम्"], ["kok","कोंकणी"], ["doi","डोगरी"], ["mai","मैथिली"], ["mni-Mtei","ꯃꯤꯇꯩꯂꯣꯟ"], ["sat","ᱥᱟᱱᱛᱟᱲᱤ"], ["ar","العربية"], ["zh-CN","简体中文"], ["zh-TW","繁體中文"], ["es","Español"], ["fr","Français"], ["de","Deutsch"], ["pt","Português"], ["ru","Русский"], ["ja","日本語"], ["ko","한국어"], ["id","Bahasa Indonesia"], ["ms","Bahasa Melayu"], ["th","ไทย"], ["vi","Tiếng Việt"], ["tr","Türkçe"], ["fa","فارسی"], ["he","עברית"], ["it","Italiano"], ["nl","Nederlands"], ["pl","Polski"], ["uk","Українська"], ["ro","Română"], ["el","Ελληνικά"], ["cs","Čeština"], ["sv","Svenska"], ["da","Dansk"], ["fi","Suomi"], ["no","Norsk"], ["hu","Magyar"], ["bg","Български"], ["sr","Српски"], ["hr","Hrvatski"], ["sk","Slovenčina"], ["sl","Slovenščina"], ["lt","Lietuvių"], ["lv","Latviešu"], ["et","Eesti"], ["sq","Shqip"], ["mk","Македонски"], ["be","Беларуская"], ["ka","ქართული"], ["hy","Հայերեն"], ["az","Azərbaycan"], ["kk","Қазақ"], ["uz","Oʻzbek"], ["ky","Кыргызча"], ["tg","Тоҷикӣ"], ["tk","Türkmen"], ["mn","Монгол"], ["ps","پښتو"], ["ku","Kurdî"], ["si","සිංහල"], ["my","မြန်မာ"], ["km","ខ្មែរ"], ["lo","ລາວ"], ["tl","Filipino"], ["jw","Basa Jawa"], ["su","Basa Sunda"], ["ceb","Cebuano"], ["sw","Kiswahili"], ["am","አማርኛ"], ["ha","Hausa"], ["yo","Yorùbá"], ["ig","Igbo"], ["zu","isiZulu"], ["xh","isiXhosa"], ["af","Afrikaans"], ["so","Soomaali"], ["mg","Malagasy"], ["rw","Kinyarwanda"], ["sn","chiShona"], ["st","Sesotho"], ["ny","Chichewa"], ["ln","Lingála"], ["om","Oromoo"], ["ti","ትግርኛ"], ["ca","Català"], ["eu","Euskara"], ["gl","Galego"], ["cy","Cymraeg"], ["ga","Gaeilge"], ["gd","Gàidhlig"], ["is","Íslenska"], ["mt","Malti"], ["lb","Lëtzebuergesch"], ["fy","Frysk"], ["eo","Esperanto"], ["la","Latina"], ["ht","Kreyòl ayisyen"], ["haw","ʻŌlelo Hawaiʻi"], ["mi","Māori"], ["sm","Gagana Samoa"], ["yi","ייִדיש"], ["ug","ئۇيغۇرچە"], ["bho","भोजपुरी"], ["gom","कोंकणी"], ["ckb","کوردیی ناوەندی"], ["dv","ދިވެހި"], ["qu","Runasimi"], ["gn","Avañe'ẽ"]];
   var cur = "en"; try { cur = localStorage.getItem("bms-lang") || "en"; } catch (e) {}
+  var curLang = cur;
   var lang = cur === "hi" ? "hi" : "en"; // built-in UI strings exist for en/hi; everything else uses Google Translate
   function cookieDomains() { var h = location.hostname, parts = h.split("."), out = ["", h, "." + h]; if (parts.length > 2) { var root = parts.slice(-2).join("."); out.push(root, "." + root); } else { out.push("." + h, "www." + h); } return out; }
   function writeCk(v, exp) { cookieDomains().forEach(function (d) { document.cookie = "googtrans=" + v + "; path=/" + (d ? "; domain=" + d : "") + (exp ? "; expires=Thu, 01 Jan 1970 00:00:00 GMT; max-age=0" : ""); }); }
@@ -81,7 +82,7 @@
     var dn = null; try { dn = new Intl.DisplayNames(["en"], { type: "language" }); } catch (e) {}
     function langLabel(l) { var en = ""; try { en = dn ? dn.of(l[0]) : ""; } catch (e) {} return l[1] + (en && en !== l[1] && en !== l[0] ? " \u2014 " + en : ""); }
     var LL = LANGS.map(function (l) { return { c: l[0], t: langLabel(l) }; });
-    var curLabel = (LL.filter(function (x) { return x.c === cur; })[0] || LL[0]).t;
+    var curLabel = (LL.filter(function (x) { return x.c === curLang; })[0] || LL[0]).t;
     var langOpts = LL.map(function (x) { return '<option value="' + esc(x.t) + '"></option>'; }).join("");
     $("#hdr").innerHTML =
       '<div class="topbar"><div class="wrap"><a href="#main" class="skiplink">Skip to main content</a><span class="l"></span><span class="r">' +
@@ -94,7 +95,7 @@
       '<div class="trend"><b>Trending:</b> <a href="press.html">Press notifications</a><a href="whos-who.html">Who\'s Who</a><a href="federations.html">Federations</a><a href="https://www.bms.org.in/labour-codes/" rel="noopener">Labour Codes</a><a href="gallery.html">Gallery</a></div></div></div>';
     (function () {
       var inp = $("#langSel");
-      function pick() { var v = inp.value.trim().toLowerCase(); if (!v) return false; var m = LL.filter(function (x) { return x.t.toLowerCase() === v; })[0] || LL.filter(function (x) { return x.t.toLowerCase().indexOf(v) === 0 || x.t.toLowerCase().split(/[ \u2014-]+/).indexOf(v) > -1 || x.c.toLowerCase() === v; })[0]; if (!m) return false; inp.value = m.t; if (m.c !== cur) chooseLang(m.c); else inp.blur(); return true; }
+      function pick() { var v = inp.value.trim().toLowerCase(); if (!v) return false; var m = LL.filter(function (x) { return x.t.toLowerCase() === v; })[0] || LL.filter(function (x) { return x.t.toLowerCase().indexOf(v) === 0 || x.t.toLowerCase().split(/[ \u2014-]+/).indexOf(v) > -1 || x.c.toLowerCase() === v; })[0]; if (!m) return false; inp.value = m.t; if (m.c !== curLang) chooseLang(m.c); else inp.blur(); return true; }
       inp.addEventListener("focus", function () { inp.select(); });
       inp.addEventListener("change", pick);
       inp.addEventListener("keydown", function (e) { if (e.key === "Enter") { e.preventDefault(); pick(); } });
@@ -405,6 +406,19 @@
         $("#rf").onchange = loadSel; loadSel();
         $("#asave").onclick = function () { var o; try { o = JSON.parse($("#rt").value); } catch (e) { say("Not valid JSON: " + e.message, 1); return; } say("Saving…"); saveFile($("#rf").value, o, "Admin: update " + $("#rf").value).catch(fail); };
       },
+      log: function () {
+        panel.innerHTML = '<p class="note">Automatic updates run every day at 10:00 pm IST (GitHub Actions) - nothing needs to be done by hand. Latest runs first.</p><div id="lgbox">Loading…</div>';
+        function dt(s) { try { return new Date(s).toLocaleString("en-IN", { timeZone: "Asia/Kolkata", day: "2-digit", month: "short", year: "numeric", hour: "2-digit", minute: "2-digit" }); } catch (e) { return s; } }
+        var x = new XMLHttpRequest(); x.open("GET", "data/updatelog.json?x=" + Date.now()); x.onload = function () {
+          var j; try { j = JSON.parse(x.responseText); } catch (e) { $("#lgbox").innerHTML = "<p>No automatic run has been logged yet. The first entry appears after the next 10:00 pm update.</p>"; return; }
+          $("#lgbox").innerHTML = (j.runs || []).map(function (r) {
+            var a = r.added || {}, t = r.totals || {};
+            return '<div class="arow" style="margin:0 0 10px"><b>' + ea(dt(r.at)) + '</b> &nbsp;' + (r.ok ? "✅ Completed" : "⚠ Completed with notes") + '<br>New: ' + (a.press || 0) + ' press, ' + (a.photos || 0) + ' photos, ' + (a.videos || 0) + ' videos, ' + (a.notices || 0) + ' notices · Home slider: ' + (t.slides || 0) + ' of 25 slides · Totals: ' + (t.press || 0) + ' press, ' + (t.photos || 0) + ' photos' +
+              ((r["new"] || []).length ? "<ul>" + r["new"].map(function (n) { return "<li>" + ea(n) + "</li>"; }).join("") + "</ul>" : "") +
+              ((r.problems || []).length ? '<div style="color:#b3261e">' + r.problems.map(ea).join("<br>") + "</div>" : "") + "</div>";
+          }).join("") || "<p>No runs logged yet.</p>";
+        }; x.onerror = function () { $("#lgbox").textContent = "Could not load the log."; }; x.send();
+      },
       blog: function () { panel.innerHTML = '<p>Posts are written, photographed and published from the <a class="btn sm" href="write.html">Write a Blog</a> page. A new article is also published automatically every Sunday at 7:00 am.</p>'; }
     };
     var bar = $("#atabs");
@@ -440,7 +454,10 @@
     home: function () {
       var press = sorted((data.press || {}).items), f = press[0];
       $("#ticker").innerHTML = press.slice(0, 8).map(function (p) { return '<a href="' + esc(p.url) + '" rel="noopener">' + esc(p.title) + "</a>"; }).join("");
-      var hs = press.filter(function (x) { return x.image; }).slice(0, 8); if (!hs.length) hs = press.slice(0, 8);
+      var loc = function (u) { return u && !/^https?:/i.test(u); }, seen = {}, hs = [];
+      press.filter(function (x) { return loc(x.image); }).concat(sorted((data.gallery || {}).items).filter(function (g) { return loc(g.src); }).map(function (g) { return { url: g.link || "gallery.html", image: g.src, date: g.date, approx: g.approx, title: g.caption || "BMS", summary: "" }; })).forEach(function (x) { if (hs.length < 25 && x.image && !seen[x.image]) { seen[x.image] = 1; hs.push(x); } });
+      hs.sort(function (a, b) { return String(b.date).localeCompare(String(a.date)); });
+      if (!hs.length) hs = press.slice(0, 25);
       if (hs.length) {
         var hc = $("#heroCard");
         gallery(hc, hs.map(function (x, k) { return '<a class="gsl" href="' + esc(x.url) + '" rel="noopener">' + (x.image ? '<img ' + (k ? 'loading="lazy" ' : 'fetchpriority="high" ') + 'decoding="async" src="' + esc(x.image) + '" alt="" referrerpolicy="no-referrer" onerror="this.parentNode.classList.add(\'noimg\');this.remove()">' : "") + '<span class="gcap"><small>Latest · ' + fmtDate(x.date, x.approx) + "</small><b>" + esc(x.title) + "</b></span></a>"; }), 5000);
@@ -477,7 +494,7 @@
         $("#nbDates").innerHTML = '<p class="chk">Checked daily at 00:00 IST · next check ' + ntNext() + ' IST</p><a class="btn sm" href="notices.html">All notices →</a>';
       }
       var ib = $("#insp");
-      if (ib) ib.innerHTML = ((data.site || {}).inspirations || []).map(function (p, i) { return '<figure class="ins"><div class="frame"><img src="' + esc(p.img) + '" alt="' + esc(p.name) + '" loading="lazy" onerror="this.remove()"><span class="fb" aria-hidden="true">' + ["🔨", "🇮🇳", "<img src=assets/brand/emblem-96.webp alt=>"][i % 3] + '</span></div><figcaption><b class="notranslate" translate="no">' + esc(p.name_hi) + "</b><span>" + esc(p.name) + "</span><small>" + esc(p.note) + "</small></figcaption></figure>"; }).join("");
+      if (ib) ib.innerHTML = ((data.site || {}).inspirations || []).map(function (p, i) { return '<figure class="ins"><div class="frame"><img src="' + esc(p.img) + '" alt="' + esc(p.name) + '" loading="lazy" onerror="this.parentNode.classList.add(\'noimg\');this.remove()"><span class="fb" aria-hidden="true">' + ["🔨", "🇮🇳", "<img src=assets/brand/emblem-96.webp alt=>"][i % 3] + '</span></div><figcaption><b class="notranslate" translate="no">' + esc(p.name_hi) + "</b><span>" + esc(p.name) + "</span><small>" + esc(p.note) + "</small></figcaption></figure>"; }).join("");
       load(["thengadi"]).then(function () {
       var th = data.thengadi, tb = $("#thBox");
       if (tb && th && th.stories) {
