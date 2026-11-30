@@ -16,14 +16,31 @@
   var LANGS = [["en","English"],["hi","हिन्दी"],["bn","বাংলা"],["mr","मराठी"],["gu","ગુજરાતી"],["ta","தமிழ்"],["te","తెలుగు"],["kn","ಕನ್ನಡ"],["ml","മലയാളം"],["or","ଓଡ଼ିଆ"],["pa","ਪੰਜਾਬੀ"],["as","অসমীয়া"],["ur","اردو"],["ne","नेपाली"]];
   var cur = "en"; try { cur = localStorage.getItem("bms-lang") || "en"; } catch (e) {}
   var lang = cur === "hi" ? "hi" : "en"; // built-in UI strings exist for en/hi; everything else uses Google Translate
-  function setCookie(v) { var h = location.hostname, d = "; path=/"; document.cookie = "googtrans=" + v + d; document.cookie = "googtrans=" + v + d + "; domain=" + h; }
+  function cookieDomains() { var h = location.hostname, parts = h.split("."), out = ["", h, "." + h]; if (parts.length > 2) { var root = parts.slice(-2).join("."); out.push(root, "." + root); } else { out.push("." + h, "www." + h); } return out; }
+  function writeCk(v, exp) { cookieDomains().forEach(function (d) { document.cookie = "googtrans=" + v + "; path=/" + (d ? "; domain=" + d : "") + (exp ? "; expires=Thu, 01 Jan 1970 00:00:00 GMT; max-age=0" : ""); }); }
+  function clearTranslate() { writeCk("/en/en", true); writeCk("/auto/en", true); writeCk("", true); }
+  function setTranslate(code) { writeCk("/en/" + code, false); }
+  function hasTranslateCookie() { return /(?:^|;\s*)googtrans=/.test(document.cookie); }
   function applyTranslate() {
-    if (cur === "en") { setCookie("/en/en; expires=Thu, 01 Jan 1970 00:00:00 GMT"); return; }
-    setCookie("/en/" + cur);
+    if (cur === "en") {
+      // English is the default: wipe every trace of an old translation; reload once if a stale cookie was found
+      var stale = hasTranslateCookie(); clearTranslate();
+      var b = document.body; if (b) { b.style.top = ""; b.classList.remove("translated-ltr", "translated-rtl"); }
+      document.documentElement.classList.remove("translated-ltr", "translated-rtl"); document.documentElement.lang = "en";
+      if (stale && !hasTranslateCookie() && !sessionStorage.getItem("bms-rl")) { try { sessionStorage.setItem("bms-rl", "1"); } catch (e) {} location.reload(); }
+      else { try { sessionStorage.removeItem("bms-rl"); } catch (e) {} }
+      return;
+    }
+    setTranslate(cur);
+    if (!$("#gt")) { var g = document.createElement("div"); g.id = "gt"; g.className = "notranslate"; g.style.display = "none"; document.body.appendChild(g); }
     window.gtInit = function () { new google.translate.TranslateElement({ pageLanguage: "en", autoDisplay: false, includedLanguages: LANGS.map(function (l) { return l[0]; }).filter(function (c) { return c !== "en"; }).join(",") }, "gt"); };
     var s = document.createElement("script"); s.src = "https://translate.google.com/translate_a/element.js?cb=gtInit"; s.async = true; document.head.appendChild(s);
   }
-  function chooseLang(code) { try { localStorage.setItem("bms-lang", code); } catch (e) {} if (code === "en") setCookie("/en/en; expires=Thu, 01 Jan 1970 00:00:00 GMT"); else setCookie("/en/" + code); location.reload(); }
+  function chooseLang(code) {
+    try { localStorage.setItem("bms-lang", code); sessionStorage.removeItem("bms-rl"); } catch (e) {}
+    if (code === "en") clearTranslate(); else setTranslate(code);
+    var u = location.pathname + location.search; location.replace(u + (location.hash || "")); location.reload();
+  }
   /* accessibility prefs */
   var fs = 100, hc = false; try { fs = +localStorage.getItem("bms-fs") || 100; hc = localStorage.getItem("bms-hc") === "1"; } catch (e) {}
   function applyA11y() { document.documentElement.style.fontSize = fs + "%"; document.body.classList.toggle("hc", hc); try { localStorage.setItem("bms-fs", fs); localStorage.setItem("bms-hc", hc ? "1" : "0"); } catch (e) {} }
