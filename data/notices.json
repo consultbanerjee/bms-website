@@ -1,9 +1,25 @@
 {
- "updated": "2026-11-29",
- "last_check": "2026-11-29T08:57:51.359Z",
- "checks": 37,
+ "updated": "2026-11-30",
+ "last_check": "2026-11-30T00:36:21.102Z",
+ "checks": 38,
  "note": "Curated by Claude on 15 Nov 2026 from public sources; the daily job adds auto-detected items.",
  "items": [
+  {
+   "id": "amx2jf4y20",
+   "auto": true,
+   "added": "2026-11-30T00:36:18.506Z",
+   "tags": [],
+   "pdf": "",
+   "urgent": false,
+   "date": "2026-11-29",
+   "jurisdiction": "Central",
+   "state": "",
+   "category": "EPFO / ESIC",
+   "title": "EPFO Rules 2026: PF Trusts Can Invest 15% in Equities - 7 Things Employees Should Know",
+   "summary": "Reported by The United Indian. Open the notice for details and confirm in the official Gazette.",
+   "source": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQV0EwZXVSN05kWVZ4aDlVdVUwSmJQYjMtVVpUYU1IRUN4VENvaVV1eEZmY1g3ZE5wZ1gzNTUzcWxHcUlucFo4b0NSYndiWkptZXJfQ2FtNHZYUWVvTGRtRHl5Q2NhZEhfaTUtSFBoUzkzQkROWkZHNzh2ZlNXNU8xdkduNkJ3dk4xSGlETXY4WU15UQ?oc=5",
+   "official": "https://labour.gov.in"
+  },
   {
    "id": "amx0m1aer2",
    "auto": true,
@@ -162,6 +178,22 @@
    "title": "EPFO Revamped ECR: Compliance Guide for Employers on Filing, Payment and Sequential Return Rules",
    "summary": "Reported by TaxCorp AI. Open the notice for details and confirm in the official Gazette.",
    "source": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPRE10TzhFRWNZYTRkb1pPS3c5cVgwYkpWSmtJRlVlYzlYRVZIQ05yQVRQcnNVTEFsVWpiYzFCUGVXMVBGWkZiR0pEQjl4RXBNVFg0RlF2VW10a3RiTUlGVVg4cmEtbUJWRTJNM0hDamRydEQxcDRDdHNkRTlZdG84WHFmR2lwa2s4a0ZaT2J6bWJlNHhLamVvOVo2ZjJmanEyZ0E?oc=5",
+   "official": "https://labour.gov.in"
+  },
+  {
+   "id": "amx2jf65n1",
+   "auto": true,
+   "added": "2026-11-30T00:36:20.075Z",
+   "tags": [],
+   "pdf": "",
+   "urgent": false,
+   "date": "2026-11-28",
+   "jurisdiction": "Central",
+   "state": "",
+   "category": "Codes & Rules",
+   "title": "Chief Labour Commissioner (C) holds meeting with NHAI to strengthen implementation of Labour Codes",
+   "summary": "Reported by ANI News. Open the notice for details and confirm in the official Gazette.",
+   "source": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxOTzg5ckItX3RhU01GMGp1U2p1NEhzQVNnMU5aS3dLZjdtbkE3bzJOMGRGcS1LZ2s3bWNJemRPbnZMbnBWc0FpMktqTFY1bFB6Wmx0bXlLTHJGazY1Qm1XVnVFVVhhcjZBc0tGSnBjeTloMnNHN1dMYzd2bDV2akRWT3FXX1lKRmF0YzRIUHBDaGNVdHYwZGdGMXRmc1J6ZnhDSTBTRU4zaGIyWDc2dUpFRWZMY0c0WEd4QnpnX3Ewd2JYU2g5TkVJUEVmOWNtTC1fa2tCcUUyX05Ya1AzZXgxZGNBb2p5dlByTnRMQ0ctYk1EUQ?oc=5",
    "official": "https://labour.gov.in"
   },
   {
@@ -1275,25 +1307,6 @@
    "curated": true
   },
   {
-   "id": "n003",
-   "date": "2026-11-01",
-   "approx": false,
-   "jurisdiction": "Central",
-   "state": "",
-   "category": "EPFO / ESIC",
-   "title": "EPFO: WhatsApp services and automatic settlement of inoperative accounts",
-   "summary": "From 1 Nov 2026 members can get balance and passbook on WhatsApp; inoperative EPF accounts are settled automatically (PIB release 2331157).",
-   "source": "https://www.corplawupdates.in/updates/epfo-ecr-filing-guide",
-   "official": "https://www.epfindia.gov.in",
-   "pdf": "",
-   "tags": [
-    "EPFO",
-    "Members"
-   ],
-   "urgent": false,
-   "curated": true
-  },
-  {
    "id": "n011",
    "date": "2026-11-01",
    "approx": true,
@@ -1313,22 +1326,22 @@
    "curated": true
   },
   {
-   "id": "n004",
-   "date": "2026-10-13",
+   "id": "n003",
+   "date": "2026-11-01",
    "approx": false,
    "jurisdiction": "Central",
    "state": "",
    "category": "EPFO / ESIC",
-   "title": "EPFO: ECR due date for September 2026 extended to 31 October",
-   "summary": "One-time extension from 15 October. For October 2026 wages the due date is Sunday 15 November 2026; no extension announced.",
+   "title": "EPFO: WhatsApp services and automatic settlement of inoperative accounts",
+   "summary": "From 1 Nov 2026 members can get balance and passbook on WhatsApp; inoperative EPF accounts are settled automatically (PIB release 2331157).",
    "source": "https://www.corplawupdates.in/updates/epfo-ecr-filing-guide",
    "official": "https://www.epfindia.gov.in",
    "pdf": "",
    "tags": [
     "EPFO",
-    "Deadline"
+    "Members"
    ],
-   "urgent": true,
+   "urgent": false,
    "curated": true
   },
   {
@@ -1347,6 +1360,25 @@
     "State rules"
    ],
    "urgent": false,
+   "curated": true
+  },
+  {
+   "id": "n004",
+   "date": "2026-10-13",
+   "approx": false,
+   "jurisdiction": "Central",
+   "state": "",
+   "category": "EPFO / ESIC",
+   "title": "EPFO: ECR due date for September 2026 extended to 31 October",
+   "summary": "One-time extension from 15 October. For October 2026 wages the due date is Sunday 15 November 2026; no extension announced.",
+   "source": "https://www.corplawupdates.in/updates/epfo-ecr-filing-guide",
+   "official": "https://www.epfindia.gov.in",
+   "pdf": "",
+   "tags": [
+    "EPFO",
+    "Deadline"
+   ],
+   "urgent": true,
    "curated": true
   },
   {
