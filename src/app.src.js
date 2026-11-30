@@ -113,9 +113,7 @@
     $("#ftr").innerHTML =
       '<div class="motto"><span>Nationalise the Labour</span><span>·</span><span>Labourise the Industry</span><span>·</span><span>Industrialise the Nation</span></div>' +
       '<footer class="site"><div class="wrap"><div class="cols"><div><h4>Bharatiya Mazdoor Sangh</h4><p><a href="https://www.google.com/maps/search/?api=1&query=' + encodeURIComponent(site.address || "") + '" rel="noopener">' + esc(site.address) + '</a></p><p>Phone ' + esc(site.phone) + " · Fax " + esc(site.fax) + '<br><a class="walink" href="https://wa.me/91' + esc(site.whatsapp) + '" rel="noopener" aria-label="Chat on WhatsApp">WhatsApp ' + esc(site.whatsapp) + ' ' + WA + "</a></p></div>" +
-      '<div><h4>Explore</h4><a href="whos-who.html">Who\'s Who</a><a href="karya-karini.html">Karya Karini</a><a href="federations.html">Federations</a><a href="press.html">Press Notifications</a><a href="blog.html">Blog</a><a href="videos.html">Videos &amp; Reels</a><a href="gallery.html">Gallery</a><a href="notices.html">Notice Board</a><a href="downloads.html">Downloads</a><a href="story.html">Thengadi Ji</a><a href="login.html">Login</a></div>' +
-      '<div><h4>Follow</h4><a href="' + esc(site.facebook) + '" rel="noopener">' + FBI + ' Facebook @BMSkendra</a><a href="' + esc(site.twitter) + '" rel="noopener">X / Twitter</a><a href="' + esc(site.youtube) + '" rel="noopener">' + YTI + ' YouTube @bmskendra23755</a><a href="' + esc(site.app) + '" rel="noopener">Android App</a></div>' +
-      '<div><h4>Useful links</h4><a href="https://www.bms.org.in" rel="noopener">bms.org.in</a><a href="http://tufbrics.org" rel="noopener">tufbrics.org</a><a href="http://ilo.org" rel="noopener">ilo.org</a><a href="http://labour.gov.in" rel="noopener">labour.gov.in</a><a href="https://register.eshram.gov.in/#/user/self" rel="noopener">eShram registration</a></div></div>' +
+      '</div>' +
       '<div class="bot">© ' + d + " Bharatiya Mazdoor Sangh. All rights reserved.<br>Translation disclaimer: pages shown in languages other than English and Hindi are machine-translated by Google Translate and may be inaccurate; the English text is authoritative.</div></div></footer>" +
       '<div class="bar"><a href="index.html"><b>⌂</b>' + t("home") + '</a><a href="press.html"><b>📰</b>Press</a><a href="whos-who.html"><b>👥</b>Who\'s Who</a><a href="tel:' + esc((site.phone || "").replace(/[^0-9+]/g, "")) + '"><b>☎</b>Call</a></div>';
     $("#burger").onclick = function () { var o = $("#nav").classList.toggle("open"); this.classList.toggle("open", o); this.setAttribute("aria-expanded", o); };
@@ -240,7 +238,7 @@
     var up = (nt.deadlines || []).filter(function (x) { return Date.parse(x.end || x.date) + 864e5 > d; }).sort(function (a, b) { return a.date > b.date ? 1 : -1; }).slice(0, 6);
     return "<h3>Important dates</h3><ul>" + (up.map(function (x) { var s = Date.parse(x.date), n = Math.ceil((s - d) / 864e5), when = s <= d && Date.parse(x.end || x.date) + 864e5 > d ? "Ongoing" : n <= 0 ? "Today" : n === 1 ? "Tomorrow" : "in " + n + " days"; return "<li><b>" + esc(fmtDate(x.date, true)) + (x.end ? " – " + esc(fmtDate(x.end, true)) : "") + '</b> <em class="' + (n <= 7 ? "soon" : "") + '">' + when + "</em><span>" + esc(x.label) + "</span></li>"; }).join("") || "<li>No upcoming dates.</li>") + "</ul>";
   }
-  function ntNext() { var n = new Date(Date.now() + 19800000); n.setUTCHours(0, 0, 0, 0); n = new Date(n.getTime() + 864e5 - 19800000); return n.toLocaleString("en-IN", { timeZone: "Asia/Kolkata", day: "numeric", month: "short", hour: "2-digit", minute: "2-digit" }); }
+  function ntNext() { var n = new Date(Date.now() + 19800000), x = new Date(n); x.setUTCHours(22, 0, 0, 0); if (x <= n) x = new Date(x.getTime() + 864e5); return new Date(x.getTime() - 19800000).toLocaleString("en-IN", { timeZone: "Asia/Kolkata", day: "numeric", month: "short", hour: "2-digit", minute: "2-digit" }); }
   var MEMH = "8c6976e5b5410415bde908bd4dee15dfb167a9c873fc4bb8a81f6f2ab448a918";
   function memOn() { try { return sessionStorage.getItem("bms-mem") === "1"; } catch (e) { return false; } }
   function sha(t) { return crypto.subtle.digest("SHA-256", new TextEncoder().encode(t)).then(function (b) { return Array.prototype.map.call(new Uint8Array(b), function (x) { return ("0" + x.toString(16)).slice(-2); }).join(""); }); }
@@ -391,7 +389,7 @@
       min: function () {
         say("Loading…"); Promise.all([getFile("ministers").catch(function () { cache.ministers = { sha: undefined, obj: { hide: [], items: [] } }; return cache.ministers.obj; }), fetch("data/gallery.json", { cache: "no-cache" }).then(function (r) { return r.json(); })]).then(function (r) {
           var M = r[0]; M.hide = M.hide || []; M.items = M.items || []; say("");
-          var auto = ministerList((r[1].items || [])).filter(function (x) { return !x.manual; });
+          var auto = ministerList((r[1].items || []), "union").filter(function (x) { return !x.manual; });
           var allAuto = (r[1].items || []).filter(function (x) { return x.ministers; });
           function draw() {
             panel.innerHTML = '<p class="note">The <b>With Union Ministers</b> section on the home page fills itself from the BMS Facebook page, press releases and YouTube, and never shows the same photo twice. Here you can add your own photographs, or hide an automatic one.</p><h3>Your own entries</h3><div id="mrows">' + M.items.map(function (x, i) { return '<div class="box arow" data-i="' + i + '"><div class="grid g2">' + inp("Title", "title", x.title) + inp("Date", "date", x.date, 'type="date"') + inp("Photo (path or URL)", "image", x.image) + inp("Link (optional)", "url", x.url) + '</div><label>Upload photo<input type="file" accept="image/*" class="mup"></label>' + (x.image ? '<img src="' + ea(x.image) + '" alt="" style="max-height:110px;border-radius:8px" onerror="this.remove()">' : "") + ' <button type="button" class="btn sm ghost dk adel">Remove</button></div>'; }).join("") + '</div><p><button class="btn sm ghost dk" id="aadd" type="button">+ Add photo / news</button></p><h3>Automatic photographs (tick to hide)</h3><div class="grid g3">' + allAuto.map(function (x) { return '<label class="box" style="display:flex;gap:8px;align-items:flex-start"><input type="checkbox" class="hid" data-s="' + ea(x.src) + '"' + (M.hide.indexOf(x.src) > -1 ? " checked" : "") + ' style="width:auto"><span>' + esc((x.caption || "").slice(0, 90)) + "</span></label>"; }).join("") + '</div><p><button class="btn" id="asave" type="button">Save this section</button></p>';
@@ -439,13 +437,16 @@
     kept.sort(function (a, b) { return (b.date || "") < (a.date || "") ? -1 : 1; });
     return kept.slice(0, n);
   }
-  function ministerList(allg) {
+  var FOR_RE = /\bILO\b|international labour|ITUC|ambassador|embassy|foreign|BRICS|director[- ]general|\bIOE\b|OECD|delegates? from|दूतावास|राजदूत/i, STA_RE = /chief minister|state minister|\bcm\b|मुख्यमंत्री|state labour minister/i;
+  function catOf(x) { if (x.cat) return x.cat; var c = String(x.caption || x.title || ""); if (FOR_RE.test(c)) return "foreign"; if (STA_RE.test(c) && !/union|central|केंद्र/i.test(c)) return "state"; return x.ministers ? "union" : ""; }
+  function ministerList(allg, cat) {
+    cat = cat || "union";
     var M = data.ministers || {}, hide = M.hide || [], out = [], kept = [];
     function grp(c) { c = String(c || "").toLowerCase(); return /textile/.test(c) ? "textile" : /education|शिक्षा/.test(c) ? "education" : /labour|श्रम|mandaviya|मांडविया/.test(c) ? "labour" : /finance|वित्त/.test(c) ? "finance" : /health|स्वास्थ्य/.test(c) ? "health" : "other"; }
     function day(d) { return Date.parse(d || "") / 864e5; }
-    var manual = (M.items || []).map(function (x) { return { src: x.image, caption: x.title, date: x.date, url: x.url, manual: 1, ministers: 1 }; });
-    var auto = allg.filter(function (x) { return x.ministers && !x.dup && hide.indexOf(x.src) < 0; });
-    var vids = (((data.videos || {}).items) || []).filter(function (v) { return /minister|मंत्री/i.test(v.title || "") && v.thumb; }).map(function (v) { return { src: v.thumb, caption: v.title, date: v.date, url: v.source === "youtube" || v.ref ? "https://www.youtube.com/watch?v=" + v.ref : v.url, ministers: 1, vid: 1 }; });
+    var manual = (M.items || []).filter(function (x) { return (x.cat || "union") === cat; }).map(function (x) { return { src: x.image, caption: x.title, date: x.date, url: x.url, manual: 1, ministers: 1, cat: cat }; });
+    var auto = allg.filter(function (x) { return catOf(x) === cat && !x.dup && hide.indexOf(x.src) < 0; });
+    var vids = (((data.videos || {}).items) || []).filter(function (v) { return /minister|मंत्री|ILO|ambassador|delegat/i.test(v.title || "") && v.thumb && catOf({ caption: v.title, ministers: 1 }) === cat; }).map(function (v) { return { src: v.thumb, caption: v.title, date: v.date, url: v.source === "youtube" || v.ref ? "https://www.youtube.com/watch?v=" + v.ref : v.url, ministers: 1, vid: 1 }; });
     var pool = manual.concat(auto.filter(function (x) { return /^assets\/gallery/.test(x.src); }), auto.filter(function (x) { return !/^assets\/gallery/.test(x.src); }), vids);
     pool.forEach(function (x) {
       if (!x.src) return;
@@ -473,7 +474,7 @@
       var sp = press[0], rest = press.slice(1, 7);
       if (sp) {
         var ss = press.filter(function (x) { return x.image; }).slice(0, 10).map(function (x) { x.src = x.image; x.caption = x.title; return x; });
-        var mn = ministerList(sorted((data.gallery || {}).items)).slice(0, 8).map(function (m) { return { url: m.url || "gallery.html", image: m.src, src: m.src, date: m.date, title: m.caption, caption: m.caption, summary: "With Union & State Ministers" }; });
+        var mn = ministerList(sorted((data.gallery || {}).items), "union").concat(ministerList(sorted((data.gallery || {}).items), "state")).slice(0, 8).map(function (m) { return { url: m.url || "gallery.html", image: m.src, src: m.src, date: m.date, title: m.caption, caption: m.caption, summary: "With Union & State Ministers" }; });
         ss = uniqEvents(ss.concat(mn), 8); if (!ss.length) ss = [sp];
         $("#spot").innerHTML = '<div class="spsl"></div><ul class="splist">' + rest.map(function (p) { return '<li><time>' + fmtDate(p.date, true) + '</time><a href="' + esc(p.url) + '" rel="noopener">' + esc(p.title) + "</a></li>"; }).join("") + "</ul>";
         gallery($("#spot .spsl"), ss.map(function (x) { return '<a class="spf" href="' + esc(x.url) + '" rel="noopener">' + '<span class="spi">' + (x.image ? '<img loading="lazy" decoding="async" src="' + esc(x.image) + '" alt="" referrerpolicy="no-referrer" onerror="this.remove()">' : "") + '</span><div class="spb"><time>' + fmtDate(x.date, x.approx) + "</time><h3>" + esc(x.title) + "</h3><p>" + esc(x.summary || "") + '</p></div></a>'; }), 5500);
@@ -510,7 +511,7 @@
       if (nbl && nt && memOn()) {
         var nd = Date.now(), its = sorted(nt.items);
         nbl.innerHTML = its.slice(0, 6).map(function (x) { return ntCard(x, nd, false); }).join("");
-        $("#nbDates").innerHTML = '<p class="chk">Checked daily at 00:00 IST · next check ' + ntNext() + ' IST</p><a class="btn sm" href="notices.html">All notices →</a>';
+        $("#nbDates").innerHTML = '<p class="chk">Checked daily at 10:00 pm IST · next check ' + ntNext() + ' IST</p><a class="btn sm" href="notices.html">All notices →</a>';
       }
       var ib = $("#insp");
       if (ib) ib.innerHTML = ((data.site || {}).inspirations || []).map(function (p, i) { return '<figure class="ins"><div class="frame"><img src="' + esc(p.img) + '" alt="' + esc(p.name) + '" loading="lazy" onerror="this.parentNode.classList.add(\'noimg\');this.remove()"><span class="fb" aria-hidden="true">' + ["🔨", "🇮🇳", "<img src=assets/brand/emblem-96.webp alt=>"][i % 3] + '</span></div><figcaption><b class="notranslate" translate="no">' + esc(p.name_hi) + "</b><span>" + esc(p.name) + "</span><small>" + esc(p.note) + "</small></figcaption></figure>"; }).join("");
@@ -522,19 +523,19 @@
       }
       });
       var allg = sorted((data.gallery || {}).items);
-      var mins = ministerList(allg);
-      var mr = $("#minRow");
-      if (mr) {
+      [["#minRow", "union"], ["#minRow2", "state"], ["#minRow3", "foreign"]].forEach(function (rw) {
+        var mins = ministerList(allg, rw[1]), mr = $(rw[0]);
+        if (!mr) return;
         mr.innerHTML = mins.map(function (x, i) { return '<figure role="listitem" tabindex="0" data-i="' + i + '"><img loading="lazy" src="' + esc(x.src) + '" alt="' + esc(x.caption) + '" onerror="this.parentNode.remove()"><figcaption><b>' + esc(x.caption) + "</b><small>" + (x.date ? esc(fmtDate(x.date, true)) : "") + "</small></figcaption></figure>"; }).join("") || '<p class="empty">Photographs will appear here after the next daily update.</p>';
         var lbm = $("#lb");
         var openm = function (i) { var x = mins[i]; if (x && x.vid && x.url) { window.open(x.url, "_blank", "noopener"); return; } if (!x || !lbm) return; $("#lbImg").src = x.src; $("#lbCap").textContent = x.caption + (x.date ? " — " + fmtDate(x.date, true) : ""); lbm.classList.add("on"); };
         mr.addEventListener("click", function (e) { var f = e.target.closest("figure"); if (f) openm(+f.getAttribute("data-i")); });
         mr.addEventListener("keydown", function (e) { if (e.key === "Enter") { var f = e.target.closest("figure"); if (f) openm(+f.getAttribute("data-i")); } });
-      }
+      });
       var g = uniqEvents(((data.gallery || {}).items || []).filter(function (x) { return !x.dup; }).slice(0, 40), 6);
-      $("#galStrip").innerHTML = g.map(function (x) { return '<figure><img loading="lazy" src="' + esc(x.src) + '" alt="' + esc(x.caption) + '" onerror="this.parentNode.remove()"><figcaption>' + esc(x.caption) + "</figcaption></figure>"; }).join("");
+      if ($("#galStrip")) $("#galStrip").innerHTML = g.map(function (x) { return '<figure><img loading="lazy" src="' + esc(x.src) + '" alt="' + esc(x.caption) + '" onerror="this.parentNode.remove()"><figcaption>' + esc(x.caption) + "</figcaption></figure>"; }).join("");
       var s = data.site || {};
-      $("#contactBox").innerHTML = "<h3>Head Office, New Delhi</h3><p>" + esc(s.address) + '</p><p>☎ <a href="tel:' + esc((s.phone || "").replace(/[^0-9+]/g, "")) + '">' + esc(s.phone) + "</a> · Fax " + esc(s.fax) + '<br>✉ <a href="mailto:' + esc(s.email) + '">' + esc(s.email) + '</a></p><p><a class="btn" href="https://wa.me/91' + esc(s.whatsapp) + '" rel="noopener" aria-label="Chat on WhatsApp">' + WA + 'WhatsApp ' + esc(s.whatsapp) + "</a></p>" + mapHtml(s);
+      if ($("#contactBox")) $("#contactBox").innerHTML = "<h3>Head Office, New Delhi</h3><p>" + esc(s.address) + '</p><p>☎ <a href="tel:' + esc((s.phone || "").replace(/[^0-9+]/g, "")) + '">' + esc(s.phone) + "</a> · Fax " + esc(s.fax) + '<br>✉ <a href="mailto:' + esc(s.email) + '">' + esc(s.email) + '</a></p><p><a class="btn" href="https://wa.me/91' + esc(s.whatsapp) + '" rel="noopener" aria-label="Chat on WhatsApp">' + WA + 'WhatsApp ' + esc(s.whatsapp) + "</a></p>" + mapHtml(s);
     },
     whos: function () {
       var people = (data.leaders || {}).people || [], order = ["President", "Vice Presidents", "General Secretary", "Secretaries", "Finance Secretary", "Organising Secretary", "Office Secretary", "Karyalay Pramukh"], h = "";
@@ -630,7 +631,7 @@
       var states = []; items.forEach(function (x) { if (x.state && states.indexOf(x.state) < 0) states.push(x.state); }); states.sort();
       var cats = []; items.forEach(function (x) { if (cats.indexOf(x.category) < 0) cats.push(x.category); });
       var chk = nt.last_check ? new Date(nt.last_check).toLocaleString("en-IN", { timeZone: "Asia/Kolkata", day: "numeric", month: "short", year: "numeric", hour: "2-digit", minute: "2-digit" }) + " IST" : "—";
-      root.innerHTML = '<div class="ntbar"><div class="chkbox"><b>Daily check</b><span>Runs automatically every day at 00:00 IST</span><span>Last check: ' + esc(chk) + " · Next: " + ntNext() + ' IST</span>' + ((data.site || {}).repo ? '<a class="lnk" href="https://github.com/' + esc(data.site.repo) + '/actions/workflows/daily-sync.yml" target="_blank" rel="noopener">Run check now ↗</a>' : "") + '</div><div class="ntstat"><b>' + items.length + "</b> notices<br><b>" + items.filter(function (x) { return ntNew(x, d); }).length + "</b> new this week</div></div>" +
+      root.innerHTML = '<div class="ntbar"><div class="chkbox"><b>Daily check</b><span>Runs automatically every day at 10:00 pm IST</span><span>Last check: ' + esc(chk) + " · Next: " + ntNext() + ' IST</span>' + ((data.site || {}).repo ? '<a class="lnk" href="https://github.com/' + esc(data.site.repo) + '/actions/workflows/daily-sync.yml" target="_blank" rel="noopener">Run check now ↗</a>' : "") + '</div><div class="ntstat"><b>' + items.length + "</b> notices<br><b>" + items.filter(function (x) { return ntNew(x, d); }).length + "</b> new this week</div></div>" +
         '<div class="ntf"><input id="ntq" type="search" placeholder="Search notices (e.g. minimum wages, EPFO, Maharashtra)…" aria-label="Search notices"><select id="ntj" aria-label="Jurisdiction"><option value="">Central + State</option><option>Central</option><option>State</option></select><select id="nts" aria-label="State"><option value="">All states</option>' + states.map(function (s) { return "<option>" + esc(s) + "</option>"; }).join("") + '</select><select id="ntc" aria-label="Category"><option value="">All categories</option>' + cats.map(function (s) { return "<option>" + esc(s) + "</option>"; }).join("") + '</select></div><div class="ntmain"><div id="ntList"></div><aside class="nbr">' + ntDeadlines(nt, d) + '<p class="chk">Notices are summarised from public sources and the official portals linked on each card. Always confirm in the Gazette before acting. <a href="https://egazette.gov.in" target="_blank" rel="noopener">eGazette ↗</a> · <a href="https://labour.gov.in" target="_blank" rel="noopener">Ministry of Labour ↗</a> · <a href="https://clc.gov.in" target="_blank" rel="noopener">Chief Labour Commissioner ↗</a></p></aside></div>';
       function draw() {
         var q = $("#ntq").value.toLowerCase(), j2 = $("#ntj").value, s2 = $("#nts").value, c2 = $("#ntc").value;
