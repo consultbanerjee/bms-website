@@ -3,3 +3,11 @@
 .langsel input{width:150px;cursor:text}.langsel input::-webkit-calendar-picker-indicator{opacity:.6}
 
 .ins .fb{display:none}.ins .frame.noimg .fb{display:flex}
+
+.whorows .wr{position:relative;margin-bottom:20px}
+.whorows .wrow{display:flex;flex-wrap:nowrap;gap:20px;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none;padding:4px 2px 10px}.whorows .wrow::-webkit-scrollbar{display:none}
+.whorows .wrow>*{flex:0 0 calc(25% - 15px);min-width:210px;scroll-snap-align:start}
+.whorows .wb{position:absolute;top:42%;z-index:3;width:44px;height:44px;border-radius:50%;border:0;background:#fff;color:#7A1F0B;font-size:18px;box-shadow:0 4px 14px rgba(0,0,0,.25);cursor:pointer;display:none}.whorows .wl{left:-10px}.whorows .wn{right:-10px;display:block}
+@media(max-width:1000px){.whorows .wrow>*{flex-basis:calc(33.3% - 14px)}}
+@media(max-width:700px){.whorows .wrow>*{flex-basis:70%;min-width:0}.whorows .wrow{gap:12px}.whorows .wl{left:2px}.whorows .wn{right:2px}}
+body[data-page=home] .whorows{display:block;overflow:visible;margin:0;padding:0}
