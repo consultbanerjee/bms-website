@@ -1,5 +1,5 @@
 // Daily sync for bharatiyamazdoorsangh.org  (Node 20+, no dependencies)
-// Runs at 00:00 IST via .github/workflows/daily-sync.yml
+// Runs at 22:00 IST (10 pm) via .github/workflows/daily-sync.yml
 //
 // 1. Facebook (official Graph API) — needs FB_PAGE_TOKEN: photos -> gallery, "press" posts -> press, portraits -> Who's Who
 // 2. bms.org.in WordPress public REST API — press releases fallback (no token needed)
@@ -255,6 +255,12 @@ const gallery = await readJson("gallery.json", { items: [] });
 const press = await readJson("press.json", { items: [] });
 const leaders = await readJson("leaders.json", { people: [] });
 await bmsOrgIn(press, gallery);
+// make every press photo a local file, so the home-page slider never shows a blank slide
+for (const it of press.items) {
+  if (it.image && /^https?:/i.test(it.image)) {
+    try { it.image = await download(it.image, "assets/press/" + (it.id || Math.random().toString(36).slice(2)).replace(/[^\w-]/g, "")); } catch (e) { log("image skipped:", it.image.slice(0, 60), e.message); }
+  }
+}
 await facebook(gallery, press, leaders);
 const vids = await readJson("videos.json", { items: [] });
 await videos(vids);
