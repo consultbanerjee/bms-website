@@ -1,8 +1,8 @@
-name: Daily sync (00:00 IST)
+name: Daily sync (22:00 IST)
 
 on:
   schedule:
-    - cron: "30 18 * * *"   # 18:30 UTC = 00:00 IST every day
+    - cron: "30 16 * * *"   # 16:30 UTC = 22:00 IST (10 pm) every day
   push:
     paths: ["data/blogs/**"]   # publishing a blog file re-builds the blog index
   workflow_dispatch: {}      # "Run workflow" button for a manual run
