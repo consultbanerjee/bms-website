@@ -13,3 +13,6 @@
 body[data-page=home] .whorows{display:block;overflow:visible;margin:0;padding:0}
 
 #ministers .mh2{margin-top:30px}#ministers .mh2 h2{font-size:1.5rem}
+
+footer.site .cols{display:block;text-align:center}footer.site .fone p{margin:6px 0 0}footer.site .fone a{white-space:nowrap}
+@media(max-width:900px){footer.site .fone a{white-space:normal}}
