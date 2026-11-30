@@ -19,7 +19,8 @@ const MAX_GALLERY = 400, MAX_PRESS = 300;
 
 const readJson = async (f, d) => { try { return JSON.parse(await fs.readFile(D(f), "utf8")); } catch { return d; } };
 const writeJson = (f, o) => fs.writeFile(D(f), JSON.stringify(o, null, 1) + "\n");
-const log = (...a) => console.log("[sync]", ...a);
+const runLines = [];
+const log = (...a) => { console.log("[sync]", ...a); runLines.push(a.map(String).join(" ").slice(0, 220)); };
 const first = (s) => (s || "").split(/\n+/).map((x) => x.trim()).filter(Boolean)[0] || "";
 const rest = (s) => (s || "").split(/\n+/).map((x) => x.trim()).filter(Boolean).slice(1).join(" ").slice(0, 240);
 const esc = (s) => s.replace(/[.*+?^${}()|[\]\\]/g, "\\$&");
@@ -253,6 +254,9 @@ async function notices(nt) {
 
 const gallery = await readJson("gallery.json", { items: [] });
 const press = await readJson("press.json", { items: [] });
+const _t0 = Date.now(), _before = { gallery: new Set(gallery.items.map((x) => x.src || x.id)), press: new Set(press.items.map((x) => x.url || x.id)) };
+const _vb = await readJson("videos.json", { items: [] }), _nb = await readJson("notices.json", { items: [] });
+const _vSet = new Set(_vb.items.map((x) => x.id || x.url)), _nSet = new Set(_nb.items.map((x) => x.title));
 const leaders = await readJson("leaders.json", { people: [] });
 await bmsOrgIn(press, gallery);
 // make every press photo a local file, so the home-page slider never shows a blank slide
@@ -276,3 +280,21 @@ gallery.items = gallery.items.sort(byDate).slice(0, MAX_GALLERY); gallery.update
 press.items = press.items.sort(byDate).slice(0, MAX_PRESS); press.updated = gallery.updated;
 await writeJson("gallery.json", gallery); await writeJson("press.json", press); await writeJson("leaders.json", leaders);
 log("done. gallery:", gallery.items.length, "press:", press.items.length);
+
+// ---- update log (shown in Admin panel > Log) ----
+try {
+  const nG = gallery.items.filter((x) => !_before.gallery.has(x.src || x.id)), nP = press.items.filter((x) => !_before.press.has(x.url || x.id));
+  const nV = vids.items.filter((x) => !_vSet.has(x.id || x.url)), nN = nts.items.filter((x) => !_nSet.has(x.title));
+  const slides = new Set([...press.items.filter((x) => x.image && !/^https?:/i.test(x.image)).map((x) => x.image), ...gallery.items.filter((x) => x.src && !/^https?:/i.test(x.src)).map((x) => x.src)]).size;
+  const fails = runLines.filter((l) => /fail|skipped|error/i.test(l));
+  const ul = await readJson("updatelog.json", { runs: [] });
+  ul.runs.unshift({
+    at: new Date().toISOString(), secs: Math.round((Date.now() - _t0) / 1000),
+    added: { press: nP.length, photos: nG.length, videos: nV.length, notices: nN.length },
+    totals: { press: press.items.length, photos: gallery.items.length, videos: vids.items.length, notices: nts.items.length, slides: Math.min(slides, 25) },
+    new: [...nP.map((x) => "Press: " + (x.title || "").slice(0, 90)), ...nG.slice(0, 5).map((x) => "Photo: " + (x.caption || "").slice(0, 90)), ...nV.map((x) => "Video: " + (x.title || "").slice(0, 90)), ...nN.map((x) => "Notice: " + (x.title || "").slice(0, 90))].slice(0, 15),
+    problems: fails.slice(0, 8), ok: !fails.length,
+  });
+  ul.runs = ul.runs.slice(0, 90); ul.updated = ul.runs[0].at;
+  await writeJson("updatelog.json", ul);
+} catch (e) { console.log("[sync] log write failed:", e.message); }
