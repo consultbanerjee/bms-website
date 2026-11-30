@@ -39,7 +39,7 @@
   function chooseLang(code) {
     try { localStorage.setItem("bms-lang", code); sessionStorage.removeItem("bms-rl"); } catch (e) {}
     if (code === "en") clearTranslate(); else setTranslate(code);
-    var u = location.pathname + location.search; location.replace(u + (location.hash || "")); location.reload();
+    setTimeout(function () { location.reload(); }, 60);
   }
   /* accessibility prefs */
   var fs = 100, hc = false; try { fs = +localStorage.getItem("bms-fs") || 100; hc = localStorage.getItem("bms-hc") === "1"; } catch (e) {}
@@ -78,17 +78,28 @@
       if (!kids) return '<li><a href="' + n[0] + '"' + on + ">" + t(n[1]) + "</a></li>";
       return '<li class="dd"><a href="' + n[0] + '"' + on + ' aria-haspopup="true">' + t(n[1]) + ' <i class="cv" aria-hidden="true">▾</i></a><ul class="sub">' + kids.map(function (k) { return '<li><a href="' + k[0] + '"' + (k[0] === cur ? ' aria-current="page"' : "") + ">" + t(k[1]) + "</a></li>"; }).join("") + "</ul></li>";
     }).join("");
-    var langOpts = LANGS.map(function (l) { return '<option value="' + l[0] + '"' + (l[0] === cur ? " selected" : "") + ">" + l[1] + "</option>"; }).join("");
+    var dn = null; try { dn = new Intl.DisplayNames(["en"], { type: "language" }); } catch (e) {}
+    function langLabel(l) { var en = ""; try { en = dn ? dn.of(l[0]) : ""; } catch (e) {} return l[1] + (en && en !== l[1] && en !== l[0] ? " \u2014 " + en : ""); }
+    var LL = LANGS.map(function (l) { return { c: l[0], t: langLabel(l) }; });
+    var curLabel = (LL.filter(function (x) { return x.c === cur; })[0] || LL[0]).t;
+    var langOpts = LL.map(function (x) { return '<option value="' + esc(x.t) + '"></option>'; }).join("");
     $("#hdr").innerHTML =
       '<div class="topbar"><div class="wrap"><a href="#main" class="skiplink">Skip to main content</a><span class="l"></span><span class="r">' +
       '<span class="a11y" role="group" aria-label="Accessibility tools"><button id="fm" aria-label="Decrease text size">A−</button><button id="fz" aria-label="Reset text size">A</button><button id="fp" aria-label="Increase text size">A+</button><button id="hc" aria-label="High contrast" aria-pressed="false">◐</button></span>' +
-      '<label class="langsel notranslate" translate="no"><span class="vh">Language</span><select id="langSel" aria-label="Select language">' + langOpts + "</select></label>" +
+      '<label class="langsel notranslate" translate="no"><span class="vh">Language</span><input id="langSel" type="search" list="langList" autocomplete="off" spellcheck="false" aria-label="Type to search language" placeholder="Search language" value="' + esc(curLabel) + '"><datalist id="langList">' + langOpts + "</datalist></label>" +
       '<span class="soc"><a class="fb" href="' + esc(site.facebook) + '" rel="noopener" target="_blank" aria-label="BMS on Facebook" title="Facebook">' + FBI + '</a><a class="yt" href="' + esc(site.youtube) + '" rel="noopener" target="_blank" aria-label="BMS on YouTube" title="YouTube">' + YTI + '</a></span>' + '<a class="hide-sm" href="tel:' + esc((site.phone || "").replace(/[^0-9+]/g, "")) + '">☎ ' + esc(site.phone) + '</a><a class="hide-sm" href="https://wa.me/91' + esc(site.whatsapp) + '" rel="noopener" aria-label="Chat on WhatsApp">' + WA + 'WhatsApp</a><span class="lgn"><button id="lgnB" aria-haspopup="true" aria-expanded="false">🔒 Login ▾</button><div class="lgm" id="lgnM" hidden>' + loginLinks("lgi") + '</div></span></span></div></div>' +
       '<header class="site"><div class="wrap"><a class="brand notranslate" translate="no" href="index.html">' + logo() + '<em class="bslog">राष्ट्रहित <u>•</u> उद्योगहित <u>•</u> मजदूरहित</em></a>' +
       '<button class="burger" id="burger" aria-label="Menu" aria-expanded="false"><span></span><span></span><span></span></button><nav class="main" id="nav" aria-label="Primary"><ul>' + nav + "</ul></nav></div></header>" +
       '<div class="searchstrip"><div class="wrap"><form id="sf" role="search" autocomplete="off"><input id="sq" type="search" placeholder="' + t("search") + '" aria-label="Search the site"><button class="btn sm" type="submit">Search</button><div id="sr" class="sres" hidden></div></form>' +
       '<div class="trend"><b>Trending:</b> <a href="press.html">Press notifications</a><a href="whos-who.html">Who\'s Who</a><a href="federations.html">Federations</a><a href="https://www.bms.org.in/labour-codes/" rel="noopener">Labour Codes</a><a href="gallery.html">Gallery</a></div></div></div>';
-    $("#langSel").onchange = function () { chooseLang(this.value); };
+    (function () {
+      var inp = $("#langSel");
+      function pick() { var v = inp.value.trim().toLowerCase(); if (!v) return false; var m = LL.filter(function (x) { return x.t.toLowerCase() === v; })[0] || LL.filter(function (x) { return x.t.toLowerCase().indexOf(v) === 0 || x.t.toLowerCase().split(/[ \u2014-]+/).indexOf(v) > -1 || x.c.toLowerCase() === v; })[0]; if (!m) return false; inp.value = m.t; if (m.c !== cur) chooseLang(m.c); else inp.blur(); return true; }
+      inp.addEventListener("focus", function () { inp.select(); });
+      inp.addEventListener("change", pick);
+      inp.addEventListener("keydown", function (e) { if (e.key === "Enter") { e.preventDefault(); pick(); } });
+      inp.addEventListener("blur", function () { setTimeout(function () { if (!pick()) inp.value = curLabel; }, 150); });
+    })();
     $("#fm").onclick = function () { fs = Math.max(85, fs - 10); applyA11y(); };
     $("#fp").onclick = function () { fs = Math.min(150, fs + 10); applyA11y(); };
     $("#fz").onclick = function () { fs = 100; applyA11y(); };
