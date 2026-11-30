@@ -1,0 +1,31 @@
+{
+ "runs": [
+  {
+   "at": "2026-11-30T18:35:09.601Z",
+   "secs": 7,
+   "added": {
+    "press": 0,
+    "photos": 0,
+    "videos": 0,
+    "notices": 2
+   },
+   "totals": {
+    "press": 25,
+    "photos": 24,
+    "videos": 29,
+    "notices": 102,
+    "slides": 23
+   },
+   "new": [
+    "Notice: 46th BCS: Govt appoints 1,416 candidates, issues gazette",
+    "Notice: Bombay High Court Sends Infiiloom’s ₹3.48 Crore PF Dispute to Statutory Appeal, Finds EPFO"
+   ],
+   "problems": [
+    "image skipped: https://www.bms.org.in/wp-content/uploads/2026/09/Photo-01-m download 404",
+    "cgit failed: fetch failed"
+   ],
+   "ok": false
+  }
+ ],
+ "updated": "2026-11-30T18:35:09.601Z"
+}

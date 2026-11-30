@@ -1,9 +1,41 @@
 {
  "updated": "2026-11-30",
- "last_check": "2026-11-30T00:36:21.102Z",
- "checks": 38,
+ "last_check": "2026-11-30T18:35:09.597Z",
+ "checks": 39,
  "note": "Curated by Claude on 15 Nov 2026 from public sources; the daily job adds auto-detected items.",
  "items": [
+  {
+   "id": "amx3lyi360",
+   "auto": true,
+   "added": "2026-11-30T18:35:07.410Z",
+   "tags": [],
+   "pdf": "",
+   "urgent": false,
+   "date": "2026-11-30",
+   "jurisdiction": "Central",
+   "state": "",
+   "category": "Gazette",
+   "title": "46th BCS: Govt appoints 1,416 candidates, issues gazette",
+   "summary": "Reported by Bonik Barta. Open the notice for details and confirm in the official Gazette.",
+   "source": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE96d3k1S0dVQkgwdTVrRmFPamtDd1pJa05Gb1NMSUlnYUVQYzBWT3lfRjZGcDVBSG5LbC1SUnN2dDQyUVVNWUZRalp6UDFORnk1S3l3QTR4a1JXS2VDb3F5NEU1bw?oc=5",
+   "official": "https://labour.gov.in"
+  },
+  {
+   "id": "amx3lyiln1",
+   "auto": true,
+   "added": "2026-11-30T18:35:08.075Z",
+   "tags": [],
+   "pdf": "",
+   "urgent": false,
+   "date": "2026-11-30",
+   "jurisdiction": "Central",
+   "state": "",
+   "category": "EPFO / ESIC",
+   "title": "Bombay High Court Sends Infiiloom’s ₹3.48 Crore PF Dispute to Statutory Appeal, Finds EPFO Substantially Complied With Inquiry Guidelines",
+   "summary": "Reported by Raw Law. Open the notice for details and confirm in the official Gazette.",
+   "source": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxQcjlDNGpNVTdKbV82cDd0TGVHVEJfNVlVTzZBZkQyMGM4V3M3Z3FiOUN0WDFfVDhKSHZqSjdaZllMQUswVlhqYlBrREdDNXhoOS1SSEJjRGlsaTc4X1FYTGNYUW4zazV0THowNm9Ya1kyRjVWcTdxVHZFU3B4TlF0anJlX1BUaF9MVVhVb2Fhem1tdHBpcHN4ai1YeU5qekJZVUF5VFBDR014em1hWjBaV3RCRkdiM053a2hTSUh4X3RVOXJCYWRCNUNnczFETnRiQy1lamRHMHRZazFVbTdsNzRiRl91Zzl1WTgwMlMwd1JPOWJV?oc=5",
+   "official": "https://labour.gov.in"
+  },
   {
    "id": "amx2jf4y20",
    "auto": true,
@@ -1307,25 +1339,6 @@
    "curated": true
   },
   {
-   "id": "n011",
-   "date": "2026-11-01",
-   "approx": true,
-   "jurisdiction": "Central",
-   "state": "",
-   "category": "Tribunal",
-   "title": "CGIT special campaign for EPF appeals, 16–27 November 2026",
-   "summary": "Central Government Industrial Tribunal, Chennai has preponed listed EPF appeals for a special campaign; other CGIT benches have issued campaign notices too.",
-   "source": "https://apps.labour.gov.in/cgit/notices-circulars",
-   "official": "https://apps.labour.gov.in/cgit/notices-circulars",
-   "pdf": "",
-   "tags": [
-    "CGIT",
-    "EPF appeals"
-   ],
-   "urgent": true,
-   "curated": true
-  },
-  {
    "id": "n003",
    "date": "2026-11-01",
    "approx": false,
@@ -1345,21 +1358,22 @@
    "curated": true
   },
   {
-   "id": "n013",
-   "date": "2026-10-13",
-   "approx": false,
-   "jurisdiction": "State",
-   "state": "Mizoram",
-   "category": "Codes & Rules",
-   "title": "Mizoram notifies OSH and Social Security Code Rules, 2026",
-   "summary": "Gazette notifications of 13 Oct 2026 give Mizoram its own rules under two of the four Labour Codes.",
-   "source": "https://www.comply360.in/labor-law-library/gazette-notifications/",
-   "official": "https://egazette.gov.in",
+   "id": "n011",
+   "date": "2026-11-01",
+   "approx": true,
+   "jurisdiction": "Central",
+   "state": "",
+   "category": "Tribunal",
+   "title": "CGIT special campaign for EPF appeals, 16–27 November 2026",
+   "summary": "Central Government Industrial Tribunal, Chennai has preponed listed EPF appeals for a special campaign; other CGIT benches have issued campaign notices too.",
+   "source": "https://apps.labour.gov.in/cgit/notices-circulars",
+   "official": "https://apps.labour.gov.in/cgit/notices-circulars",
    "pdf": "",
    "tags": [
-    "State rules"
+    "CGIT",
+    "EPF appeals"
    ],
-   "urgent": false,
+   "urgent": true,
    "curated": true
   },
   {
@@ -1379,6 +1393,24 @@
     "Deadline"
    ],
    "urgent": true,
+   "curated": true
+  },
+  {
+   "id": "n013",
+   "date": "2026-10-13",
+   "approx": false,
+   "jurisdiction": "State",
+   "state": "Mizoram",
+   "category": "Codes & Rules",
+   "title": "Mizoram notifies OSH and Social Security Code Rules, 2026",
+   "summary": "Gazette notifications of 13 Oct 2026 give Mizoram its own rules under two of the four Labour Codes.",
+   "source": "https://www.comply360.in/labor-law-library/gazette-notifications/",
+   "official": "https://egazette.gov.in",
+   "pdf": "",
+   "tags": [
+    "State rules"
+   ],
+   "urgent": false,
    "curated": true
   },
   {
