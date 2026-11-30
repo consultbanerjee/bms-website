@@ -16,3 +16,4 @@ body[data-page=home] .whorows{display:block;overflow:visible;margin:0;padding:0}
 
 footer.site .cols{display:block;text-align:center}footer.site .fone p{margin:6px 0 0}footer.site .fone a{white-space:nowrap}
 @media(max-width:900px){footer.site .fone a{white-space:normal}}
+.soc .xx:hover,.soc .ap:hover{color:#000}
