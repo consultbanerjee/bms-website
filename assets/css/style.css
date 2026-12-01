@@ -50,3 +50,11 @@ footer.site .bot{margin:8px 0 0!important;padding:8px 0 0!important;font-size:.7
 
 /* search strip removed */
 .searchstrip{display:none!important}
+
+/* admin login box */
+#agate,#wgate{display:flex;justify-content:center;padding:20px 0}
+form.admbox{display:flex!important;flex-direction:column!important;gap:12px!important;width:320px;max-width:92vw;box-sizing:border-box;background:#fff;border:1px solid #E8D9C0;border-top:4px solid #E8650A;border-radius:12px;box-shadow:0 6px 22px rgba(122,31,11,.15);padding:22px 24px;margin:20px auto;text-align:left}
+form.admbox p{margin:0!important;text-align:center;line-height:1.35}
+form.admbox label{display:flex!important;flex-direction:column!important;gap:4px;font-size:.9rem;width:100%}
+form.admbox input{width:100%!important;box-sizing:border-box;padding:9px 11px!important;border-radius:8px!important;height:auto!important}
+form.admbox .btn{width:100%!important;height:auto!important;border-radius:8px!important;padding:10px!important}
