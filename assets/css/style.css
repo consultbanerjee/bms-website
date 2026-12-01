@@ -32,3 +32,4 @@ header.site .wrap{min-height:84px}
 .ctform input,.ctform textarea{font:inherit;padding:10px 12px;border:1px solid #d9c9b8;border-radius:10px;width:100%;box-sizing:border-box}
 .ctmap{margin-top:22px}.ctmap iframe{width:100%;height:360px;border:0;border-radius:14px}
 @media(max-width:760px){.ctgrid{grid-template-columns:1fr}.ctdl{grid-template-columns:78px 1fr}}
+@media(max-width:1280px){.brand{flex-direction:column;align-items:center;justify-content:center;gap:3px;text-align:center}.brand .bslog{display:block;text-align:center;margin:0;padding:0;border:0;width:100%}}
