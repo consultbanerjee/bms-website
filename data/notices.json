@@ -1,9 +1,25 @@
 {
- "updated": "2026-11-30",
- "last_check": "2026-11-30T18:54:29.471Z",
- "checks": 40,
+ "updated": "2026-12-01",
+ "last_check": "2026-12-01T08:14:24.425Z",
+ "checks": 41,
  "note": "Curated by Claude on 15 Nov 2026 from public sources; the daily job adds auto-detected items.",
  "items": [
+  {
+   "id": "amx4f839e1",
+   "auto": true,
+   "added": "2026-12-01T08:14:23.618Z",
+   "tags": [],
+   "pdf": "",
+   "urgent": false,
+   "date": "2026-12-01",
+   "jurisdiction": "Central",
+   "state": "",
+   "category": "Codes & Rules",
+   "title": "Chief Labour Commissioner Holds Meeting with NHAI on Labour Codes",
+   "summary": "Reported by Construction World. Open the notice for details and confirm in the official Gazette.",
+   "source": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxOaGdCUXZubzhxd1lXb0FGM0M2bHg1aWU4RmtxeGN6S25EMmJGalNBZkxDQ1FCMVoyNXN2V2VIZzNwV1kyUGFVZlhISlVHNjNBeld6WkZIaGdlOVM1X0wxcmcwX2tndFBrbXQ5WnFuWmdFa1VCcTBJOW81VkhFdG1panFEVlRFQVlDOWJSRTZ2b0M4TWFuTHkyNVNIQ2lhWnhpSVo5bDRSUVdPX250MjYtNzhlRlJ0RWZMSVZlYUFRcS0xZmJIS1VOdGFLc2hZRDVlTnI0bHFwN1A4M1BOajgzdXgzOU1FU3JLbDJ5Ul82WV9MdG9oYzcw?oc=5",
+   "official": "https://labour.gov.in"
+  },
   {
    "id": "amx3lyi360",
    "auto": true,
@@ -35,6 +51,22 @@
    "summary": "Reported by Raw Law. Open the notice for details and confirm in the official Gazette.",
    "source": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxQcjlDNGpNVTdKbV82cDd0TGVHVEJfNVlVTzZBZkQyMGM4V3M3Z3FiOUN0WDFfVDhKSHZqSjdaZllMQUswVlhqYlBrREdDNXhoOS1SSEJjRGlsaTc4X1FYTGNYUW4zazV0THowNm9Ya1kyRjVWcTdxVHZFU3B4TlF0anJlX1BUaF9MVVhVb2Fhem1tdHBpcHN4ai1YeU5qekJZVUF5VFBDR014em1hWjBaV3RCRkdiM053a2hTSUh4X3RVOXJCYWRCNUNnczFETnRiQy1lamRHMHRZazFVbTdsNzRiRl91Zzl1WTgwMlMwd1JPOWJV?oc=5",
    "official": "https://labour.gov.in"
+  },
+  {
+   "id": "amx4f827t0",
+   "auto": true,
+   "added": "2026-12-01T08:14:22.265Z",
+   "tags": [],
+   "pdf": "",
+   "urgent": false,
+   "date": "2026-11-30",
+   "jurisdiction": "State",
+   "state": "Madhya Pradesh",
+   "category": "Codes & Rules",
+   "title": "Shram Samvad: Regional Level Capacity-Building and Awareness Programme on Labour Codes held in Ujjain, Madhya Pradesh",
+   "summary": "Reported by www.pib.gov.in. Open the notice for details and confirm in the official Gazette.",
+   "source": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1wSjhmdUdFM1lxY0pTNW9wNFo3dmxiOTNKTnZidUMyYzFFNnZCQURSY0g5ZDEwQldKaFU3b1JaNEpyb1NnSGJSdFlocy1hOWVITUNXRGktZjhydUdFNC1pOXI0em5xNzMtV2xMdjRVRm92RWdwbkxsX21uQ2g?oc=5",
+   "official": "https://egazette.gov.in"
   },
   {
    "id": "amx2jf4y20",
@@ -1339,25 +1371,6 @@
    "curated": true
   },
   {
-   "id": "n011",
-   "date": "2026-11-01",
-   "approx": true,
-   "jurisdiction": "Central",
-   "state": "",
-   "category": "Tribunal",
-   "title": "CGIT special campaign for EPF appeals, 16–27 November 2026",
-   "summary": "Central Government Industrial Tribunal, Chennai has preponed listed EPF appeals for a special campaign; other CGIT benches have issued campaign notices too.",
-   "source": "https://apps.labour.gov.in/cgit/notices-circulars",
-   "official": "https://apps.labour.gov.in/cgit/notices-circulars",
-   "pdf": "",
-   "tags": [
-    "CGIT",
-    "EPF appeals"
-   ],
-   "urgent": true,
-   "curated": true
-  },
-  {
    "id": "n003",
    "date": "2026-11-01",
    "approx": false,
@@ -1377,21 +1390,22 @@
    "curated": true
   },
   {
-   "id": "n013",
-   "date": "2026-10-13",
-   "approx": false,
-   "jurisdiction": "State",
-   "state": "Mizoram",
-   "category": "Codes & Rules",
-   "title": "Mizoram notifies OSH and Social Security Code Rules, 2026",
-   "summary": "Gazette notifications of 13 Oct 2026 give Mizoram its own rules under two of the four Labour Codes.",
-   "source": "https://www.comply360.in/labor-law-library/gazette-notifications/",
-   "official": "https://egazette.gov.in",
+   "id": "n011",
+   "date": "2026-11-01",
+   "approx": true,
+   "jurisdiction": "Central",
+   "state": "",
+   "category": "Tribunal",
+   "title": "CGIT special campaign for EPF appeals, 16–27 November 2026",
+   "summary": "Central Government Industrial Tribunal, Chennai has preponed listed EPF appeals for a special campaign; other CGIT benches have issued campaign notices too.",
+   "source": "https://apps.labour.gov.in/cgit/notices-circulars",
+   "official": "https://apps.labour.gov.in/cgit/notices-circulars",
    "pdf": "",
    "tags": [
-    "State rules"
+    "CGIT",
+    "EPF appeals"
    ],
-   "urgent": false,
+   "urgent": true,
    "curated": true
   },
   {
@@ -1411,6 +1425,24 @@
     "Deadline"
    ],
    "urgent": true,
+   "curated": true
+  },
+  {
+   "id": "n013",
+   "date": "2026-10-13",
+   "approx": false,
+   "jurisdiction": "State",
+   "state": "Mizoram",
+   "category": "Codes & Rules",
+   "title": "Mizoram notifies OSH and Social Security Code Rules, 2026",
+   "summary": "Gazette notifications of 13 Oct 2026 give Mizoram its own rules under two of the four Labour Codes.",
+   "source": "https://www.comply360.in/labor-law-library/gazette-notifications/",
+   "official": "https://egazette.gov.in",
+   "pdf": "",
+   "tags": [
+    "State rules"
+   ],
+   "urgent": false,
    "curated": true
   },
   {

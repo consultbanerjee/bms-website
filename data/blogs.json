@@ -1,6 +1,30 @@
 {
- "updated": "2026-11-30",
+ "updated": "2026-12-01",
  "items": [
+  {
+   "slug": "2026-11-29",
+   "title": "Sixty hours and a strike: Bengal's jute mills in 1929",
+   "author": "Editorial Desk",
+   "date": "2026-11-29",
+   "time": "07:00",
+   "category": "History",
+   "lang": "en",
+   "cover": "assets/img/blog-workers.svg",
+   "summary": "The 1929 jute strike, the 1936-37 disputes, and what a few extra hours reveal about power on the mill floor.",
+   "share_to_facebook": false
+  },
+  {
+   "slug": "2026-11-22",
+   "title": "The clerk who won Sunday: Narayan Meghaji Lokhande and the 1890 holiday",
+   "author": "Editorial Desk",
+   "date": "2026-11-22",
+   "time": "07:00",
+   "category": "History",
+   "lang": "en",
+   "cover": "assets/img/blog-law.svg",
+   "summary": "How a Bombay mill clerk turned years of petitions into a mass meeting of ten thousand, and a weekly day of rest into law.",
+   "share_to_facebook": false
+  },
   {
    "slug": "2026-11-15",
    "title": "106 years: remembering Dattopant Thengadi, and the hundredth post",
