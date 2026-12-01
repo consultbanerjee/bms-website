@@ -237,8 +237,8 @@
    "group": "Finance Secretary",
    "phone": "",
    "email": "anishbpef@gmail.com",
-   "photo": "",
-   "photo_locked": false,
+   "photo": "assets/people/shri-anish-mishra.webp",
+   "photo_locked": true,
    "aliases": [
     "Anish Mishra"
    ],
