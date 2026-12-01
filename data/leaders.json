@@ -3,8 +3,8 @@
  "people": [
   {
    "id": "shri-s-mallesham",
-   "photo": "",
-   "photo_locked": false,
+   "photo": "assets/people/shri-s-mallesham.webp",
+   "photo_locked": true,
    "aliases": [
     "S. Mallesham"
    ],
@@ -121,8 +121,8 @@
    "group": "General Secretary",
    "phone": "",
    "email": "surendrabspr66@gmail.com",
-   "photo": "",
-   "photo_locked": false,
+   "photo": "assets/people/shri-surendra-kumar-pandey.webp",
+   "photo_locked": true,
    "aliases": [
     "Surendra Kumar Pandey"
    ],
@@ -251,8 +251,8 @@
    "group": "Organising Secretary",
    "phone": "",
    "email": "surendran.bms@gmail.com",
-   "photo": "",
-   "photo_locked": false,
+   "photo": "assets/people/shri-b-surendran.webp",
+   "photo_locked": true,
    "aliases": [
     "B. Surendran"
    ],
