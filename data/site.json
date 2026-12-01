@@ -1,62 +1,62 @@
 {
-  "name": "Bharatiya Mazdoor Sangh",
-  "domain": "bharatiyamazdoorsangh.org",
-  "address": "Dattopant Thengadi Bhawan, 27, Deendayal Upadhyay Marg, New Delhi-110002",
-  "phone": "011-23222654",
-  "fax": "011-23212648",
-  "whatsapp": "9421062200",
-  "email": "info@bharatiyamazdoorsangh.org",
-  "facebook": "https://www.facebook.com/BMSkendra",
-  "twitter": "https://twitter.com/BMSkendra",
-  "youtube": "https://www.youtube.com/@bmskendra23755",
-  "app": "https://play.google.com/store/apps/details?id=in.prisma.bms",
-  "logins": {
-    "eoffice": {
-      "label": "eOffice",
-      "title": "BMS eOffice Login",
-      "desc": "Staff and office-bearers: communication, accounts, email and file movement.",
-      "url": "https://eoffice.bharatiyamazdoorsangh.org"
-    },
-    "_note": "Library, Mail and eOffice tabs in the top menu read these urls. Empty url hides the tab.",
-    "digital": {
-      "label": "Digital",
-      "title": "Digital Library",
-      "desc": "Organisation literature, circulars and training material for members.",
-      "url": "https://repository.bharatiyamazdoorsangh.org"
-    },
-    "email": {
-      "label": "Email",
-      "title": "Email Login",
-      "desc": "Staff and office-bearer organisation email (sign in with the full address, e.g. info@bharatiyamazdoorsangh.org).",
-      "url": "https://bh-50.webhostbox.net:2096/"
-    },
-    "admin": {
-      "label": "Admin",
-      "title": "Admin Login",
-      "desc": "Staff and administrators: manage portal content and members.",
-      "url": ""
-    }
+ "name": "Bharatiya Mazdoor Sangh",
+ "domain": "bharatiyamazdoorsangh.org",
+ "address": "Dattopant Thengadi Bhawan, 27, Deendayal Upadhyay Marg, New Delhi-110002",
+ "phone": "011-23222654",
+ "fax": "011-23212648",
+ "whatsapp": "9421062200",
+ "email": "info@bharatiyamazdoorsangh.org",
+ "facebook": "https://www.facebook.com/BMSkendra",
+ "twitter": "https://twitter.com/BMSkendra",
+ "youtube": "https://www.youtube.com/@bmskendra23755",
+ "app": "https://play.google.com/store/apps/details?id=in.prisma.bms",
+ "logins": {
+  "eoffice": {
+   "label": "eOffice",
+   "title": "BMS eOffice Login",
+   "desc": "Staff and office-bearers: communication, accounts, email and file movement.",
+   "url": "https://eoffice.bharatiyamazdoorsangh.org"
   },
-  "repo": "consultbanerjee/bms-website",
-  "repo_note": "Optional 'owner/name' of the GitHub repo; enables the 'Publish on GitHub' button on write.html",
-  "inspirations": [
-    {
-      "name": "Bhagwan Vishwakarma",
-      "name_hi": "भगवान विश्वकर्मा",
-      "img": "assets/img/vishwakarma.webp",
-      "note": "Patron of all who work with their hands"
-    },
-    {
-      "name": "Bharat Mata",
-      "name_hi": "भारत माता",
-      "img": "assets/img/bharatmata.webp",
-      "note": "Bharat Mata ki Jai"
-    },
-    {
-      "name": "Dattopant Thengadi",
-      "name_hi": "दत्तोपंत ठेंगड़ी",
-      "img": "assets/img/thengadi.webp",
-      "note": "Founder of Bharatiya Mazdoor Sangh"
-    }
-  ]
+  "_note": "Library, Mail and eOffice tabs in the top menu read these urls. Empty url hides the tab.",
+  "digital": {
+   "label": "Digital",
+   "title": "Digital Library",
+   "desc": "Organisation literature, circulars and training material for members.",
+   "url": "https://repository.bharatiyamazdoorsangh.org"
+  },
+  "email": {
+   "label": "Email",
+   "title": "Email Login",
+   "desc": "Staff and office-bearer organisation email (sign in with the full address, e.g. info@bharatiyamazdoorsangh.org).",
+   "url": "https://bh-50.webhostbox.net:2096/"
+  },
+  "admin": {
+   "label": "Admin",
+   "title": "Admin Login",
+   "desc": "Staff and administrators: manage portal content and members.",
+   "url": "admin.html"
+  }
+ },
+ "repo": "consultbanerjee/bms-website",
+ "repo_note": "Optional 'owner/name' of the GitHub repo; enables the 'Publish on GitHub' button on write.html",
+ "inspirations": [
+  {
+   "name": "Bhagwan Vishwakarma",
+   "name_hi": "भगवान विश्वकर्मा",
+   "img": "assets/img/vishwakarma.webp",
+   "note": "Patron of all who work with their hands"
+  },
+  {
+   "name": "Bharat Mata",
+   "name_hi": "भारत माता",
+   "img": "assets/img/bharatmata.webp",
+   "note": "Bharat Mata ki Jai"
+  },
+  {
+   "name": "Dattopant Thengadi",
+   "name_hi": "दत्तोपंत ठेंगड़ी",
+   "img": "assets/img/thengadi.webp",
+   "note": "Founder of Bharatiya Mazdoor Sangh"
+  }
+ ]
 }
