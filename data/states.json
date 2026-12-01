@@ -1,0 +1,287 @@
+{
+ "note": "State and UT units of BMS. Office details are refreshed weekly from bms.org.in/states by scripts/sync.mjs. Facebook pages are discovered and read by the daily Mac capture task and recorded here.",
+ "source": "https://www.bms.org.in/states/",
+ "updated": "2026-12-01",
+ "units": [
+  {
+   "name": "Andaman and Nicobar Islands",
+   "address": "Dr. Shyama Prasad Mukharji Bhawan, MG Road, Middle Point, Port Blair-744101",
+   "phone": "",
+   "email": "",
+   "president": "M. Veeranna",
+   "gensec": "Sunil Kumar Ghosh",
+   "facebook": "",
+   "website": ""
+  },
+  {
+   "name": "Andhra Pradesh",
+   "address": "Door No.38-39-72/1, Sathey Bhavan, Babuji Nagar, 104 Area, Industrial Estate Post, Visakhapatnam-07",
+   "phone": "0891-2539656",
+   "email": "bmsap2014@gmail.com",
+   "president": "T. Raghu Ram",
+   "gensec": "M.V.S. Naidu",
+   "facebook": "",
+   "website": ""
+  },
+  {
+   "name": "Arunachal Pradesh",
+   "address": "Top Floor, Zenka Complex, Bank Tinali, Itanagar-791111",
+   "phone": "",
+   "email": "",
+   "president": "Ringu Chapo",
+   "gensec": "Donik Taling",
+   "facebook": "",
+   "website": ""
+  },
+  {
+   "name": "Assam",
+   "address": "Shankardev Nagar, Kanaklata Path, Adingiri Maligon, Guwahati-11",
+   "phone": "",
+   "email": "",
+   "president": "Ranjan Sharma",
+   "gensec": "Bhaskar Das",
+   "facebook": "",
+   "website": ""
+  },
+  {
+   "name": "Bihar",
+   "address": "Qr. No. 1, Road No. 1, Gardanibagh, Patna-800001",
+   "phone": "",
+   "email": "biharbms@gmail.com",
+   "president": "Rajesh Kumar Lal",
+   "gensec": "Sanjay Kumar Sinha",
+   "facebook": "",
+   "website": ""
+  },
+  {
+   "name": "Chhattisgarh",
+   "address": "Nr. Dela Bai Sonkar Chhatravas, PS City Marg, New Changora Bhata, Raipur-492013",
+   "phone": "",
+   "email": "",
+   "president": "Shobha Sinha Dev",
+   "gensec": "Dinesh Kumar Pandey",
+   "facebook": "",
+   "website": ""
+  },
+  {
+   "name": "Delhi",
+   "address": "5239, Ajmeri Gate, Delhi-110006",
+   "phone": "011-23211313",
+   "email": "",
+   "president": "Indumati Jamwal",
+   "gensec": "Deependra Chahar",
+   "facebook": "",
+   "website": ""
+  },
+  {
+   "name": "Goa",
+   "address": "H.No.127/-1/2, 3rd floor, behind Merces church, Vaddem, Vasco-da-Gama, Goa-403802",
+   "phone": "9923700421",
+   "email": "bmsgoa21@gmail.com",
+   "president": "Rupesh Wadekar",
+   "gensec": "K. Prakash",
+   "facebook": "",
+   "website": ""
+  },
+  {
+   "name": "Gujarat",
+   "address": "\"Shram Sadhana\", Near Mangalpark, Gitamandir Road, Ahmedabad-380022",
+   "phone": "079-25380987",
+   "email": "",
+   "president": "Jignesh D. Majmudar",
+   "gensec": "Girishkumar L. Patel",
+   "facebook": "",
+   "website": ""
+  },
+  {
+   "name": "Haryana",
+   "address": "H. No. 4391, Sadar Bazar Anaj Mandi, Ambala Chhawni-133001",
+   "phone": "",
+   "email": "",
+   "president": "Ashok Kumar",
+   "gensec": "Hawa Singh Mehla",
+   "facebook": "",
+   "website": ""
+  },
+  {
+   "name": "Himachal Pradesh",
+   "address": "Om Bhawan, 2nd Floor, Himland, Shimla-171001",
+   "phone": "",
+   "email": "",
+   "president": "Madan Rana",
+   "gensec": "Yaspal Heta",
+   "facebook": "",
+   "website": ""
+  },
+  {
+   "name": "Jammu and Kashmir",
+   "address": "Municipal Flat No. 2, Parade, Jammu-180001",
+   "phone": "0191-2565727",
+   "email": "",
+   "president": "Dev Prakash",
+   "gensec": "Neelam Sharma",
+   "facebook": "",
+   "website": ""
+  },
+  {
+   "name": "Jharkhand",
+   "address": "CD/206, Sector-3, Dhurva, Ranchi-834004",
+   "phone": "",
+   "email": "",
+   "president": "Baliram Yadav",
+   "gensec": "Rajeev Ranjan Singh",
+   "facebook": "",
+   "website": ""
+  },
+  {
+   "name": "Karnataka",
+   "address": "No.458, O.T.C. Road, Cottonpet, Bengaluru-560053",
+   "phone": "080-26705159",
+   "email": "",
+   "president": "N.K. Prakash",
+   "gensec": "H.L. Vishwanath",
+   "facebook": "https://www.facebook.com/BMSKarnataka/",
+   "website": ""
+  },
+  {
+   "name": "Kerala",
+   "address": "Marayil Lane, Chittoor Road, Ernakulam, Kochi-682018",
+   "phone": "0484-2373535",
+   "email": "keralabms60@gmail.com",
+   "president": "B. Shivji Sudarsan",
+   "gensec": "G.K. Ajith",
+   "facebook": "",
+   "website": ""
+  },
+  {
+   "name": "Madhya Pradesh",
+   "address": "Thengadi Bhawan, Bharat Mata Chouraha, Bhadbhada Road, Bhopal-462003",
+   "phone": "0755-2764413",
+   "email": "bmsbhopl1955@gmail.com",
+   "president": "Sanjay Singh",
+   "gensec": "Kuldeep Gujar",
+   "facebook": "",
+   "website": ""
+  },
+  {
+   "name": "Maharashtra",
+   "address": "25, Ibrahim Mension, Dr. Ambedkar Road, Parel, Mumbai",
+   "phone": "022-24703283",
+   "email": "mahabms55@gmail.com",
+   "president": "Anil Dhumne",
+   "gensec": "Kiran Milgir",
+   "facebook": "",
+   "website": ""
+  },
+  {
+   "name": "Manipur",
+   "address": "Keishampat Thokchom Leikai, Imphal-795001",
+   "phone": "",
+   "email": "",
+   "president": "Sanatombi Devi",
+   "gensec": "Koijam Mandakini Devi",
+   "facebook": "",
+   "website": ""
+  },
+  {
+   "name": "Odisha",
+   "address": "VA/23/3, Unit-11, Ashok Nagar, Bhubaneswar-751009",
+   "phone": "0674-2531300",
+   "email": "bmsodisha2015@gmail.com",
+   "president": "Badal Moharana",
+   "gensec": "Prithviraj Panda",
+   "facebook": "",
+   "website": ""
+  },
+  {
+   "name": "Punjab",
+   "address": "Gooshala Road, Ludhiana",
+   "phone": "",
+   "email": "rnyadavbms@gmail.com",
+   "president": "Sunita Pathaniya",
+   "gensec": "Pavittar Singh",
+   "facebook": "",
+   "website": ""
+  },
+  {
+   "name": "Rajasthan",
+   "address": "Viswakarma Bhawan, 42, Patel Colony, C-Scheme, Jaipur-01",
+   "phone": "0141-2375666",
+   "email": "bms101raj@gmail.com",
+   "president": "Rajendra Singh Dabi",
+   "gensec": "Harimohan Sharma",
+   "facebook": "",
+   "website": ""
+  },
+  {
+   "name": "Tamil Nadu",
+   "address": "Kesavar Kudil, 5, Rangasayee Street, Perambur, Chennai-600011",
+   "phone": "044-45510095",
+   "email": "bmstamilnadu@gmail.com",
+   "president": "K. Venkata Raghavan",
+   "gensec": "G. Sankar",
+   "facebook": "",
+   "website": ""
+  },
+  {
+   "name": "Telangana",
+   "address": "Tilak Bhawan, TRT-141, Street No.9, Jawahar Nagar, Hyderabad-500020",
+   "phone": "040-27613866",
+   "email": "",
+   "president": "Kalal Srinivas",
+   "gensec": "TurpuRam Reddy",
+   "facebook": "",
+   "website": ""
+  },
+  {
+   "name": "Tripura",
+   "address": "Chandrapur, Opp. ISBT, Agartala-799008",
+   "phone": "0381-2950220",
+   "email": "bmstripurastate@gmail.com",
+   "president": "Debashree Kalai",
+   "gensec": "Tapan Kumar Dey",
+   "facebook": "",
+   "website": ""
+  },
+  {
+   "name": "Uttar Pradesh",
+   "address": "2, Naveen Market, Kanpur-208001",
+   "phone": "0512-2304883",
+   "email": "upbmskp@gmail.com",
+   "president": "Bindeshwari Rai",
+   "gensec": "Anil Kumar Upadhyaya",
+   "facebook": "",
+   "website": "https://upbms.org/"
+  },
+  {
+   "name": "Uttarakhand",
+   "address": "C61, Kavali Road, Dehradun-248001",
+   "phone": "0135-2650913",
+   "email": "",
+   "president": "Umeshchand Joshi",
+   "gensec": "Sumit Singhal",
+   "facebook": "",
+   "website": ""
+  },
+  {
+   "name": "West Bengal",
+   "address": "10, Kiran Shankar Roy Road, Kolkata-700001",
+   "phone": "033-22101717",
+   "email": "westbengalbms@gmail.com",
+   "president": "Pradip Bijoli",
+   "gensec": "Debasis Bhattacharya",
+   "facebook": "",
+   "website": ""
+  },
+  {
+   "name": "Vidarbha (Maharashtra)",
+   "address": "542, Late Dadasaheb Kamble Bhavan, Congress Nagar, Nagpur-440012",
+   "phone": "0712-2447101",
+   "email": "bmsvidarbhapradesh@gmail.com",
+   "president": "Ravindra Ganeshe",
+   "gensec": "Gajanan Gatlewar",
+   "facebook": "",
+   "website": ""
+  }
+ ]
+}
