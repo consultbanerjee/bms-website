@@ -47,3 +47,6 @@ footer.site .cols{margin:0!important;gap:0!important}
 footer.site h4{margin:0 0 2px!important;font-size:.95rem!important}
 footer.site .fone p{margin:0!important;font-size:.85rem!important;line-height:1.35!important}
 footer.site .bot{margin:8px 0 0!important;padding:8px 0 0!important;font-size:.72rem!important;line-height:1.4!important}
+
+/* search strip removed */
+.searchstrip{display:none!important}
