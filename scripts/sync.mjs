@@ -252,6 +252,39 @@ async function notices(nt) {
   log("notices: +" + added.length, "total", nt.items.length);
 }
 
+
+/* ---------- state units (Facebook pages via the Mac capture task, plus any state website with a WordPress feed) ---------- */
+const STMIN_RE = /minister|मंत्री|chief minister|मुख्यमंत्री|\bCM\b|governor|राज्यपाल|\bMLA\b|विधायक/i;
+async function stateUnits(gallery) {
+  const st = await readJson("states.json", { units: [] });
+  let added = 0;
+  const take = async (unit, id, date, caption, image, link) => {
+    caption = (caption || "").replace(/\s+/g, " ").trim();
+    if (!caption || !date) return;
+    const gid = "g-st-" + id, had = gallery.items.find((x) => x.id === gid);
+    let src = had && had.src && !/^https?:/i.test(had.src) ? had.src : image || "";
+    if (src && /^https?:/i.test(src)) { try { src = await download(src, `assets/gallery/state/${date.slice(0, 4)}/${gid.replace(/[^\w-]/g, "")}`); } catch { /* keep remote */ } }
+    if (!src) return;
+    if (!had) added++;
+    upsert(gallery.items, { id: gid, src, caption: (unit + ": " + caption).slice(0, 160), date, source: "state:" + unit, link: link || "", stateUnit: unit });
+  };
+  for (const u of st.units) {   // 1. state websites running WordPress
+    if (!u.website) continue;
+    try {
+      const posts = await (await fetch(u.website.replace(/\/$/, "") + "/wp-json/wp/v2/posts?per_page=10&_embed=wp:featuredmedia", { headers: { "user-agent": "BMS-site-sync" } })).json();
+      if (!Array.isArray(posts)) { log("state site n/a:", u.name); continue; }
+      for (const p of posts) {
+        const fm = p._embedded && p._embedded["wp:featuredmedia"] && p._embedded["wp:featuredmedia"][0];
+        await take(u.name, u.name.replace(/\W/g, "").toLowerCase() + "-" + p.id, (p.date || "").slice(0, 10), ((p.title && p.title.rendered) || "").replace(/<[^>]+>/g, "").replace(/&#8217;/g, "'").replace(/&amp;/g, "&"), fm && fm.source_url, p.link);
+      }
+    } catch (e) { log("state site n/a:", u.name); }
+  }
+  const sp = await readJson("state-posts.json", { posts: [] });   // 2. Facebook posts read daily by the Mac capture task
+  const slugU = new Map(st.units.map((u) => [u.name.toLowerCase(), u.name]));
+  for (const p of sp.posts || []) await take(slugU.get(String(p.state || "").toLowerCase()) || p.state, "fb-" + (p.id || ""), p.date, p.caption, p.image, p.link);
+  log("state units: +" + added + " photos from", (sp.posts || []).length, "captured posts");
+}
+
 const gallery = await readJson("gallery.json", { items: [] });
 const press = await readJson("press.json", { items: [] });
 const _t0 = Date.now(), _before = { gallery: new Set(gallery.items.map((x) => x.src || x.id)), press: new Set(press.items.map((x) => x.url || x.id)) };
@@ -266,6 +299,7 @@ for (const it of press.items) {
   }
 }
 await facebook(gallery, press, leaders);
+await stateUnits(gallery);
 const vids = await readJson("videos.json", { items: [] });
 await videos(vids);
 vids.items = vids.items.sort((a, b) => ((a.date || "") < (b.date || "") ? 1 : -1)).slice(0, 200); vids.updated = new Date().toISOString().slice(0, 10);
@@ -276,7 +310,7 @@ await notices(nts);
 await writeJson("notices.json", nts);
 const byDate = (a, b) => (a.date < b.date ? 1 : -1);
 const FOR_RE = /\bILO\b|international labour|ITUC|ambassador|embassy|foreign|BRICS|director[- ]general|\bIOE\b|OECD|delegates? from|दूतावास|राजदूत/i;
-for (const g of gallery.items) { g.ministers = isMinisterial(g.caption); g.cat = FOR_RE.test(g.caption || "") ? "foreign" : STATE_RE.test(g.caption || "") && !/union|central|केंद्र/i.test(g.caption || "") && MIN_RE.test(g.caption || "") ? "state" : g.ministers ? "union" : ""; }
+for (const g of gallery.items) { g.ministers = isMinisterial(g.caption) || (!!g.stateUnit && STMIN_RE.test(g.caption || "")); g.cat = FOR_RE.test(g.caption || "") ? "foreign" : g.stateUnit && STMIN_RE.test(g.caption || "") && !/union|central|केंद्र|prime minister/i.test(g.caption || "") ? "state" : STATE_RE.test(g.caption || "") && !/union|central|केंद्र/i.test(g.caption || "") && MIN_RE.test(g.caption || "") ? "state" : g.ministers ? "union" : ""; }
 gallery.items = gallery.items.sort(byDate).slice(0, MAX_GALLERY); gallery.updated = new Date().toISOString().slice(0, 10);
 press.items = press.items.sort(byDate).slice(0, MAX_PRESS); press.updated = gallery.updated;
 await writeJson("gallery.json", gallery); await writeJson("press.json", press); await writeJson("leaders.json", leaders);
