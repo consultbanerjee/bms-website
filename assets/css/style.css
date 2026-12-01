@@ -69,3 +69,4 @@ a.lbox,span.lbox{flex-direction:column!important;align-items:center!important;ju
 .lbox small{font-size:.82rem;color:#5a3a22;line-height:1.35}
 .lbox em{font-style:normal;margin-top:6px;background:#7A1F0B;color:#fff;padding:8px 26px;border-radius:8px;font-weight:700;font-size:.9rem}
 .lbox.off em{background:#999}
+.post p,.post li{font-size:12pt}.post h2,.post h3{font-size:14pt;font-weight:700}
