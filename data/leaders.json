@@ -265,8 +265,8 @@
    "group": "Organising Secretary",
    "phone": "",
    "email": "ganesh.mishra68@gmail.com",
-   "photo": "",
-   "photo_locked": false,
+   "photo": "assets/people/shri-ganesh-mishra.webp",
+   "photo_locked": true,
    "aliases": [
     "Ganesh Mishra"
    ],
