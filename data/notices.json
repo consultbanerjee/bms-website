@@ -1,7 +1,7 @@
 {
  "updated": "2026-12-02",
- "last_check": "2026-12-02T14:02:56.527Z",
- "checks": 57,
+ "last_check": "2026-12-02T15:28:19.976Z",
+ "checks": 58,
  "note": "Curated by Claude on 15 Nov 2026 from public sources; the daily job adds auto-detected items.",
  "items": [
   {
@@ -82,6 +82,38 @@
    "title": "Government and HPCL collaborate to strengthen implementation of new labour codes",
    "summary": "Reported by Lokmat Times. Open the notice for details and confirm in the official Gazette.",
    "source": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQX1lZTGEzb3JSVlI4czdDUVhmemdrVGhBY21FSlNMVlhjamFzaG9HTUVLYjI5RVIxTzNIRVBaXzEzSUZmWXhOd2lHcXpUd25BSVlyWjU1a0NyX0tvX0RxVk82bUJvSk5fWHRhb2VOUlhKM2FsaVJ4eWNJV2xQLVFWUDA2SlZib3oybzlKaUwtS1puZ09YbmllSjNqMUJoU0ZDXzVwY2NTVFhGaWJBdEhSSklYTmswZUY5d3ppSnh0R2ItRVdlZVpPZtIBzgFBVV95cUxOZWU0anVuaGFsR05rTjhQSTJXRDIyQkRHemhlYkxqRndoY0FfRldDMDZXd3RPY3ZBWkliOE5YU3A5RE9Ka2VzcnpRMGgzc3NZejlZMmdMSUNLSFN5RTF3YnBNMmFqc2kwZGhCbS1XX1BLam12NzFzQW4xWUtDanltM2NVNjZlUWRwMnp6OUJ1eHlnZ2dqN3JwVGhjczI5TmtvOTRNNzlBbzRXT2hEMl8zNWhYZVFzMFFsRzBNY2FjSWNPeHdJQWFVbXdkZzdwdw?oc=5",
+   "official": "https://labour.gov.in"
+  },
+  {
+   "id": "amx6a5yqc0",
+   "auto": true,
+   "added": "2026-12-02T15:28:18.708Z",
+   "tags": [],
+   "pdf": "",
+   "urgent": false,
+   "date": "2026-12-02",
+   "jurisdiction": "Central",
+   "state": "",
+   "category": "EPFO / ESIC",
+   "title": "HBCH&RC Muzaffarpur signs MoU with ESIC Patna for providing cancer diagnosis, treatment",
+   "summary": "Reported by ThePrint. Open the notice for details and confirm in the official Gazette.",
+   "source": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNWFNZVlVja25NUnhwUGpTWXAzZ3ZPTnBrR3BOX3luNWlyMHNoVlBhYXRmUWk0X0VmSXpWdU5uZlNObHh1cmNxYVdXazFzMzRpRm1WYS1DUzlrZk55ejA5eHZNT3ZwZUdLUjNlbnc0aUJWT2FlSTVoaFJndWZLX0ZYNVNIOXh3el9VUkc0amppeTZhQldaUWFKNGZta0VNTjFQMUlPQnU5MU12RTF5Y2UtM1kzSjU1Y1MzbDdET3dxYk56d9IBwgFBVV95cUxNWFNZVlVja25NUnhwUGpTWXAzZ3ZPTnBrR3BOX3luNWlyMHNoVlBhYXRmUWk0X0VmSXpWdU5uZlNObHh1cmNxYVdXazFzMzRpRm1WYS1DUzlrZk55ejA5eHZNT3ZwZUdLUjNlbnc0aUJWT2FlSTVoaFJndWZLX0ZYNVNIOXh3el9VUkc0amppeTZhQldaUWFKNGZta0VNTjFQMUlPQnU5MU12RTF5Y2UtM1kzSjU1Y1MzbDdET3dxYk56dw?oc=5",
+   "official": "https://labour.gov.in"
+  },
+  {
+   "id": "amx6a5z4t1",
+   "auto": true,
+   "added": "2026-12-02T15:28:19.229Z",
+   "tags": [],
+   "pdf": "",
+   "urgent": false,
+   "date": "2026-12-02",
+   "jurisdiction": "Central",
+   "state": "",
+   "category": "Codes & Rules",
+   "title": "Govt, HPCL engage to strengthen implementation of new labour codes",
+   "summary": "Reported by The Hawk. Open the notice for details and confirm in the official Gazette.",
+   "source": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNNHhZZFlHRXZ3WEFJejBDRFg4eDAyMjM2T3RQcFRCd2NjRDNxbUxFZEhrU05lZkhWYmN6aDYzdjRSU3JkMlVLMU9GaFNvZGU4NjA4NGRxSzJxOHZ4STlINlZieW5IU2hMNG1YRGNKai14NEVTWGIwdlRmZHg4ZmdtRnVaY1ZxQmZNdk1CZ2hKVzduZnNrNFFLeGV3Y1NobkdVM2VxeEtGbFBvQ0JWcmZ5aHVBYUk?oc=5",
    "official": "https://labour.gov.in"
   },
   {
@@ -1531,25 +1563,6 @@
    "curated": true
   },
   {
-   "id": "n003",
-   "date": "2026-11-01",
-   "approx": false,
-   "jurisdiction": "Central",
-   "state": "",
-   "category": "EPFO / ESIC",
-   "title": "EPFO: WhatsApp services and automatic settlement of inoperative accounts",
-   "summary": "From 1 Nov 2026 members can get balance and passbook on WhatsApp; inoperative EPF accounts are settled automatically (PIB release 2331157).",
-   "source": "https://www.corplawupdates.in/updates/epfo-ecr-filing-guide",
-   "official": "https://www.epfindia.gov.in",
-   "pdf": "",
-   "tags": [
-    "EPFO",
-    "Members"
-   ],
-   "urgent": false,
-   "curated": true
-  },
-  {
    "id": "n011",
    "date": "2026-11-01",
    "approx": true,
@@ -1569,22 +1582,22 @@
    "curated": true
   },
   {
-   "id": "n004",
-   "date": "2026-10-13",
+   "id": "n003",
+   "date": "2026-11-01",
    "approx": false,
    "jurisdiction": "Central",
    "state": "",
    "category": "EPFO / ESIC",
-   "title": "EPFO: ECR due date for September 2026 extended to 31 October",
-   "summary": "One-time extension from 15 October. For October 2026 wages the due date is Sunday 15 November 2026; no extension announced.",
+   "title": "EPFO: WhatsApp services and automatic settlement of inoperative accounts",
+   "summary": "From 1 Nov 2026 members can get balance and passbook on WhatsApp; inoperative EPF accounts are settled automatically (PIB release 2331157).",
    "source": "https://www.corplawupdates.in/updates/epfo-ecr-filing-guide",
    "official": "https://www.epfindia.gov.in",
    "pdf": "",
    "tags": [
     "EPFO",
-    "Deadline"
+    "Members"
    ],
-   "urgent": true,
+   "urgent": false,
    "curated": true
   },
   {
@@ -1603,6 +1616,25 @@
     "State rules"
    ],
    "urgent": false,
+   "curated": true
+  },
+  {
+   "id": "n004",
+   "date": "2026-10-13",
+   "approx": false,
+   "jurisdiction": "Central",
+   "state": "",
+   "category": "EPFO / ESIC",
+   "title": "EPFO: ECR due date for September 2026 extended to 31 October",
+   "summary": "One-time extension from 15 October. For October 2026 wages the due date is Sunday 15 November 2026; no extension announced.",
+   "source": "https://www.corplawupdates.in/updates/epfo-ecr-filing-guide",
+   "official": "https://www.epfindia.gov.in",
+   "pdf": "",
+   "tags": [
+    "EPFO",
+    "Deadline"
+   ],
+   "urgent": true,
    "curated": true
   },
   {
