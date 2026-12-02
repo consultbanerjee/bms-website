@@ -1,6 +1,35 @@
 {
  "runs": [
   {
+   "at": "2026-12-02T13:29:32.055Z",
+   "secs": 6,
+   "added": {
+    "press": 0,
+    "photos": 0,
+    "videos": 0,
+    "notices": 5
+   },
+   "totals": {
+    "press": 25,
+    "photos": 24,
+    "videos": 29,
+    "notices": 114,
+    "slides": 23
+   },
+   "new": [
+    "Notice: Chief Labour Commissioner (Central) engages with Hindustan Petroleum Corporation Limited t",
+    "Notice: Govt, HPCL Discuss Effective Implementation Of New Labour Codes",
+    "Notice: Shram Samvad: Mumbai City Regional Level Capacity-Building and Awareness Programme on Labo",
+    "Notice: Chief Labour Commissioner Holds Meeting with HPCL to Strengthen Implementation of Four Lab",
+    "Notice: Government and HPCL collaborate to strengthen implementation of new labour codes"
+   ],
+   "problems": [
+    "image skipped: https://www.bms.org.in/wp-content/uploads/2026/09/Photo-01-m download 404",
+    "cgit failed: fetch failed"
+   ],
+   "ok": false
+  },
+  {
    "at": "2026-12-02T05:29:35.972Z",
    "secs": 8,
    "added": {
@@ -405,5 +434,5 @@
    "ok": false
   }
  ],
- "updated": "2026-12-02T05:29:35.972Z"
+ "updated": "2026-12-02T13:29:32.055Z"
 }
