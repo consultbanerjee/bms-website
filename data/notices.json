@@ -1,7 +1,7 @@
 {
  "updated": "2026-12-02",
- "last_check": "2026-12-02T15:28:19.976Z",
- "checks": 58,
+ "last_check": "2026-12-02T15:31:35.664Z",
+ "checks": 59,
  "note": "Curated by Claude on 15 Nov 2026 from public sources; the daily job adds auto-detected items.",
  "items": [
   {
@@ -114,6 +114,38 @@
    "title": "Govt, HPCL engage to strengthen implementation of new labour codes",
    "summary": "Reported by The Hawk. Open the notice for details and confirm in the official Gazette.",
    "source": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNNHhZZFlHRXZ3WEFJejBDRFg4eDAyMjM2T3RQcFRCd2NjRDNxbUxFZEhrU05lZkhWYmN6aDYzdjRSU3JkMlVLMU9GaFNvZGU4NjA4NGRxSzJxOHZ4STlINlZieW5IU2hMNG1YRGNKai14NEVTWGIwdlRmZHg4ZmdtRnVaY1ZxQmZNdk1CZ2hKVzduZnNrNFFLeGV3Y1NobkdVM2VxeEtGbFBvQ0JWcmZ5aHVBYUk?oc=5",
+   "official": "https://labour.gov.in"
+  },
+  {
+   "id": "amx6aa5600",
+   "auto": true,
+   "added": "2026-12-02T15:31:33.672Z",
+   "tags": [],
+   "pdf": "",
+   "urgent": false,
+   "date": "2026-12-02",
+   "jurisdiction": "Central",
+   "state": "",
+   "category": "Codes & Rules",
+   "title": "Shram Samvad: Nagpur District Level Capacity-Building and Awareness Programme on Labour Codes",
+   "summary": "Reported by www.pib.gov.in. Open the notice for details and confirm in the official Gazette.",
+   "source": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9Qa3gxdS1CWmgtMUV4RlhqT0Q5ZktuQm5hUjRQZ3R0MDluc0NrTEJabHVpSVBDUksyamxBMkwtWm9sc1BQMHBqSXM4cVZobkdYNUJ4NWF5eGtwbnVpZkQzUkxQeVB5UTlDQmZaaVVxUXgxZ2JOam5wNTZVUzI?oc=5",
+   "official": "https://labour.gov.in"
+  },
+  {
+   "id": "amx6aa5j91",
+   "auto": true,
+   "added": "2026-12-02T15:31:34.149Z",
+   "tags": [],
+   "pdf": "",
+   "urgent": false,
+   "date": "2026-12-02",
+   "jurisdiction": "Central",
+   "state": "",
+   "category": "EPFO / ESIC",
+   "title": "EPFO retains 8.25% interest rate on PF deposits for 2025-26",
+   "summary": "Reported by DD News. Open the notice for details and confirm in the official Gazette.",
+   "source": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPdTFnVmFyMnlVQ2IxS3E3SEpDTUJDbzU5bXU0NUhMNzlxcDBSVllEdmNWVlE5TDNFM3BvRHJEN0NuZU0zbE5xN0tSN2hEcUV4SHV4RzBIUVI4SmZYeW4tYkhJdFcxRm01R2tVUlZvWktTV3hjMkZ2V0Z2b1lOby1lZWVuMjRPZVVINncwOA?oc=5",
    "official": "https://labour.gov.in"
   },
   {
@@ -1563,25 +1595,6 @@
    "curated": true
   },
   {
-   "id": "n011",
-   "date": "2026-11-01",
-   "approx": true,
-   "jurisdiction": "Central",
-   "state": "",
-   "category": "Tribunal",
-   "title": "CGIT special campaign for EPF appeals, 16–27 November 2026",
-   "summary": "Central Government Industrial Tribunal, Chennai has preponed listed EPF appeals for a special campaign; other CGIT benches have issued campaign notices too.",
-   "source": "https://apps.labour.gov.in/cgit/notices-circulars",
-   "official": "https://apps.labour.gov.in/cgit/notices-circulars",
-   "pdf": "",
-   "tags": [
-    "CGIT",
-    "EPF appeals"
-   ],
-   "urgent": true,
-   "curated": true
-  },
-  {
    "id": "n003",
    "date": "2026-11-01",
    "approx": false,
@@ -1601,21 +1614,22 @@
    "curated": true
   },
   {
-   "id": "n013",
-   "date": "2026-10-13",
-   "approx": false,
-   "jurisdiction": "State",
-   "state": "Mizoram",
-   "category": "Codes & Rules",
-   "title": "Mizoram notifies OSH and Social Security Code Rules, 2026",
-   "summary": "Gazette notifications of 13 Oct 2026 give Mizoram its own rules under two of the four Labour Codes.",
-   "source": "https://www.comply360.in/labor-law-library/gazette-notifications/",
-   "official": "https://egazette.gov.in",
+   "id": "n011",
+   "date": "2026-11-01",
+   "approx": true,
+   "jurisdiction": "Central",
+   "state": "",
+   "category": "Tribunal",
+   "title": "CGIT special campaign for EPF appeals, 16–27 November 2026",
+   "summary": "Central Government Industrial Tribunal, Chennai has preponed listed EPF appeals for a special campaign; other CGIT benches have issued campaign notices too.",
+   "source": "https://apps.labour.gov.in/cgit/notices-circulars",
+   "official": "https://apps.labour.gov.in/cgit/notices-circulars",
    "pdf": "",
    "tags": [
-    "State rules"
+    "CGIT",
+    "EPF appeals"
    ],
-   "urgent": false,
+   "urgent": true,
    "curated": true
   },
   {
@@ -1635,6 +1649,24 @@
     "Deadline"
    ],
    "urgent": true,
+   "curated": true
+  },
+  {
+   "id": "n013",
+   "date": "2026-10-13",
+   "approx": false,
+   "jurisdiction": "State",
+   "state": "Mizoram",
+   "category": "Codes & Rules",
+   "title": "Mizoram notifies OSH and Social Security Code Rules, 2026",
+   "summary": "Gazette notifications of 13 Oct 2026 give Mizoram its own rules under two of the four Labour Codes.",
+   "source": "https://www.comply360.in/labor-law-library/gazette-notifications/",
+   "official": "https://egazette.gov.in",
+   "pdf": "",
+   "tags": [
+    "State rules"
+   ],
+   "urgent": false,
    "curated": true
   },
   {
