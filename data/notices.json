@@ -1,7 +1,7 @@
 {
  "updated": "2026-12-03",
- "last_check": "2026-12-03T09:33:53.518Z",
- "checks": 87,
+ "last_check": "2026-12-03T11:27:48.950Z",
+ "checks": 88,
  "note": "Curated by Claude on 15 Nov 2026 from public sources; the daily job adds auto-detected items.",
  "items": [
   {
@@ -34,6 +34,22 @@
    "title": "Sri City Hospital: ESIC Takes Possession of Five Acres",
    "summary": "Reported by urbanacres.in. Open the notice for details and confirm in the official Gazette.",
    "source": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBjRlZHWkx1VjlvYll1RVNIcWR4ZmdEcXdGamZwakJ0ZmlyTXFrdHY3Rk54eWlmOFlqbGhoTWdSaWV4VnpNSUVEUE1menI0YUxWYmwwRjN6bEFoeDkxNGV5QjlCd3lYbUNWQ055cDQtcFAtenpMQXNNTXdB?oc=5",
+   "official": "https://labour.gov.in"
+  },
+  {
+   "id": "amx7h0iip0",
+   "auto": true,
+   "added": "2026-12-03T11:27:47.905Z",
+   "tags": [],
+   "pdf": "",
+   "urgent": false,
+   "date": "2026-12-03",
+   "jurisdiction": "Central",
+   "state": "",
+   "category": "Codes & Rules",
+   "title": "Shram Samvad: Mumbai Suburban (East) & (West) Regional Level Capacity-Building And Awareness Programme On Labour Codes.",
+   "summary": "Reported by TRIPURA STAR NEWS. Open the notice for details and confirm in the official Gazette.",
+   "source": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOWmJKdTYycEtjOVdudGpPdlB4d05SQkJLelpGc2lrMXlwUl9mbExDd085cFdhdDRCS3FNWThTWTViUE5SMEhxZklERFJ3SFlmdlBXTWFnZk9IN2xpT0hzUldYdHctNERXX2tHVzFhcjhGMUhqdW5NbzEyUEVsaDk3WTR5TWhTYUhoS01PWlRfQVNfXzkyS25NRkhyVGltT2d1QVBQbVg4ODkyMmdFWGN6Vk1RdzJBV1F1MjV0aTd0NW8yb2VmTk0yNnF1cU1mSVdUQllXS0U5RFo2Vkdi?oc=5",
    "official": "https://labour.gov.in"
   },
   {
@@ -1643,25 +1659,6 @@
    "curated": true
   },
   {
-   "id": "n003",
-   "date": "2026-11-01",
-   "approx": false,
-   "jurisdiction": "Central",
-   "state": "",
-   "category": "EPFO / ESIC",
-   "title": "EPFO: WhatsApp services and automatic settlement of inoperative accounts",
-   "summary": "From 1 Nov 2026 members can get balance and passbook on WhatsApp; inoperative EPF accounts are settled automatically (PIB release 2331157).",
-   "source": "https://www.corplawupdates.in/updates/epfo-ecr-filing-guide",
-   "official": "https://www.epfindia.gov.in",
-   "pdf": "",
-   "tags": [
-    "EPFO",
-    "Members"
-   ],
-   "urgent": false,
-   "curated": true
-  },
-  {
    "id": "n011",
    "date": "2026-11-01",
    "approx": true,
@@ -1681,22 +1678,22 @@
    "curated": true
   },
   {
-   "id": "n004",
-   "date": "2026-10-13",
+   "id": "n003",
+   "date": "2026-11-01",
    "approx": false,
    "jurisdiction": "Central",
    "state": "",
    "category": "EPFO / ESIC",
-   "title": "EPFO: ECR due date for September 2026 extended to 31 October",
-   "summary": "One-time extension from 15 October. For October 2026 wages the due date is Sunday 15 November 2026; no extension announced.",
+   "title": "EPFO: WhatsApp services and automatic settlement of inoperative accounts",
+   "summary": "From 1 Nov 2026 members can get balance and passbook on WhatsApp; inoperative EPF accounts are settled automatically (PIB release 2331157).",
    "source": "https://www.corplawupdates.in/updates/epfo-ecr-filing-guide",
    "official": "https://www.epfindia.gov.in",
    "pdf": "",
    "tags": [
     "EPFO",
-    "Deadline"
+    "Members"
    ],
-   "urgent": true,
+   "urgent": false,
    "curated": true
   },
   {
@@ -1715,6 +1712,25 @@
     "State rules"
    ],
    "urgent": false,
+   "curated": true
+  },
+  {
+   "id": "n004",
+   "date": "2026-10-13",
+   "approx": false,
+   "jurisdiction": "Central",
+   "state": "",
+   "category": "EPFO / ESIC",
+   "title": "EPFO: ECR due date for September 2026 extended to 31 October",
+   "summary": "One-time extension from 15 October. For October 2026 wages the due date is Sunday 15 November 2026; no extension announced.",
+   "source": "https://www.corplawupdates.in/updates/epfo-ecr-filing-guide",
+   "official": "https://www.epfindia.gov.in",
+   "pdf": "",
+   "tags": [
+    "EPFO",
+    "Deadline"
+   ],
+   "urgent": true,
    "curated": true
   },
   {
