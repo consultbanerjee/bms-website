@@ -1,6 +1,32 @@
 {
  "runs": [
   {
+   "at": "2026-12-03T14:26:37.738Z",
+   "secs": 6,
+   "added": {
+    "press": 0,
+    "photos": 0,
+    "videos": 0,
+    "notices": 2
+   },
+   "totals": {
+    "press": 25,
+    "photos": 24,
+    "videos": 29,
+    "notices": 124,
+    "slides": 23
+   },
+   "new": [
+    "Notice: Delhi notifies Code on Wages Rules, 2026; lays down framework for minimum wages, overtime,",
+    "Notice: Labour Department inspects 125 workplaces"
+   ],
+   "problems": [
+    "image skipped: https://www.bms.org.in/wp-content/uploads/2026/09/Photo-01-m download 404",
+    "cgit failed: fetch failed"
+   ],
+   "ok": false
+  },
+  {
    "at": "2026-12-03T13:30:14.917Z",
    "secs": 7,
    "added": {
@@ -1253,5 +1279,5 @@
    "ok": false
   }
  ],
- "updated": "2026-12-03T13:30:14.917Z"
+ "updated": "2026-12-03T14:26:37.738Z"
 }

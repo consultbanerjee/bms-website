@@ -1,7 +1,7 @@
 {
  "updated": "2026-12-03",
- "last_check": "2026-12-03T13:30:14.914Z",
- "checks": 91,
+ "last_check": "2026-12-03T14:26:37.735Z",
+ "checks": 92,
  "note": "Curated by Claude on 15 Nov 2026 from public sources; the daily job adds auto-detected items.",
  "items": [
   {
@@ -50,6 +50,38 @@
    "title": "Shram Samvad: Mumbai Suburban (East) & (West) Regional Level Capacity-Building And Awareness Programme On Labour Codes.",
    "summary": "Reported by TRIPURA STAR NEWS. Open the notice for details and confirm in the official Gazette.",
    "source": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOWmJKdTYycEtjOVdudGpPdlB4d05SQkJLelpGc2lrMXlwUl9mbExDd085cFdhdDRCS3FNWThTWTViUE5SMEhxZklERFJ3SFlmdlBXTWFnZk9IN2xpT0hzUldYdHctNERXX2tHVzFhcjhGMUhqdW5NbzEyUEVsaDk3WTR5TWhTYUhoS01PWlRfQVNfXzkyS25NRkhyVGltT2d1QVBQbVg4ODkyMmdFWGN6Vk1RdzJBV1F1MjV0aTd0NW8yb2VmTk0yNnF1cU1mSVdUQllXS0U5RFo2Vkdi?oc=5",
+   "official": "https://labour.gov.in"
+  },
+  {
+   "id": "amx7neg650",
+   "auto": true,
+   "added": "2026-12-03T14:26:35.741Z",
+   "tags": [],
+   "pdf": "",
+   "urgent": false,
+   "date": "2026-12-03",
+   "jurisdiction": "State",
+   "state": "Delhi",
+   "category": "Minimum Wages",
+   "title": "Delhi notifies Code on Wages Rules, 2026; lays down framework for minimum wages, overtime, bonus",
+   "summary": "Reported by ThePrint. Open the notice for details and confirm in the official Gazette.",
+   "source": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQU1hOQmhNbFA4S0YyRUx4dWV5Ri12dTNKOEpFRmVLWlI5cnZUdzZkU29DaEVMb0FEeFZlWXpZVHVmX0p3YWlJMlJwUFR4M3JvYm1qUkFQS01YRVppOThLY2lJRm9VQlY1VmlEX0theXU3NVJ6WTUtajBCY3FhZ2dHb3JrVVdQNDhzdHlRY2dkU0psaWFsRXg4aVFFU0p5cFMycmNuXzZuM3RMN05XWk5yVHFJbTlfYjVscGx0Zi1ZVFZNZWVaYlHSAcsBQVVfeXFMTUlxNFI3SjVFbGVNMng1blFiNFhDZlFKaEhEeU0tZ0Y4eXAtVlQza293cHpzZzdrSXozWElES1NTdnV6M1VXa2h0bUpZdHk2QVk4dzU2ekxkb1N0ZUxDNlI4UXNOeS1RbkNHa3luRkFmT00teU5YRENOclh3elZqSmIweVF5N24weUQzQ2w2RVNLLXc3dllBeXRTWjZqM0UyRTNINHlaRFp5eFFpeXlRQ19UUTI3LWxyNVhvVm9PRldJZC1DSUdoeTVMUEE?oc=5",
+   "official": "https://egazette.gov.in"
+  },
+  {
+   "id": "amx7negwh1",
+   "auto": true,
+   "added": "2026-12-03T14:26:36.689Z",
+   "tags": [],
+   "pdf": "",
+   "urgent": false,
+   "date": "2026-12-03",
+   "jurisdiction": "Central",
+   "state": "",
+   "category": "Gazette",
+   "title": "Labour Department inspects 125 workplaces",
+   "summary": "Reported by The Nation (Pakistan ). Open the notice for details and confirm in the official Gazette.",
+   "source": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPc2lERnphdUdVQUhMOHJELUhzRjVYMDBad09MM2FRTzEzNGZNTFpzekpNdUZ3WUZINzBQcldHU1dYRDdMcnRiOUxncl81VTVZQVdOZk51RF9WRmx6NkFkbThNWDY5aFBmUHdkTGxSWGRRcHdORkp3N25OcGVTbUdJUU1FWGdGQQ?oc=5",
    "official": "https://labour.gov.in"
   },
   {
@@ -1659,25 +1691,6 @@
    "curated": true
   },
   {
-   "id": "n003",
-   "date": "2026-11-01",
-   "approx": false,
-   "jurisdiction": "Central",
-   "state": "",
-   "category": "EPFO / ESIC",
-   "title": "EPFO: WhatsApp services and automatic settlement of inoperative accounts",
-   "summary": "From 1 Nov 2026 members can get balance and passbook on WhatsApp; inoperative EPF accounts are settled automatically (PIB release 2331157).",
-   "source": "https://www.corplawupdates.in/updates/epfo-ecr-filing-guide",
-   "official": "https://www.epfindia.gov.in",
-   "pdf": "",
-   "tags": [
-    "EPFO",
-    "Members"
-   ],
-   "urgent": false,
-   "curated": true
-  },
-  {
    "id": "n011",
    "date": "2026-11-01",
    "approx": true,
@@ -1697,22 +1710,22 @@
    "curated": true
   },
   {
-   "id": "n004",
-   "date": "2026-10-13",
+   "id": "n003",
+   "date": "2026-11-01",
    "approx": false,
    "jurisdiction": "Central",
    "state": "",
    "category": "EPFO / ESIC",
-   "title": "EPFO: ECR due date for September 2026 extended to 31 October",
-   "summary": "One-time extension from 15 October. For October 2026 wages the due date is Sunday 15 November 2026; no extension announced.",
+   "title": "EPFO: WhatsApp services and automatic settlement of inoperative accounts",
+   "summary": "From 1 Nov 2026 members can get balance and passbook on WhatsApp; inoperative EPF accounts are settled automatically (PIB release 2331157).",
    "source": "https://www.corplawupdates.in/updates/epfo-ecr-filing-guide",
    "official": "https://www.epfindia.gov.in",
    "pdf": "",
    "tags": [
     "EPFO",
-    "Deadline"
+    "Members"
    ],
-   "urgent": true,
+   "urgent": false,
    "curated": true
   },
   {
@@ -1731,6 +1744,25 @@
     "State rules"
    ],
    "urgent": false,
+   "curated": true
+  },
+  {
+   "id": "n004",
+   "date": "2026-10-13",
+   "approx": false,
+   "jurisdiction": "Central",
+   "state": "",
+   "category": "EPFO / ESIC",
+   "title": "EPFO: ECR due date for September 2026 extended to 31 October",
+   "summary": "One-time extension from 15 October. For October 2026 wages the due date is Sunday 15 November 2026; no extension announced.",
+   "source": "https://www.corplawupdates.in/updates/epfo-ecr-filing-guide",
+   "official": "https://www.epfindia.gov.in",
+   "pdf": "",
+   "tags": [
+    "EPFO",
+    "Deadline"
+   ],
+   "urgent": true,
    "curated": true
   },
   {
