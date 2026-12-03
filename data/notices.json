@@ -1,7 +1,7 @@
 {
  "updated": "2026-12-03",
- "last_check": "2026-12-03T14:26:37.735Z",
- "checks": 92,
+ "last_check": "2026-12-03T18:24:00.194Z",
+ "checks": 93,
  "note": "Curated by Claude on 15 Nov 2026 from public sources; the daily job adds auto-detected items.",
  "items": [
   {
@@ -83,6 +83,38 @@
    "summary": "Reported by The Nation (Pakistan ). Open the notice for details and confirm in the official Gazette.",
    "source": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPc2lERnphdUdVQUhMOHJELUhzRjVYMDBad09MM2FRTzEzNGZNTFpzekpNdUZ3WUZINzBQcldHU1dYRDdMcnRiOUxncl81VTVZQVdOZk51RF9WRmx6NkFkbThNWDY5aFBmUHdkTGxSWGRRcHdORkp3N25OcGVTbUdJUU1FWGdGQQ?oc=5",
    "official": "https://labour.gov.in"
+  },
+  {
+   "id": "amx7vvptr0",
+   "auto": true,
+   "added": "2026-12-03T18:23:58.335Z",
+   "tags": [],
+   "pdf": "",
+   "urgent": false,
+   "date": "2026-12-03",
+   "jurisdiction": "State",
+   "state": "Delhi",
+   "category": "Codes & Rules",
+   "title": "8-hour work day, staff entitled to one weekly off: Delhi govt notifies wage rules | Latest News Delhi",
+   "summary": "Reported by Hindustan Times. Open the notice for details and confirm in the official Gazette.",
+   "source": "https://news.google.com/rss/articles/CBMigwJBVV95cUxQc1ZlUHFjLXp2WkJLbzZoVlZfWEhHd3FOMkZFM0E1ZFZTd3pZM0NyWDFLS3c1aE9sLTNsQUtrRk50ZDNZS0oxUk5WYWJhc2pDUWhEc0NDbjNiWVJwaFBBUkdDWVFkS2FsRGhuWTdjampkUmpRYlpDUE1uME1HMWR4aTlSdHJaN2hkR1p0dUI5VTBCNU03cU1ZQ2YycTlyakpIdHBGLW1iYjFvWGg0dFIwNG5XeDFsM0puTVFtZUwxaVBlVzdUWVZ0UzZqbGQ5enphQkRSYTZKWVZqSDRRYk9IclRkdkM2bWk0Mk9jSG1NV2I4ay1iM0JwSHJrOEN4MFppLU1J0gGIAkFVX3lxTE91T1JJVDlwQzFITTNXU2k3OTRveWRaWUlyTWpDcHRYeDFZSXZ2VUdMVDZqSW0xLWV2Q2FJTlp1TGJYUnlOZ25OcEhhdXN3RklzS24wRld5ZXlWdl9HWHdjelB2eTVwOVk3NENhUE5YcHE1VWc4U2phZDVrOWpXWkdDWUdleHZtbUZycWR1aG1GbHNFYmV1RlpTaHJZaEs0OExOemNoZU9iUDBScEpUNVREWkxIQ3FhTklRWHd6Wm5QY3VpaDJWS2NLRnNsNmFjWVI2dDh5QWp1X2lmU21yM3RVMkhJdjdzUTVkU2xhYWVsT0lGY1d5eGREbElmTWs2NDhSZ2JzNC04Xw?oc=5",
+   "official": "https://egazette.gov.in"
+  },
+  {
+   "id": "amx7vvqoz1",
+   "auto": true,
+   "added": "2026-12-03T18:23:59.459Z",
+   "tags": [],
+   "pdf": "",
+   "urgent": false,
+   "date": "2026-12-03",
+   "jurisdiction": "State",
+   "state": "Maharashtra",
+   "category": "Codes & Rules",
+   "title": "Shram Samvad: Centre, Maharashtra Govt Organise Regional-Level Labour Codes Awareness Programme in Mumbai",
+   "summary": "Reported by Indian Masterminds. Open the notice for details and confirm in the official Gazette.",
+   "source": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNcktEN1RjUlRQM2Q4M3g2SXpUN0Z4OEl1RTBpay1MQXNhaEhzNGVGTFhvMnh2a2tiVXJJVEpacFF0Ny1Bdl9OcnloQnVJTVZCODg5WkJwT1F2MUdYeUlfY3lKMmNvTFo1NmdrTEY2dUFUbGpFamRwVkhXMFZhQzVYNjdBamJVeklYblZlVFc4WUtIdFgxeU1BQkVRYw?oc=5",
+   "official": "https://egazette.gov.in"
   },
   {
    "id": "amx65x77l0",
@@ -1691,25 +1723,6 @@
    "curated": true
   },
   {
-   "id": "n011",
-   "date": "2026-11-01",
-   "approx": true,
-   "jurisdiction": "Central",
-   "state": "",
-   "category": "Tribunal",
-   "title": "CGIT special campaign for EPF appeals, 16–27 November 2026",
-   "summary": "Central Government Industrial Tribunal, Chennai has preponed listed EPF appeals for a special campaign; other CGIT benches have issued campaign notices too.",
-   "source": "https://apps.labour.gov.in/cgit/notices-circulars",
-   "official": "https://apps.labour.gov.in/cgit/notices-circulars",
-   "pdf": "",
-   "tags": [
-    "CGIT",
-    "EPF appeals"
-   ],
-   "urgent": true,
-   "curated": true
-  },
-  {
    "id": "n003",
    "date": "2026-11-01",
    "approx": false,
@@ -1729,21 +1742,22 @@
    "curated": true
   },
   {
-   "id": "n013",
-   "date": "2026-10-13",
-   "approx": false,
-   "jurisdiction": "State",
-   "state": "Mizoram",
-   "category": "Codes & Rules",
-   "title": "Mizoram notifies OSH and Social Security Code Rules, 2026",
-   "summary": "Gazette notifications of 13 Oct 2026 give Mizoram its own rules under two of the four Labour Codes.",
-   "source": "https://www.comply360.in/labor-law-library/gazette-notifications/",
-   "official": "https://egazette.gov.in",
+   "id": "n011",
+   "date": "2026-11-01",
+   "approx": true,
+   "jurisdiction": "Central",
+   "state": "",
+   "category": "Tribunal",
+   "title": "CGIT special campaign for EPF appeals, 16–27 November 2026",
+   "summary": "Central Government Industrial Tribunal, Chennai has preponed listed EPF appeals for a special campaign; other CGIT benches have issued campaign notices too.",
+   "source": "https://apps.labour.gov.in/cgit/notices-circulars",
+   "official": "https://apps.labour.gov.in/cgit/notices-circulars",
    "pdf": "",
    "tags": [
-    "State rules"
+    "CGIT",
+    "EPF appeals"
    ],
-   "urgent": false,
+   "urgent": true,
    "curated": true
   },
   {
@@ -1763,6 +1777,24 @@
     "Deadline"
    ],
    "urgent": true,
+   "curated": true
+  },
+  {
+   "id": "n013",
+   "date": "2026-10-13",
+   "approx": false,
+   "jurisdiction": "State",
+   "state": "Mizoram",
+   "category": "Codes & Rules",
+   "title": "Mizoram notifies OSH and Social Security Code Rules, 2026",
+   "summary": "Gazette notifications of 13 Oct 2026 give Mizoram its own rules under two of the four Labour Codes.",
+   "source": "https://www.comply360.in/labor-law-library/gazette-notifications/",
+   "official": "https://egazette.gov.in",
+   "pdf": "",
+   "tags": [
+    "State rules"
+   ],
+   "urgent": false,
    "curated": true
   },
   {
