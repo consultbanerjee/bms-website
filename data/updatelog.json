@@ -1,6 +1,36 @@
 {
  "runs": [
   {
+   "at": "2026-12-04T23:26:31.141Z",
+   "secs": 6,
+   "added": {
+    "press": 0,
+    "photos": 0,
+    "videos": 0,
+    "notices": 6
+   },
+   "totals": {
+    "press": 25,
+    "photos": 24,
+    "videos": 29,
+    "notices": 132,
+    "slides": 23
+   },
+   "new": [
+    "Notice: VISHWAS, 2026: Rationalising Penal Damages and De-Escalating Social Security Litigation Un",
+    "Notice: MP Jagadish Shettar Seeks 9.67 Crore Sports Facilities And ESIC Office For Belagavi",
+    "Notice: Government, HPCL Discuss Labour Code Implementation",
+    "Notice: Premature Transfer Without Valid Reason: High Court Fines Labour Commissioner 1 Lakh",
+    "Notice: Ministry Of Labour Notifies ESI Wage Ceiling And Defines Exempted Employee Under The Code ",
+    "Notice: Delhi Govt notifies wage rules, caps weekly working at 48 hrs"
+   ],
+   "problems": [
+    "image skipped: https://www.bms.org.in/wp-content/uploads/2026/09/Photo-01-m download 404",
+    "cgit failed: fetch failed"
+   ],
+   "ok": false
+  },
+  {
    "at": "2026-12-03T18:24:00.198Z",
    "secs": 6,
    "added": {
@@ -1305,5 +1335,5 @@
    "ok": false
   }
  ],
- "updated": "2026-12-03T18:24:00.198Z"
+ "updated": "2026-12-04T23:26:31.141Z"
 }

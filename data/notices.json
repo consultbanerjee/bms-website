@@ -1,9 +1,73 @@
 {
- "updated": "2026-12-03",
- "last_check": "2026-12-03T18:24:00.194Z",
- "checks": 93,
+ "updated": "2026-12-04",
+ "last_check": "2026-12-04T23:26:31.137Z",
+ "checks": 94,
  "note": "Curated by Claude on 15 Nov 2026 from public sources; the daily job adds auto-detected items.",
  "items": [
+  {
+   "id": "amx9m4lju0",
+   "auto": true,
+   "added": "2026-12-04T23:26:28.890Z",
+   "tags": [],
+   "pdf": "",
+   "urgent": false,
+   "date": "2026-12-04",
+   "jurisdiction": "Central",
+   "state": "",
+   "category": "EPFO / ESIC",
+   "title": "VISHWAS, 2026: Rationalising Penal Damages and De-Escalating Social Security Litigation Under EPFO",
+   "summary": "Reported by IMPRI Impact and Policy Research Institute. Open the notice for details and confirm in the official Gazette.",
+   "source": "https://news.google.com/rss/articles/CBMicEFVX3lxTE85Skgzbm9NM0FBVTBpZjdQRWZXb0k1VEdhR2dweVdCbHpXTGd1THRPcHA1VVFaeVEtakRBTGNEWWtRUkg3ZmxfOWM2SHp5cHo0Mk0taHBXa2FKN1JSNTRmb2xlZkYwT3VTTkJodEo2SWQ?oc=5",
+   "official": "https://labour.gov.in"
+  },
+  {
+   "id": "amx9m4maq3",
+   "auto": true,
+   "added": "2026-12-04T23:26:29.858Z",
+   "tags": [],
+   "pdf": "",
+   "urgent": false,
+   "date": "2026-12-04",
+   "jurisdiction": "Central",
+   "state": "",
+   "category": "EPFO / ESIC",
+   "title": "MP Jagadish Shettar Seeks 9.67 Crore Sports Facilities And ESIC Office For Belagavi",
+   "summary": "Reported by All About Belgaum. Open the notice for details and confirm in the official Gazette.",
+   "source": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPdG9oYVY3aFVpWjZOZWc5dkhDb0s4WkNHeE4wRWxuc1VicTczaWFmUGtYbHBOYjJBR3dqelBWcGNDajFfYnhFMzl5TEVtZlZjd1ppVWw2YjdLLV9NUC1aM3c3WVhqQkQ3RXV5eTU2b2Z4VjdGZFFzMU5QbE42QzJueU9YSkJrb3pxM0I2ZXo3Tkp5Ull4bktLdzIxQW8wNnBnSlBCNWhUaXk0Nm5vQUxXaGhfcDNBVVhp?oc=5",
+   "official": "https://labour.gov.in"
+  },
+  {
+   "id": "amx9m4mqq4",
+   "auto": true,
+   "added": "2026-12-04T23:26:30.434Z",
+   "tags": [],
+   "pdf": "",
+   "urgent": false,
+   "date": "2026-12-04",
+   "jurisdiction": "Central",
+   "state": "",
+   "category": "Codes & Rules",
+   "title": "Government, HPCL Discuss Labour Code Implementation",
+   "summary": "Reported by BW People. Open the notice for details and confirm in the official Gazette.",
+   "source": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPQVRDUk9WRTF4TjV0b24tYU55ZVEtRHcxM2xXQ3JySDZ3QlY3Q0pNNUpqSVJNOTF2UVRSSFF1NV82QThkNjlTeXlZTEZ6ckxDaWN0N05XMS1Nek1rREpTSVpGMUFzN3B6Z2doYmhpMWNOZTBKQjU5WVdXQTVfZTlSNVNjSGd2NDJhUWJ2eDdvTzdTazg?oc=5",
+   "official": "https://labour.gov.in"
+  },
+  {
+   "id": "amx9m4mqq5",
+   "auto": true,
+   "added": "2026-12-04T23:26:30.434Z",
+   "tags": [],
+   "pdf": "",
+   "urgent": false,
+   "date": "2026-12-04",
+   "jurisdiction": "Central",
+   "state": "",
+   "category": "Gazette",
+   "title": "Premature Transfer Without Valid Reason: High Court Fines Labour Commissioner 1 Lakh",
+   "summary": "Reported by ETV Bharat. Open the notice for details and confirm in the official Gazette.",
+   "source": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQMGFSakFXcVI4eFlPVkw4WXpwOHE4dklWQUpDSXRPZ0VNRzdKdXFLa25KUW9mRVRsZXRSYnJPbmdlTDBGc29aUTRHV2NocFdkZk9qeDNNUVJNcS1TSHU3elRISGtTdkZhd3VDTUI2X3ptUDE1VWhrelRzNWIyM210aU5UNi1Pc0prZ0prUEJWejRkaVpyVjB2dmdxRGkyVFpvcl9McEltRk40RUw4ckF1cjh6dEstWTJkUWRlejczUWpwdXYzUFQxWW9ieU1lcWowVi1pdEJZQdIB3AFBVV95cUxNdEdlNEZBb0R0TTRfT24tNldMSVhVY0t0aGlYaWdsaEFEUUNQYmtfMXFidUFmYU41TWpwRW9Zd296YnZfZ3RKSzZ5Zm5RLTBrejlQdXZZQ3ZEdWtoNG11Um1Wb2l4eThjZTNOUzRjRWItbTVXeG5tV3hyZWZtRVpndEUyTUFSWXVuY1g1VnBvdWxkVkxKdWNXUEhPaXF3V1NlLUtja1VkVllZODBRdUlGMDV6ckw5cF8yeEU5b2lvVktYN0V0ZzlwZmhIUGs1cGVwdEQxbGtfT2ZpcEN5?oc=5",
+   "official": "https://labour.gov.in"
+  },
   {
    "id": "amx6xxo9h0",
    "auto": true,
@@ -114,6 +178,38 @@
    "title": "Shram Samvad: Centre, Maharashtra Govt Organise Regional-Level Labour Codes Awareness Programme in Mumbai",
    "summary": "Reported by Indian Masterminds. Open the notice for details and confirm in the official Gazette.",
    "source": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNcktEN1RjUlRQM2Q4M3g2SXpUN0Z4OEl1RTBpay1MQXNhaEhzNGVGTFhvMnh2a2tiVXJJVEpacFF0Ny1Bdl9OcnloQnVJTVZCODg5WkJwT1F2MUdYeUlfY3lKMmNvTFo1NmdrTEY2dUFUbGpFamRwVkhXMFZhQzVYNjdBamJVeklYblZlVFc4WUtIdFgxeU1BQkVRYw?oc=5",
+   "official": "https://egazette.gov.in"
+  },
+  {
+   "id": "amx9m4lju1",
+   "auto": true,
+   "added": "2026-12-04T23:26:28.890Z",
+   "tags": [],
+   "pdf": "",
+   "urgent": false,
+   "date": "2026-12-03",
+   "jurisdiction": "Central",
+   "state": "",
+   "category": "Codes & Rules",
+   "title": "Ministry Of Labour Notifies ESI Wage Ceiling And Defines Exempted Employee Under The Code On Social Security",
+   "summary": "Reported by Legal 500. Open the notice for details and confirm in the official Gazette.",
+   "source": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxNc0xjRl9rWXc1ZkJEVldySGVJMi1YTXNPZmtMYTFFYV9Hd2dmYjU3NDNoWF83LUhkU0ctenJlLWIzVzlqQUozZUNwNHQtb2UxNGZDd3Z1U1B0QmZDVmZQalplNkVSOUhkUGVPX1htanFtN2hSSGEwc2ExdmktWV9mZ3NIZjBoSGJNODc0YVN1Ry1XS1VrMXREckFGMGVPeWhaaDRGVVpHWWVjdEJrNHprN2ZUN0RlNFRPUXdmUGtMdkFQR0VDWm5GbGhUeGw3d2ZoU3Fub2dzbllYcHBCekQ0MXhCZmQxY2piUmRiUWMxUVhpZTBjX0w3MjJyQ25naWM?oc=5",
+   "official": "https://labour.gov.in"
+  },
+  {
+   "id": "amx9m4ls82",
+   "auto": true,
+   "added": "2026-12-04T23:26:29.192Z",
+   "tags": [],
+   "pdf": "",
+   "urgent": false,
+   "date": "2026-12-03",
+   "jurisdiction": "State",
+   "state": "Delhi",
+   "category": "Codes & Rules",
+   "title": "Delhi Govt notifies wage rules, caps weekly working at 48 hrs",
+   "summary": "Reported by The Tribune. Open the notice for details and confirm in the official Gazette.",
+   "source": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQTXc5M1U5cjdBbFZIVW91XzI4anZFdjU2b2JDVlpZaUk3cGdNdTFoU3VqV1AyS2F6dlFJZ1pDZldCVTlrOG5DM2VjR0JSUDl2NWR3eWxfLTdvSkNFWGxFUWtMUDcyanVYZWN4Sm5veC1fVHVVY3p2bXFwdmJYQkFrcnhpQ0pVeDI2WGp0dHd1UWVWS1c2WXh3by1zWkNrcGRwOEl6RHkxRdIBpwFBVV95cUxQTXc5M1U5cjdBbFZIVW91XzI4anZFdjU2b2JDVlpZaUk3cGdNdTFoU3VqV1AyS2F6dlFJZ1pDZldCVTlrOG5DM2VjR0JSUDl2NWR3eWxfLTdvSkNFWGxFUWtMUDcyanVYZWN4Sm5veC1fVHVVY3p2bXFwdmJYQkFrcnhpQ0pVeDI2WGp0dHd1UWVWS1c2WXh3by1zWkNrcGRwOEl6RHkxRQ?oc=5",
    "official": "https://egazette.gov.in"
   },
   {
@@ -1723,25 +1819,6 @@
    "curated": true
   },
   {
-   "id": "n003",
-   "date": "2026-11-01",
-   "approx": false,
-   "jurisdiction": "Central",
-   "state": "",
-   "category": "EPFO / ESIC",
-   "title": "EPFO: WhatsApp services and automatic settlement of inoperative accounts",
-   "summary": "From 1 Nov 2026 members can get balance and passbook on WhatsApp; inoperative EPF accounts are settled automatically (PIB release 2331157).",
-   "source": "https://www.corplawupdates.in/updates/epfo-ecr-filing-guide",
-   "official": "https://www.epfindia.gov.in",
-   "pdf": "",
-   "tags": [
-    "EPFO",
-    "Members"
-   ],
-   "urgent": false,
-   "curated": true
-  },
-  {
    "id": "n011",
    "date": "2026-11-01",
    "approx": true,
@@ -1761,22 +1838,22 @@
    "curated": true
   },
   {
-   "id": "n004",
-   "date": "2026-10-13",
+   "id": "n003",
+   "date": "2026-11-01",
    "approx": false,
    "jurisdiction": "Central",
    "state": "",
    "category": "EPFO / ESIC",
-   "title": "EPFO: ECR due date for September 2026 extended to 31 October",
-   "summary": "One-time extension from 15 October. For October 2026 wages the due date is Sunday 15 November 2026; no extension announced.",
+   "title": "EPFO: WhatsApp services and automatic settlement of inoperative accounts",
+   "summary": "From 1 Nov 2026 members can get balance and passbook on WhatsApp; inoperative EPF accounts are settled automatically (PIB release 2331157).",
    "source": "https://www.corplawupdates.in/updates/epfo-ecr-filing-guide",
    "official": "https://www.epfindia.gov.in",
    "pdf": "",
    "tags": [
     "EPFO",
-    "Deadline"
+    "Members"
    ],
-   "urgent": true,
+   "urgent": false,
    "curated": true
   },
   {
@@ -1795,6 +1872,25 @@
     "State rules"
    ],
    "urgent": false,
+   "curated": true
+  },
+  {
+   "id": "n004",
+   "date": "2026-10-13",
+   "approx": false,
+   "jurisdiction": "Central",
+   "state": "",
+   "category": "EPFO / ESIC",
+   "title": "EPFO: ECR due date for September 2026 extended to 31 October",
+   "summary": "One-time extension from 15 October. For October 2026 wages the due date is Sunday 15 November 2026; no extension announced.",
+   "source": "https://www.corplawupdates.in/updates/epfo-ecr-filing-guide",
+   "official": "https://www.epfindia.gov.in",
+   "pdf": "",
+   "tags": [
+    "EPFO",
+    "Deadline"
+   ],
+   "urgent": true,
    "curated": true
   },
   {
