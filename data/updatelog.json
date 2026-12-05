@@ -1,6 +1,36 @@
 {
  "runs": [
   {
+   "at": "2026-12-05T22:45:47.604Z",
+   "secs": 6,
+   "added": {
+    "press": 0,
+    "photos": 0,
+    "videos": 0,
+    "notices": 6
+   },
+   "totals": {
+    "press": 25,
+    "photos": 24,
+    "videos": 29,
+    "notices": 138,
+    "slides": 23
+   },
+   "new": [
+    "Notice: Labour Ministry to celebrate stakeholders' role in India's poverty reduction milestone",
+    "Notice: AIRRBEA Seeks Uniform Minimum Wage Rules for Casual and Contractual Workers in RRBs",
+    "Notice: Eight of 14 Joint Labour Commissioner posts vacant in Delhi",
+    "Notice: Homi Bhabha Cancer Hospital Muzaffarpur, ESIC Patna sign MOU for providing cancer diagnosi",
+    "Notice: ESIC Recruitment 2026 – Walkin for 27 Full Time/Part Time Specialist, Senior Resident Post",
+    "Notice: Punjab Labour Department inspects 125 workplaces in Lahore and Kasur"
+   ],
+   "problems": [
+    "image skipped: https://www.bms.org.in/wp-content/uploads/2026/09/Photo-01-m download 404",
+    "cgit failed: fetch failed"
+   ],
+   "ok": false
+  },
+  {
    "at": "2026-12-04T23:26:31.141Z",
    "secs": 6,
    "added": {
@@ -1335,5 +1365,5 @@
    "ok": false
   }
  ],
- "updated": "2026-12-04T23:26:31.141Z"
+ "updated": "2026-12-05T22:45:47.604Z"
 }

@@ -1,9 +1,41 @@
 {
- "updated": "2026-12-04",
- "last_check": "2026-12-04T23:26:31.137Z",
- "checks": 94,
+ "updated": "2026-12-05",
+ "last_check": "2026-12-05T22:45:47.600Z",
+ "checks": 95,
  "note": "Curated by Claude on 15 Nov 2026 from public sources; the daily job adds auto-detected items.",
  "items": [
+  {
+   "id": "amxb043zb3",
+   "auto": true,
+   "added": "2026-12-05T22:45:46.919Z",
+   "tags": [],
+   "pdf": "",
+   "urgent": false,
+   "date": "2026-12-05",
+   "jurisdiction": "Central",
+   "state": "",
+   "category": "Gazette",
+   "title": "Labour Ministry to celebrate stakeholders' role in India's poverty reduction milestone",
+   "summary": "Reported by ANI News. Open the notice for details and confirm in the official Gazette.",
+   "source": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPODVOWmw4RVEyMTlkdjVyTlY2RDBSZmR4MWlDeVlGcm1BZUJmUW5oaXA4aEVvbDNNTjQ3OF9tTlpCOTh2LVBFUjJMWFhuLXVoZkNvY2RUWEhSWGRDMnU4bnB1OS1LLU11LTJXTWlHYk1LM0hGN1B3TWRtcEZNNk9mZUhQekZ4ZjJMaFloVmxMMV9LTVBzTXVtMTBHWk9fT0E2V2N3UERySzIwdUd4ZklxczlSRy1KOEx0elRqOVNWUzh5R0h4azFodWl3V05tUVZlcE1SemhHdWZjZmZLdVFqZC13?oc=5",
+   "official": "https://labour.gov.in"
+  },
+  {
+   "id": "amxb043zb4",
+   "auto": true,
+   "added": "2026-12-05T22:45:46.919Z",
+   "tags": [],
+   "pdf": "",
+   "urgent": false,
+   "date": "2026-12-05",
+   "jurisdiction": "Central",
+   "state": "",
+   "category": "Minimum Wages",
+   "title": "AIRRBEA Seeks Uniform Minimum Wage Rules for Casual and Contractual Workers in RRBs",
+   "summary": "Reported by Thekanal. Open the notice for details and confirm in the official Gazette.",
+   "source": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNNl9jVmdaSTdudHUzRktkQzlkWUt4WDB0dkwwd29EQy1UN29JMDRGdGVEazVEWGs0MkpzWVZOX2V0amVKMDNZWFJxTE5nbkZDSEYyaHpZdmRteGZnd0JYNGtCT0FfZEYtbjNkRUE5M21leTJldDNXUTVMa2lNMG55SUZYeGFScnNGcllzV1liUmRMUVVUb0hWNDZRUjh4b3VYbGRsVW9SRVVQVmJtX3BNdURkUVpEb3hDZGVpZVJVaw?oc=5",
+   "official": "https://labour.gov.in"
+  },
   {
    "id": "amx9m4lju0",
    "auto": true,
@@ -67,6 +99,22 @@
    "summary": "Reported by ETV Bharat. Open the notice for details and confirm in the official Gazette.",
    "source": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQMGFSakFXcVI4eFlPVkw4WXpwOHE4dklWQUpDSXRPZ0VNRzdKdXFLa25KUW9mRVRsZXRSYnJPbmdlTDBGc29aUTRHV2NocFdkZk9qeDNNUVJNcS1TSHU3elRISGtTdkZhd3VDTUI2X3ptUDE1VWhrelRzNWIyM210aU5UNi1Pc0prZ0prUEJWejRkaVpyVjB2dmdxRGkyVFpvcl9McEltRk40RUw4ckF1cjh6dEstWTJkUWRlejczUWpwdXYzUFQxWW9ieU1lcWowVi1pdEJZQdIB3AFBVV95cUxNdEdlNEZBb0R0TTRfT24tNldMSVhVY0t0aGlYaWdsaEFEUUNQYmtfMXFidUFmYU41TWpwRW9Zd296YnZfZ3RKSzZ5Zm5RLTBrejlQdXZZQ3ZEdWtoNG11Um1Wb2l4eThjZTNOUzRjRWItbTVXeG5tV3hyZWZtRVpndEUyTUFSWXVuY1g1VnBvdWxkVkxKdWNXUEhPaXF3V1NlLUtja1VkVllZODBRdUlGMDV6ckw5cF8yeEU5b2lvVktYN0V0ZzlwZmhIUGs1cGVwdEQxbGtfT2ZpcEN5?oc=5",
    "official": "https://labour.gov.in"
+  },
+  {
+   "id": "amxb043rh2",
+   "auto": true,
+   "added": "2026-12-05T22:45:46.637Z",
+   "tags": [],
+   "pdf": "",
+   "urgent": false,
+   "date": "2026-12-04",
+   "jurisdiction": "State",
+   "state": "Delhi",
+   "category": "Gazette",
+   "title": "Eight of 14 Joint Labour Commissioner posts vacant in Delhi",
+   "summary": "Reported by The Tribune. Open the notice for details and confirm in the official Gazette.",
+   "source": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPdG15ejdnXzlGeEVXNUNCRFZBTWVpMkg0TE9qaGV5Y2RPZ0hmWk92dUhxMUdoY1FNNGQxeG5OeW45SEhBeENDWGdFUkRLM3YtTV9qdnJybVJtN0ExN2xXc19pUXV0OTdmalE3Zkw0U09MODdWcnktWkNJY2pfWkhnMHBhNWwtSUkzZVBxQU9QM2xuSWJ1MU1oQzBwSXJhWU9fa2fSAaYBQVVfeXFMTTBIel9iMU5JenFacjFrNEp5SDZlWkRxS1ExSTAwY0tFeXlRenhrdW5HOTM2TkRyMUpNeHhWZDVJcnctVk96WW9KcGx4ZmxsWDBTWF9JXzNvSE02MjA4ZFQ4a1lsNEVuTllpTlluQXdERkZHX0lvSW1RWk9PZ2tMcW9EWkIwTkdwR01LVUpOQlRHTmpmd3VZWUxQZDBWWUowbnJGUWc2dw?oc=5",
+   "official": "https://egazette.gov.in"
   },
   {
    "id": "amx6xxo9h0",
@@ -210,6 +258,54 @@
    "title": "Delhi Govt notifies wage rules, caps weekly working at 48 hrs",
    "summary": "Reported by The Tribune. Open the notice for details and confirm in the official Gazette.",
    "source": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQTXc5M1U5cjdBbFZIVW91XzI4anZFdjU2b2JDVlpZaUk3cGdNdTFoU3VqV1AyS2F6dlFJZ1pDZldCVTlrOG5DM2VjR0JSUDl2NWR3eWxfLTdvSkNFWGxFUWtMUDcyanVYZWN4Sm5veC1fVHVVY3p2bXFwdmJYQkFrcnhpQ0pVeDI2WGp0dHd1UWVWS1c2WXh3by1zWkNrcGRwOEl6RHkxRdIBpwFBVV95cUxQTXc5M1U5cjdBbFZIVW91XzI4anZFdjU2b2JDVlpZaUk3cGdNdTFoU3VqV1AyS2F6dlFJZ1pDZldCVTlrOG5DM2VjR0JSUDl2NWR3eWxfLTdvSkNFWGxFUWtMUDcyanVYZWN4Sm5veC1fVHVVY3p2bXFwdmJYQkFrcnhpQ0pVeDI2WGp0dHd1UWVWS1c2WXh3by1zWkNrcGRwOEl6RHkxRQ?oc=5",
+   "official": "https://egazette.gov.in"
+  },
+  {
+   "id": "amxb043lt0",
+   "auto": true,
+   "added": "2026-12-05T22:45:46.433Z",
+   "tags": [],
+   "pdf": "",
+   "urgent": false,
+   "date": "2026-12-03",
+   "jurisdiction": "Central",
+   "state": "",
+   "category": "EPFO / ESIC",
+   "title": "Homi Bhabha Cancer Hospital Muzaffarpur, ESIC Patna sign MOU for providing cancer diagnosis, treatment",
+   "summary": "Reported by Medical Dialogues. Open the notice for details and confirm in the official Gazette.",
+   "source": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxQNThIX1BvOGxyUHlqWkpjbUlOYkRnV09ERENuTnhwVUxmLU15aEVaYXFHTGVpUTg0NGwzLTlSdndhOTNnMFFKVjFlZ00xMEpTTnZqWWNTeTFiS25fTUtEWHVLc0lSUUstVjYxNENhZHlRTnMtM25OZjRoMmdHUXBkbThQTEJ5MGdac0ZyMjRNRUVIakNqNk9nWC1ZdjBwclNHT2hweU1VU3EzRXhTX1UwRGlkV0tZSU9DNy1TbHFlLU5meUp1YnczQ1VMLUNMcDZLZW9qYlVHNUY2dXY1Nnd1WWJMR0VMN01PRk9Gd3dLSTFEbmFZc0pZUWNvbGnSAYICQVVfeXFMTzNqQlk1T3Y1eTUxVW5CY1ZxbDBPcUFkS000U2twd0hxVlVpNjBOWGV2djlHS0o0RFZ0TGptNzFJVU1xN0Y4dVZLWWFfcmg1ZV9uM01ISTlheVRvb2c3LUxrMEhDYkMzdkRUdU1nZDdwQlhnRXBkOXZqT3NSdXc5WFZWeWhvOGZaY2JqU1l3QW1RZjlCOFAwZGliaVhMM01XV2NyRFo3NHplenVuZVhENU53M0hUMzFsNDJiSDFja1FKMWFSTnp6cHJiVmJETUpQZXF5MXBuVVQ0a1lyX1V6UXVsWnNjcHVXWlI4Y3EyWnVHQlBSYzdoa3pXaFhUMjFLYVd3?oc=5",
+   "official": "https://labour.gov.in"
+  },
+  {
+   "id": "amxb043lt1",
+   "auto": true,
+   "added": "2026-12-05T22:45:46.433Z",
+   "tags": [],
+   "pdf": "",
+   "urgent": false,
+   "date": "2026-12-03",
+   "jurisdiction": "Central",
+   "state": "",
+   "category": "EPFO / ESIC",
+   "title": "ESIC Recruitment 2026 – Walkin for 27 Full Time/Part Time Specialist, Senior Resident Posts",
+   "summary": "Reported by FreeJobAlert.Com. Open the notice for details and confirm in the official Gazette.",
+   "source": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOVmJKMVhZY29oZjVuQV9zeXAxcUY0YkpoT2w3WjFiN1l3enplazdYekE0cFNXTXg0OThUd1lwRl9aQzlUd2FjRWFCRjJxTjRYd1dXb2hiSDg0TExRU0RabUtTQlZfRjdqQ3BjRk43QVRLa1VTMmhUUWVsZWJadWxXMnZ3cEFrVGRHODZGaGpGYXN0MFlGV0sxT2dB?oc=5",
+   "official": "https://labour.gov.in"
+  },
+  {
+   "id": "amxb043zb5",
+   "auto": true,
+   "added": "2026-12-05T22:45:46.919Z",
+   "tags": [],
+   "pdf": "",
+   "urgent": false,
+   "date": "2026-12-03",
+   "jurisdiction": "State",
+   "state": "Punjab",
+   "category": "Gazette",
+   "title": "Punjab Labour Department inspects 125 workplaces in Lahore and Kasur",
+   "summary": "Reported by UrduPoint. Open the notice for details and confirm in the official Gazette.",
+   "source": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOT053V0RyaDdtM3g3ZU1wOXk4ZFZrZG1TNVFjQ2ROaHVvSkFfVHBKYkJqR2tpQl9oY2lkNlRuTDVzUHBIYkxCaTM5NU9nUDh0WHdRNVZ3ek9qQ2hCdmtrOEhHX05PU2gtVVdKeGQ0bkVVNl9xQllfQ1lrNVFwRnZsMFZIUUxxUTRsenlfS1A1bG15d0JzeTQzRFlkTQ?oc=5",
    "official": "https://egazette.gov.in"
   },
   {
@@ -1819,25 +1915,6 @@
    "curated": true
   },
   {
-   "id": "n011",
-   "date": "2026-11-01",
-   "approx": true,
-   "jurisdiction": "Central",
-   "state": "",
-   "category": "Tribunal",
-   "title": "CGIT special campaign for EPF appeals, 16–27 November 2026",
-   "summary": "Central Government Industrial Tribunal, Chennai has preponed listed EPF appeals for a special campaign; other CGIT benches have issued campaign notices too.",
-   "source": "https://apps.labour.gov.in/cgit/notices-circulars",
-   "official": "https://apps.labour.gov.in/cgit/notices-circulars",
-   "pdf": "",
-   "tags": [
-    "CGIT",
-    "EPF appeals"
-   ],
-   "urgent": true,
-   "curated": true
-  },
-  {
    "id": "n003",
    "date": "2026-11-01",
    "approx": false,
@@ -1857,21 +1934,22 @@
    "curated": true
   },
   {
-   "id": "n013",
-   "date": "2026-10-13",
-   "approx": false,
-   "jurisdiction": "State",
-   "state": "Mizoram",
-   "category": "Codes & Rules",
-   "title": "Mizoram notifies OSH and Social Security Code Rules, 2026",
-   "summary": "Gazette notifications of 13 Oct 2026 give Mizoram its own rules under two of the four Labour Codes.",
-   "source": "https://www.comply360.in/labor-law-library/gazette-notifications/",
-   "official": "https://egazette.gov.in",
+   "id": "n011",
+   "date": "2026-11-01",
+   "approx": true,
+   "jurisdiction": "Central",
+   "state": "",
+   "category": "Tribunal",
+   "title": "CGIT special campaign for EPF appeals, 16–27 November 2026",
+   "summary": "Central Government Industrial Tribunal, Chennai has preponed listed EPF appeals for a special campaign; other CGIT benches have issued campaign notices too.",
+   "source": "https://apps.labour.gov.in/cgit/notices-circulars",
+   "official": "https://apps.labour.gov.in/cgit/notices-circulars",
    "pdf": "",
    "tags": [
-    "State rules"
+    "CGIT",
+    "EPF appeals"
    ],
-   "urgent": false,
+   "urgent": true,
    "curated": true
   },
   {
@@ -1891,6 +1969,24 @@
     "Deadline"
    ],
    "urgent": true,
+   "curated": true
+  },
+  {
+   "id": "n013",
+   "date": "2026-10-13",
+   "approx": false,
+   "jurisdiction": "State",
+   "state": "Mizoram",
+   "category": "Codes & Rules",
+   "title": "Mizoram notifies OSH and Social Security Code Rules, 2026",
+   "summary": "Gazette notifications of 13 Oct 2026 give Mizoram its own rules under two of the four Labour Codes.",
+   "source": "https://www.comply360.in/labor-law-library/gazette-notifications/",
+   "official": "https://egazette.gov.in",
+   "pdf": "",
+   "tags": [
+    "State rules"
+   ],
+   "urgent": false,
    "curated": true
   },
   {
