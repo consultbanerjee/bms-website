@@ -1,9 +1,25 @@
 {
- "updated": "2026-12-05",
- "last_check": "2026-12-05T22:45:47.600Z",
- "checks": 95,
+ "updated": "2026-12-06",
+ "last_check": "2026-12-06T09:03:56.727Z",
+ "checks": 96,
  "note": "Curated by Claude on 15 Nov 2026 from public sources; the daily job adds auto-detected items.",
  "items": [
+  {
+   "id": "amxbm71vv0",
+   "auto": true,
+   "added": "2026-12-06T09:03:55.723Z",
+   "tags": [],
+   "pdf": "",
+   "urgent": false,
+   "date": "2026-12-06",
+   "jurisdiction": "Central",
+   "state": "",
+   "category": "Gazette",
+   "title": "Labour Ministry to Celebrate India's Historic Achievement of Lifting Nearly 50 Crore People Out of Poverty",
+   "summary": "Reported by Indian Masterminds. Open the notice for details and confirm in the official Gazette.",
+   "source": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNUE4yN0tpMDdLTlZoaFJqNVdLbkFQRkplc3NidzJNb3Fja3R2dEt1eTYtQzBIYW5OWC1FRWw2SUdOWEZRMDJ6X3lLS2lHczF6WXl5ZGdZYU42Tk5MbFlSVFF3Y2xzNGJJZ2Z6N1MwdkhoQTYwTjE0dEw0S3RQQ3ViMUlKTVBWelVPT3RXcFJSdFE1c3hSZUJ4b1JvNksyeUE?oc=5",
+   "official": "https://labour.gov.in"
+  },
   {
    "id": "amxb043zb3",
    "auto": true,
@@ -1915,25 +1931,6 @@
    "curated": true
   },
   {
-   "id": "n003",
-   "date": "2026-11-01",
-   "approx": false,
-   "jurisdiction": "Central",
-   "state": "",
-   "category": "EPFO / ESIC",
-   "title": "EPFO: WhatsApp services and automatic settlement of inoperative accounts",
-   "summary": "From 1 Nov 2026 members can get balance and passbook on WhatsApp; inoperative EPF accounts are settled automatically (PIB release 2331157).",
-   "source": "https://www.corplawupdates.in/updates/epfo-ecr-filing-guide",
-   "official": "https://www.epfindia.gov.in",
-   "pdf": "",
-   "tags": [
-    "EPFO",
-    "Members"
-   ],
-   "urgent": false,
-   "curated": true
-  },
-  {
    "id": "n011",
    "date": "2026-11-01",
    "approx": true,
@@ -1953,22 +1950,22 @@
    "curated": true
   },
   {
-   "id": "n004",
-   "date": "2026-10-13",
+   "id": "n003",
+   "date": "2026-11-01",
    "approx": false,
    "jurisdiction": "Central",
    "state": "",
    "category": "EPFO / ESIC",
-   "title": "EPFO: ECR due date for September 2026 extended to 31 October",
-   "summary": "One-time extension from 15 October. For October 2026 wages the due date is Sunday 15 November 2026; no extension announced.",
+   "title": "EPFO: WhatsApp services and automatic settlement of inoperative accounts",
+   "summary": "From 1 Nov 2026 members can get balance and passbook on WhatsApp; inoperative EPF accounts are settled automatically (PIB release 2331157).",
    "source": "https://www.corplawupdates.in/updates/epfo-ecr-filing-guide",
    "official": "https://www.epfindia.gov.in",
    "pdf": "",
    "tags": [
     "EPFO",
-    "Deadline"
+    "Members"
    ],
-   "urgent": true,
+   "urgent": false,
    "curated": true
   },
   {
@@ -1987,6 +1984,25 @@
     "State rules"
    ],
    "urgent": false,
+   "curated": true
+  },
+  {
+   "id": "n004",
+   "date": "2026-10-13",
+   "approx": false,
+   "jurisdiction": "Central",
+   "state": "",
+   "category": "EPFO / ESIC",
+   "title": "EPFO: ECR due date for September 2026 extended to 31 October",
+   "summary": "One-time extension from 15 October. For October 2026 wages the due date is Sunday 15 November 2026; no extension announced.",
+   "source": "https://www.corplawupdates.in/updates/epfo-ecr-filing-guide",
+   "official": "https://www.epfindia.gov.in",
+   "pdf": "",
+   "tags": [
+    "EPFO",
+    "Deadline"
+   ],
+   "urgent": true,
    "curated": true
   },
   {
