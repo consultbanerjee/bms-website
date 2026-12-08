@@ -1,6 +1,32 @@
 {
  "runs": [
   {
+   "at": "2026-12-08T05:18:50.057Z",
+   "secs": 6,
+   "added": {
+    "press": 0,
+    "photos": 0,
+    "videos": 0,
+    "notices": 2
+   },
+   "totals": {
+    "press": 25,
+    "photos": 24,
+    "videos": 29,
+    "notices": 141,
+    "slides": 23
+   },
+   "new": [
+    "Notice: ESIC extends Amnesty Scheme deadline to December 31: How employers can get relief in pendi",
+    "Notice: Neither the high court nor the finance department had issued a stay on govt’s order on min"
+   ],
+   "problems": [
+    "image skipped: https://www.bms.org.in/wp-content/uploads/2026/09/Photo-01-m download 404",
+    "cgit failed: fetch failed"
+   ],
+   "ok": false
+  },
+  {
    "at": "2026-12-06T22:52:41.395Z",
    "secs": 7,
    "added": {
@@ -1413,5 +1439,5 @@
    "ok": false
   }
  ],
- "updated": "2026-12-06T22:52:41.395Z"
+ "updated": "2026-12-08T05:18:50.057Z"
 }

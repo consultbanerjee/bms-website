@@ -1,9 +1,41 @@
 {
- "updated": "2026-12-06",
- "last_check": "2026-12-06T22:52:41.391Z",
- "checks": 97,
+ "updated": "2026-12-08",
+ "last_check": "2026-12-08T05:18:50.054Z",
+ "checks": 98,
  "note": "Curated by Claude on 15 Nov 2026 from public sources; the daily job adds auto-detected items.",
  "items": [
+  {
+   "id": "amxe919ab0",
+   "auto": true,
+   "added": "2026-12-08T05:18:48.899Z",
+   "tags": [],
+   "pdf": "",
+   "urgent": false,
+   "date": "2026-12-07",
+   "jurisdiction": "Central",
+   "state": "",
+   "category": "EPFO / ESIC",
+   "title": "ESIC extends Amnesty Scheme deadline to December 31: How employers can get relief in pending cases",
+   "summary": "Reported by Livemint. Open the notice for details and confirm in the official Gazette.",
+   "source": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxOVmoyLWpvM19WOUJTbkJXWkhrVlRSYkp5Y1FYU3FwQTgycnZNQlBoZjhHbjhIM1FmU3Rkem1CZ2Y0NHRKZEd0NWx3enVnODhQcmEtWnAyRFVZTzlkY2pfQ0NjSVpfVzd0TzV2azlEYThUb3lPS3kzRTBNdnFTNFZzME5LeS1mdzk1V2xBYnBtd1dTR2JKQldkMm5ZY1Iyc2JYODJ1YXhnVjhSYV95d1NtTGV4bkVqcjRkZWoxOXdkNzhXeHBLbGNqMEwycFFzYkFsT3FFZ2JEOGJwZDVxd1FLb1d30gHnAUFVX3lxTFBPekhTbDNfNWt4RERMS1F3TzAxdGV2eVBNR05MbndXRzFHQXlpMHN4QTdsVmxOb05oVGJQaENYVW1jQWpkRm1EZzl3enNBNnFMZzFoOUI4UEpCTG1ldW5fMDFwZ2xvdkgwckFaUVRiWTZtN3FrTmZqd1MwWk15enUzeWh1UHZveWpKUTE5WWdRdno1b1V1SVdFQjQtOXNyNVNJUktON3dCNnRhSVJWU1M4WWdSUlo1ZFBza1hodzRYSEZtcWVqYjBtNHpLeHhOcjFaTmlBVjNoTGJLME5HMDRfVG5sdkxCYw?oc=5",
+   "official": "https://labour.gov.in"
+  },
+  {
+   "id": "amxe919n21",
+   "auto": true,
+   "added": "2026-12-08T05:18:49.358Z",
+   "tags": [],
+   "pdf": "",
+   "urgent": false,
+   "date": "2026-12-07",
+   "jurisdiction": "Central",
+   "state": "",
+   "category": "Minimum Wages",
+   "title": "Neither the high court nor the finance department had issued a stay on govt’s order on minimum wage, says",
+   "summary": "Reported by The Times of India. Open the notice for details and confirm in the official Gazette.",
+   "source": "https://news.google.com/rss/articles/CBMi0gJBVV95cUxOSHJpT2wyRmdITUhWeUZucFhqWDFmMlg1cnJ5ck1UNE9QRGdyS2JUejlTcy13UkswcHZ4dl9UWENhbnNNQ3gxMXFMQTRhUmlRMlUwT1RjN3lqMm5FUHVMNlJaWVBQVTRwMGVndVpFVFFBS2pweGNlRFE5R2dMREVNQ3J4WEx6d09wRk9IYVdpTDd6cmhuWXFqeDNKSWRaX1pJTzFuYXZZdGhnb0FDSUN0YzYxWno4WDBNVGFtTFJFMDgxdmdTQ205WWp2cTlHbi1IRnpCUjRMaGxTeVVKVmZRbktSM2JNT1d2UjRETGdkdlR6LWFnTFBIc0ZCbFNNOWl5aUpFY2E5UmtMMjNOT2lIY1E1d3V2UThoWDRoVjNzb2V5VnByUk13Qmh5czlfVUtoOVdhbk5ycHRFSmFrS0U5M0lZSy1MX0xtN3FJZVRuX2htd9IB1wJBVV95cUxNMHE5UVRKcEVXMzlvYl90M0U1OUFaakhOZno1VFNuV0JXU0ozNmM3Z2psMWs5Sk85dS0xX205bUZiRVdWLVMzWXlUWElwdTFST3VrTVczZnVLVW0tMzRWVjVoZ19ad0xHNmF2SEVueW1vdDNPcmxfT09XYXVKQzhBZHBBd0gtejhWZFRVUlJIUDg4REpKWHFIc05PcFpmaEtiSHRlU25fNi1EcDlYeUROQlk1N19EaVlIS1lSX05rTE9wNHJPcmZDd3IwXzg0aHlTcXJldEhmeHJSQTU1WEhtWWhXZWNaMUtKd3VkanYtcUdFcGhNdDVTc0JnaWxYOG1zWEcwUFRNaXNjaEFVVklEN251MTRFTUY3TmJZWm1zMjIySzVRX3dXZDYtcEg4N1ZtRHh6SlU2ZVZHcDJ0WkVrT3lkcDdsV1dDTm9WTDRLdWNtWm1RM3JB?oc=5",
+   "official": "https://labour.gov.in"
+  },
   {
    "id": "amxbm71vv0",
    "auto": true,
@@ -1931,25 +1963,6 @@
    "curated": true
   },
   {
-   "id": "n003",
-   "date": "2026-11-01",
-   "approx": false,
-   "jurisdiction": "Central",
-   "state": "",
-   "category": "EPFO / ESIC",
-   "title": "EPFO: WhatsApp services and automatic settlement of inoperative accounts",
-   "summary": "From 1 Nov 2026 members can get balance and passbook on WhatsApp; inoperative EPF accounts are settled automatically (PIB release 2331157).",
-   "source": "https://www.corplawupdates.in/updates/epfo-ecr-filing-guide",
-   "official": "https://www.epfindia.gov.in",
-   "pdf": "",
-   "tags": [
-    "EPFO",
-    "Members"
-   ],
-   "urgent": false,
-   "curated": true
-  },
-  {
    "id": "n011",
    "date": "2026-11-01",
    "approx": true,
@@ -1969,22 +1982,22 @@
    "curated": true
   },
   {
-   "id": "n004",
-   "date": "2026-10-13",
+   "id": "n003",
+   "date": "2026-11-01",
    "approx": false,
    "jurisdiction": "Central",
    "state": "",
    "category": "EPFO / ESIC",
-   "title": "EPFO: ECR due date for September 2026 extended to 31 October",
-   "summary": "One-time extension from 15 October. For October 2026 wages the due date is Sunday 15 November 2026; no extension announced.",
+   "title": "EPFO: WhatsApp services and automatic settlement of inoperative accounts",
+   "summary": "From 1 Nov 2026 members can get balance and passbook on WhatsApp; inoperative EPF accounts are settled automatically (PIB release 2331157).",
    "source": "https://www.corplawupdates.in/updates/epfo-ecr-filing-guide",
    "official": "https://www.epfindia.gov.in",
    "pdf": "",
    "tags": [
     "EPFO",
-    "Deadline"
+    "Members"
    ],
-   "urgent": true,
+   "urgent": false,
    "curated": true
   },
   {
@@ -2003,6 +2016,25 @@
     "State rules"
    ],
    "urgent": false,
+   "curated": true
+  },
+  {
+   "id": "n004",
+   "date": "2026-10-13",
+   "approx": false,
+   "jurisdiction": "Central",
+   "state": "",
+   "category": "EPFO / ESIC",
+   "title": "EPFO: ECR due date for September 2026 extended to 31 October",
+   "summary": "One-time extension from 15 October. For October 2026 wages the due date is Sunday 15 November 2026; no extension announced.",
+   "source": "https://www.corplawupdates.in/updates/epfo-ecr-filing-guide",
+   "official": "https://www.epfindia.gov.in",
+   "pdf": "",
+   "tags": [
+    "EPFO",
+    "Deadline"
+   ],
+   "urgent": true,
    "curated": true
   },
   {
