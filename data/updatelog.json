@@ -1,6 +1,44 @@
 {
  "runs": [
   {
+   "at": "2026-12-09T02:00:19.850Z",
+   "secs": 6,
+   "added": {
+    "press": 0,
+    "photos": 0,
+    "videos": 0,
+    "notices": 14
+   },
+   "totals": {
+    "press": 25,
+    "photos": 24,
+    "videos": 29,
+    "notices": 155,
+    "slides": 23
+   },
+   "new": [
+    "Notice: Union Minister Mansukh Mandaviya Chairs 198th ESIC Meeting in New Delhi",
+    "Notice: ESIC IMO Recruitment 2026: Apply for 871 Medical Officer Posts; Check Eligibility, Vacancy",
+    "Notice: ESIC Insurance Medical Officer Recruitment 2027 Out for 871 Posts",
+    "Notice: ESIC Insurance Medical Officer Recruitment 2027: 871 Vacancies Announced, Apply Offline by",
+    "Notice: ESIC Insurance Medical Officer Grade II Recruitment 2027: Apply Offline for 871 Posts",
+    "Notice: Chief Labour Commissioner (Central) Field Officers Get First-Hand Exposure to Technology-D",
+    "Notice: Chief Labour Commissioner (Central) Engages With Coal India Limited To Strengthen Implemen",
+    "Notice: Centre, Coal India Discuss Stronger Implementation Of Labour Codes",
+    "Notice: Centre and Coal India Discuss Measures to Strengthen Implementation of Labour Codes",
+    "Notice: Coal India Ltd to launch special registration drive for contractors under new labour codes",
+    "Notice: Coal India to Tighten Labour Code Compliance, Launch Registration Drive for Contractors",
+    "Notice: ​Lookout Circular Issued Against Turkish National Over Anti-National Funding",
+    "Notice: Shram Samvad: Nandurbar and Dhule Region Level Capacity-Building and Awareness Programme o",
+    "Notice: Coimbatore ESIC office schedules December 9 meeting for benefit grievances"
+   ],
+   "problems": [
+    "image skipped: https://www.bms.org.in/wp-content/uploads/2026/09/Photo-01-m download 404",
+    "cgit failed: fetch failed"
+   ],
+   "ok": false
+  },
+  {
    "at": "2026-12-08T05:18:50.057Z",
    "secs": 6,
    "added": {
@@ -1439,5 +1477,5 @@
    "ok": false
   }
  ],
- "updated": "2026-12-08T05:18:50.057Z"
+ "updated": "2026-12-09T02:00:19.850Z"
 }
