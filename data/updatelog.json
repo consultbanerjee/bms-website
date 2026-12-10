@@ -1,6 +1,40 @@
 {
  "runs": [
   {
+   "at": "2026-12-10T06:22:21.847Z",
+   "secs": 7,
+   "added": {
+    "press": 0,
+    "photos": 0,
+    "videos": 0,
+    "notices": 10
+   },
+   "totals": {
+    "press": 25,
+    "photos": 24,
+    "videos": 29,
+    "notices": 165,
+    "slides": 23
+   },
+   "new": [
+    "Notice: Bombay HC Quashes Abbott India Reassessment, Says CBDT Freebies Circular Cannot Apply Retr",
+    "Notice: Minimum wage for garment workers set at Tk 17,000, gazette published",
+    "Notice: Gazette published fixing minimum wage for RMG workers at Tk 17,000",
+    "Notice: Five-day Induction Training Programme for newly recruited Nursing Officers inaugurated at ",
+    "Notice: ESIC MO Recruitment 2026 through UPSC CMSE: Apply for 871 Insurance Medical Officer posts ",
+    "Notice: ESIC 871 IMO Grade-II Recruitments: Apply Offline | Who are Eligible?",
+    "Notice: Chief Labour Commissioner (Central) holds talks with FCI to strengthen implementation of f",
+    "Notice: CLC Engages FCI on Labour Codes, Contractor Compliance and Digital Labour Management",
+    "Notice: Chief Labour Commissioner (Central) engaged with Food Corporation of India to strengthen i",
+    "Notice: AP Police Constable Notification 2026 Out For 1156 Civil, AR & Other Posts, Apply Online S"
+   ],
+   "problems": [
+    "image skipped: https://www.bms.org.in/wp-content/uploads/2026/09/Photo-01-m download 404",
+    "cgit failed: fetch failed"
+   ],
+   "ok": false
+  },
+  {
    "at": "2026-12-09T02:00:19.850Z",
    "secs": 6,
    "added": {
@@ -1477,5 +1511,5 @@
    "ok": false
   }
  ],
- "updated": "2026-12-09T02:00:19.850Z"
+ "updated": "2026-12-10T06:22:21.847Z"
 }
