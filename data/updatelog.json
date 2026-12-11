@@ -1,6 +1,37 @@
 {
  "runs": [
   {
+   "at": "2026-12-11T08:09:43.734Z",
+   "secs": 6,
+   "added": {
+    "press": 0,
+    "photos": 0,
+    "videos": 0,
+    "notices": 7
+   },
+   "totals": {
+    "press": 25,
+    "photos": 24,
+    "videos": 29,
+    "notices": 172,
+    "slides": 23
+   },
+   "new": [
+    "Notice: Sugarcane farmers burn Haryana Gazette notification, reiterate demand for Rs 600 per quint",
+    "Notice: Delhi Code on Wages Rules 2026: Key Labour Compliance FAQs",
+    "Notice: UP Police Constable Recruitment 2026 Notification Out For 2954 Posts, Apply Online Starts",
+    "Notice: ESIC Hospital Kolhapur Recruitment 2026 – Walkin for 22 Specialist, Senior Resident and Mo",
+    "Notice: Karnataka Labour Department Ends Shop Registration Renewals",
+    "Notice: ESIC MO recruitment 2026: Apply for 871 Insurance Medical Officer posts through UPSC CMSE ",
+    "Notice: Centre, Coal India discuss strengthening implementation of Labour Codes"
+   ],
+   "problems": [
+    "image skipped: https://www.bms.org.in/wp-content/uploads/2026/09/Photo-01-m download 404",
+    "cgit failed: fetch failed"
+   ],
+   "ok": false
+  },
+  {
    "at": "2026-12-10T06:22:21.847Z",
    "secs": 7,
    "added": {
@@ -1511,5 +1542,5 @@
    "ok": false
   }
  ],
- "updated": "2026-12-10T06:22:21.847Z"
+ "updated": "2026-12-11T08:09:43.734Z"
 }

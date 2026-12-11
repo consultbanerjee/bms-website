@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-10",
- "last_check": "2026-12-10T06:22:21.842Z",
- "checks": 100,
+ "updated": "2026-12-11",
+ "last_check": "2026-12-11T08:09:43.730Z",
+ "checks": 101,
  "note": "Curated by Claude on 15 Nov 2026 from public sources; the daily job adds auto-detected items.",
  "items": [
   {
@@ -19,6 +19,86 @@
    "summary": "Reported by CAclubindia. Open the notice for details and confirm in the official Gazette.",
    "source": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPUDJ4TW5Wa29xY3hWYUpLTk5fMUtiY0VXUV9lYlJESWo4LXRrZHNoaVFrV25UbnMtT3BYVENVb3hrbkRjQWRYZFNhbEtkNzYydDdXdDlFMXF3RFhUOVY1eVFtaHlFeVgtUGZpVkFvZXlFSVNZRXZXY1RRQ3ZsaVZMbE9WblNfQXFxdndJM181RmZKaG5uMlpVbHg1RFNpV2RUS2VyRGJDSVlibWU5V3ljRkp2eTZOb3NScWo1T1o4X2VVOFYwNFp2Q1BPSDllN05DUGlBREQyMnFmbmJ4ZUVtcQ?oc=5",
    "official": "https://labour.gov.in"
+  },
+  {
+   "id": "amxipgk230",
+   "auto": true,
+   "added": "2026-12-11T08:09:41.259Z",
+   "tags": [],
+   "pdf": "",
+   "urgent": false,
+   "date": "2026-12-10",
+   "jurisdiction": "State",
+   "state": "Haryana",
+   "category": "Gazette",
+   "title": "Sugarcane farmers burn Haryana Gazette notification, reiterate demand for Rs 600 per quintal",
+   "summary": "Reported by The Times of India. Open the notice for details and confirm in the official Gazette.",
+   "source": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxOY3R4aGhYREFtX3c3SDFtSnJZaTViZXZGYklyUVI3cjhraFNFTHAycGY0V3Z5U3J4V1ZqajVvc3RyNmRjMGhxQlBIWlE1RWFHSG5YZnl5QkNfNWRuY3N1U09wRmxneTFlWVhaaFZIQ0xHS0RRU3F0ampycEFzTjQxeUZaNGNMaUVZOS1lX01qazNVZkRSa0F6WVU3MkdBMUVrU3RnOUdpTjMyY2RjemFwWmhON1E3aFpXaXJzdmhGcmtrRFdabUpxdjJwb3NTeWJXS21yV19NSzFKNWRrNkJ6bUxtWE5MMmM0Mk5PRzE1MzNwbkwzSTFzNVNB0gH_AUFVX3lxTE1lRjdxUnRNeU9HSHctUUZfdTAtQ204bHUtOUd0SlgzMUloMEVmTXNzN1JIcGY1b2hFNEkyT2E0WjVkWDVVbEp1YWgyNnVXbUdZNDlCS1lRcWUxU0ZFb2JOUzJGNXFRTjhwcUV3ajR0VXZxM2tKWEc5TFJ3UzN2U1FkUmtYUGw3cjRGNWttdGwyRDRIeThseFBPX2pfd0lUQ2JJdEhzRGNKVF9KbVo0bzE3RFlUVGRnT3g5NlJBZTRROXBudklMOUJ4LXVMWmVtbUtxWDVyc0loUlF3Y0pCaHVjcE5KNnIxTUFOa2VGeUFPcWx3T3pnZXNLcWhxTzBwWQ?oc=5",
+   "official": "https://egazette.gov.in"
+  },
+  {
+   "id": "amxipgka61",
+   "auto": true,
+   "added": "2026-12-11T08:09:41.550Z",
+   "tags": [],
+   "pdf": "",
+   "urgent": false,
+   "date": "2026-12-10",
+   "jurisdiction": "State",
+   "state": "Delhi",
+   "category": "Codes & Rules",
+   "title": "Delhi Code on Wages Rules 2026: Key Labour Compliance FAQs",
+   "summary": "Reported by India Briefing. Open the notice for details and confirm in the official Gazette.",
+   "source": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNVlBfWFRlOWxaV0xidTNtbUNjenJFY04xaVI3M0hjSTV3cExCUWF2cVZZMXJnRlRQLWVCM25rdmhVMUZsLXpjV0llWHUxQTd5ZUZxRWtvdVA4QlFRZm5QTTFHczgxaVR2alBUNlZDTTBlcFBvS3hhdzNULTJCaTI4bEt0T2F4U1g5RU9hN3lhUS1QWWo0SXBVbHQteDdRVjg?oc=5",
+   "official": "https://egazette.gov.in"
+  },
+  {
+   "id": "amxipgkl52",
+   "auto": true,
+   "added": "2026-12-11T08:09:41.945Z",
+   "tags": [],
+   "pdf": "",
+   "urgent": false,
+   "date": "2026-12-10",
+   "jurisdiction": "Central",
+   "state": "",
+   "category": "Gazette",
+   "title": "UP Police Constable Recruitment 2026 Notification Out For 2954 Posts, Apply Online Starts",
+   "summary": "Reported by Adda247. Open the notice for details and confirm in the official Gazette.",
+   "source": "https://news.google.com/rss/articles/CBMiekFVX3lxTFAycWZMWDlzUTFRTEFTb0FaQ0tjQXRfY2Foc3haTTlkbGlzMG9BcE5GTGJjbV9WQ2hCQzJWc044cnJaU09wQVFCWGpBbVRLSHVSR0RSLUFoSmlmMV9XOUhHUzVuN1M5ZG9OUTdLS21TS2dZOTE5cFlGNHpn?oc=5",
+   "official": "https://labour.gov.in"
+  },
+  {
+   "id": "amxipgkrw4",
+   "auto": true,
+   "added": "2026-12-11T08:09:42.188Z",
+   "tags": [],
+   "pdf": "",
+   "urgent": false,
+   "date": "2026-12-10",
+   "jurisdiction": "Central",
+   "state": "",
+   "category": "EPFO / ESIC",
+   "title": "ESIC Hospital Kolhapur Recruitment 2026 – Walkin for 22 Specialist, Senior Resident and More Posts",
+   "summary": "Reported by FreeJobAlert.Com. Open the notice for details and confirm in the official Gazette.",
+   "source": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPT3FNWlp5YmRFSHYyb0IxVjQ1SWhlTWhlQ1kzNVFtaXZwYk9CZC1RZ2FkdzZPRk9PUWM3dTBDTTR4RjBFMW82QTJ2Tk9sZGhKYXA1M3c0aGVfQm10cGtBWWprMzczbTkybS1KbFQ0eENLM1doczlmSGdmOTQyYkowT0JXbWROanhhOHZEeHNmN3pBQ2IwYzZwWENQMWl5MWNiNUNGbkFscGZEZ2dZTW8yY0lnR3RWUTJGOVVRYnlfREsxWFpyRzlkTTJSRVZZaC13YkRIUG5WQUw?oc=5",
+   "official": "https://labour.gov.in"
+  },
+  {
+   "id": "amxipgky25",
+   "auto": true,
+   "added": "2026-12-11T08:09:42.410Z",
+   "tags": [],
+   "pdf": "",
+   "urgent": false,
+   "date": "2026-12-10",
+   "jurisdiction": "State",
+   "state": "Karnataka",
+   "category": "Gazette",
+   "title": "Karnataka Labour Department Ends Shop Registration Renewals",
+   "summary": "Reported by Urban Acres. Open the notice for details and confirm in the official Gazette.",
+   "source": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5pWjZLUnc2UVYyYWdsUTdRV3pEbFdLYmllVGpZWUZ6a2NPU04yakFUaHNjVDVKYTNHcFU0YzlxX3o3VzQzbjU0OUlxbDNKRGtoeXpoS0FGUVRFYzBUa2lyUWd2SDktSC1rTFlianZkY3ZmUFRWazh0NA?oc=5",
+   "official": "https://egazette.gov.in"
   },
   {
    "id": "amxh66n0g0",
@@ -146,6 +226,22 @@
    "title": "Chief Labour Commissioner (Central) engaged with Food Corporation of India to strengthen implementation of Labour Codes and enhance labour compliance across its",
    "summary": "Reported by www.pib.gov.in. Open the notice for details and confirm in the official Gazette.",
    "source": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBER3VibFZlZVdwdjJoc1djME5URS1ZMjBCY05GTlVPRmRIY3ZpVDIxdnN2MFpmRVRyMHZMRHFjWG1FNzZLQ1BLU1ZYS2dDX1dPbFZKTmh0THZhUExfSDQwRGVPQXZ0Yk1y?oc=5",
+   "official": "https://labour.gov.in"
+  },
+  {
+   "id": "amxipgkrv3",
+   "auto": true,
+   "added": "2026-12-11T08:09:42.187Z",
+   "tags": [],
+   "pdf": "",
+   "urgent": false,
+   "date": "2026-12-09",
+   "jurisdiction": "Central",
+   "state": "",
+   "category": "EPFO / ESIC",
+   "title": "ESIC MO recruitment 2026: Apply for 871 Insurance Medical Officer posts through UPSC CMSE at esic.gov.in",
+   "summary": "Reported by India Today. Open the notice for details and confirm in the official Gazette.",
+   "source": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxNenZGcU84bktLcmY1RG8zZnZVMURtekVKX19Ncnk1YUo5SjdJSmFFbUtweU5JanNUZ1hTcFJ4UFZrcV85YW8yR25XRER5ODZ2RXgwUmhIRXliLUlUeHkyRkdCcGhvT0FjalhTb1dQOHR0S3IwLTRvWk10eC1ic05aTGExXzZnbExLM3NkOEhMcWNqcDJWUUVHNURQNl9CSmlWNFVxYzF5RFdkXzR5VmhOd0dhTjZyaVN6Sjd5YmZBbWpmS1dlb0h5eDhneks5Q1dxamZCTlA5SFE0V3hmUXVrcjFXY21NbWRLOWc?oc=5",
    "official": "https://labour.gov.in"
   },
   {
@@ -322,6 +418,22 @@
    "title": "Coal India to Tighten Labour Code Compliance, Launch Registration Drive for Contractors",
    "summary": "Reported by Content Media Solution. Open the notice for details and confirm in the official Gazette.",
    "source": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOVVF5UTFDbWdCR2wzMHlxVDkwX2UzSUFxcUZkdms2cFdoRDlqdFRnbm1FOE0tQi0tamFqeE5vVUhjSV9nMXFVa2NsSWhIekRPSDZMU09KZEtwTHV5R2VQR24wbEliblQ1UTJ3WWlJUTBmOE5KVHJhdjhEaHNPNDFWRTVKMDY3dFBJTDVxWEtSRjJ3WlJXRXdWbVY0dUF6MUt2Q3dZOVdVdGtmOFdhMkhma1A1VkpiREtYcDc5UWFMMHNsTUxIVEVIYtIByAFBVV95cUxOVVF5UTFDbWdCR2wzMHlxVDkwX2UzSUFxcUZkdms2cFdoRDlqdFRnbm1FOE0tQi0tamFqeE5vVUhjSV9nMXFVa2NsSWhIekRPSDZMU09KZEtwTHV5R2VQR24wbEliblQ1UTJ3WWlJUTBmOE5KVHJhdjhEaHNPNDFWRTVKMDY3dFBJTDVxWEtSRjJ3WlJXRXdWbVY0dUF6MUt2Q3dZOVdVdGtmOFdhMkhma1A1VkpiREtYcDc5UWFMMHNsTUxIVEVIYg?oc=5",
+   "official": "https://labour.gov.in"
+  },
+  {
+   "id": "amxipgl6l6",
+   "auto": true,
+   "added": "2026-12-11T08:09:42.717Z",
+   "tags": [],
+   "pdf": "",
+   "urgent": false,
+   "date": "2026-12-08",
+   "jurisdiction": "Central",
+   "state": "",
+   "category": "Codes & Rules",
+   "title": "Centre, Coal India discuss strengthening implementation of Labour Codes",
+   "summary": "Reported by Social News XYZ. Open the notice for details and confirm in the official Gazette.",
+   "source": "https://news.google.com/rss/articles/CBMixgJBVV95cUxQQUNPVmNrSDl6TXNEUFBveTJSbi00YnlPeGlUTGFNQTlHRFloMmFkR25teVlmVW5YSkI4MGFmWjFqN1NpV3pyb1MtOWFXY3YwU0diS0FyVEZMYzdaVzQ4dEd6UUhwTVBJMzJxUEIyLWN0cHU5dk1EdkRiYjJmdUNXTmZXdG9HOGd1akhvYndQRG9LaFhEaGtHZWUwdUoxbEJFazhNVWxQSTVCT3RZX0tmZF9Rek41WDd6WldTSkpaR0xMMkpjdHdQTWNMN0NjLXJwSWYycWdDcldZQl85YjVDWFZnN0c1R1hKSFlUaWNINXV3MV9ibEdZS0dDa3V4U1dmSzNWZGY5cXBZYURVYmVFal93N1RxQ3U0VWtHSDNEX2dMUEJicEw0S2tONTVBeGVkbkFGUTIyanUybENOcTdDcF83RDFMQdIBxgJBVV95cUxQQUNPVmNrSDl6TXNEUFBveTJSbi00YnlPeGlUTGFNQTlHRFloMmFkR25teVlmVW5YSkI4MGFmWjFqN1NpV3pyb1MtOWFXY3YwU0diS0FyVEZMYzdaVzQ4dEd6UUhwTVBJMzJxUEIyLWN0cHU5dk1EdkRiYjJmdUNXTmZXdG9HOGd1akhvYndQRG9LaFhEaGtHZWUwdUoxbEJFazhNVWxQSTVCT3RZX0tmZF9Rek41WDd6WldTSkpaR0xMMkpjdHdQTWNMN0NjLXJwSWYycWdDcldZQl85YjVDWFZnN0c1R1hKSFlUaWNINXV3MV9ibEdZS0dDa3V4U1dmSzNWZGY5cXBZYURVYmVFal93N1RxQ3U0VWtHSDNEX2dMUEJicEw0S2tONTVBeGVkbkFGUTIyanUybENOcTdDcF83RDFMQQ?oc=5",
    "official": "https://labour.gov.in"
   },
   {
@@ -2347,25 +2459,6 @@
    "curated": true
   },
   {
-   "id": "n011",
-   "date": "2026-11-01",
-   "approx": true,
-   "jurisdiction": "Central",
-   "state": "",
-   "category": "Tribunal",
-   "title": "CGIT special campaign for EPF appeals, 16–27 November 2026",
-   "summary": "Central Government Industrial Tribunal, Chennai has preponed listed EPF appeals for a special campaign; other CGIT benches have issued campaign notices too.",
-   "source": "https://apps.labour.gov.in/cgit/notices-circulars",
-   "official": "https://apps.labour.gov.in/cgit/notices-circulars",
-   "pdf": "",
-   "tags": [
-    "CGIT",
-    "EPF appeals"
-   ],
-   "urgent": true,
-   "curated": true
-  },
-  {
    "id": "n003",
    "date": "2026-11-01",
    "approx": false,
@@ -2385,21 +2478,22 @@
    "curated": true
   },
   {
-   "id": "n013",
-   "date": "2026-10-13",
-   "approx": false,
-   "jurisdiction": "State",
-   "state": "Mizoram",
-   "category": "Codes & Rules",
-   "title": "Mizoram notifies OSH and Social Security Code Rules, 2026",
-   "summary": "Gazette notifications of 13 Oct 2026 give Mizoram its own rules under two of the four Labour Codes.",
-   "source": "https://www.comply360.in/labor-law-library/gazette-notifications/",
-   "official": "https://egazette.gov.in",
+   "id": "n011",
+   "date": "2026-11-01",
+   "approx": true,
+   "jurisdiction": "Central",
+   "state": "",
+   "category": "Tribunal",
+   "title": "CGIT special campaign for EPF appeals, 16–27 November 2026",
+   "summary": "Central Government Industrial Tribunal, Chennai has preponed listed EPF appeals for a special campaign; other CGIT benches have issued campaign notices too.",
+   "source": "https://apps.labour.gov.in/cgit/notices-circulars",
+   "official": "https://apps.labour.gov.in/cgit/notices-circulars",
    "pdf": "",
    "tags": [
-    "State rules"
+    "CGIT",
+    "EPF appeals"
    ],
-   "urgent": false,
+   "urgent": true,
    "curated": true
   },
   {
@@ -2419,6 +2513,24 @@
     "Deadline"
    ],
    "urgent": true,
+   "curated": true
+  },
+  {
+   "id": "n013",
+   "date": "2026-10-13",
+   "approx": false,
+   "jurisdiction": "State",
+   "state": "Mizoram",
+   "category": "Codes & Rules",
+   "title": "Mizoram notifies OSH and Social Security Code Rules, 2026",
+   "summary": "Gazette notifications of 13 Oct 2026 give Mizoram its own rules under two of the four Labour Codes.",
+   "source": "https://www.comply360.in/labor-law-library/gazette-notifications/",
+   "official": "https://egazette.gov.in",
+   "pdf": "",
+   "tags": [
+    "State rules"
+   ],
+   "urgent": false,
    "curated": true
   },
   {
