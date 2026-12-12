@@ -1,9 +1,105 @@
 {
- "updated": "2026-12-11",
- "last_check": "2026-12-11T08:09:43.730Z",
- "checks": 101,
+ "updated": "2026-12-12",
+ "last_check": "2026-12-12T08:22:15.684Z",
+ "checks": 102,
  "note": "Curated by Claude on 15 Nov 2026 from public sources; the daily job adds auto-detected items.",
  "items": [
+  {
+   "id": "amxk5cjrr0",
+   "auto": true,
+   "added": "2026-12-12T08:22:14.295Z",
+   "tags": [],
+   "pdf": "",
+   "urgent": false,
+   "date": "2026-12-12",
+   "jurisdiction": "Central",
+   "state": "",
+   "category": "Gazette",
+   "title": "Nine Indian circular-economy start-ups divert over 2,150 tonnes of waste from landfills",
+   "summary": "Reported by ANI News. Open the notice for details and confirm in the official Gazette.",
+   "source": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPM0NyUU4wRFFxRDJDVkVNU1ZxdzlnM2FhanNOU185QkdaeTZPRWxiTjR1S0FRaUV0THQyRTV3WmtPS2ExM0J0MXhfTlZ0d2RmMkQ1YkhvdDdVUWZGVmlHOFhxZVZjYmxsNFpIamw2enlqN0V5VmZzYXJfQVdSc1E4OUxSaDRZcTk0S2FJNHZiY180My1qUVBENGdLdlNld2pndmR4MG1qbWs5aUVSMk02dWswMl9iQ2lHMmEzazhXTGNVVlRQQlpJY3oySFN3V2s4b1JGbg?oc=5",
+   "official": "https://labour.gov.in"
+  },
+  {
+   "id": "amxk5cjrr1",
+   "auto": true,
+   "added": "2026-12-12T08:22:14.295Z",
+   "tags": [],
+   "pdf": "",
+   "urgent": false,
+   "date": "2026-12-11",
+   "jurisdiction": "Central",
+   "state": "",
+   "category": "EPFO / ESIC",
+   "title": "One-Day PF Payment Delay Due to EPFO Portal Glitch Cannot Justify Disallowance: ITAT Pune",
+   "summary": "Reported by TaxGuru. Open the notice for details and confirm in the official Gazette.",
+   "source": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOSHI2bFltRkpjVUpqcVlldUhoTUtoVHdJbnV2Nm1nZmd2aDZTeEFLTGdpQkE2TlI0TW5MNXlrT2dhV3hVS2NaN3FteVhzVjY0dm9CV0VtUUc2dTZib1p3TWVBaHM5ZWpLZUxmdTlKcEdtVGJqc1NjZllXQW9RekF0UUdfQ05lMzhRYUhGUnJRNVZDcFVLM0lrTjVrMDJDS2tGMlJMdDBpcl9YeXNxNDZ2VXl1NndRMlU?oc=5",
+   "official": "https://labour.gov.in"
+  },
+  {
+   "id": "amxk5cjrr2",
+   "auto": true,
+   "added": "2026-12-12T08:22:14.295Z",
+   "tags": [],
+   "pdf": "",
+   "urgent": false,
+   "date": "2026-12-11",
+   "jurisdiction": "Central",
+   "state": "",
+   "category": "Gazette",
+   "title": "Lookout Circular Issued Against Kingpin Of Bhubaneswar Multi-Crore Call Centre Fraud",
+   "summary": "Reported by Odisha Bytes. Open the notice for details and confirm in the official Gazette.",
+   "source": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNeXVsRV9ldEFCTTZySjJ5Nk8xNkgyT0paUy0zTy1vV2hmejhqUmpRLTR1X1BJMjlEZndUUmZhNkNUcV95RVVpaE9SY0VIcmdHcmFrbUZxX2c5b1RaQW1ZQ2FabmFPVEk2QWVsNVBiUEp1ckhGTUJvUV9FSG1mQldTVU4ycG5iQy0zSmVscTRnMUhCbzhuUnNrS3NCWDJKV1NTYl9BTHJKSWlkSFhFRnfSAbMBQVVfeXFMUFdWSEJMUFVuZjRYRFdKa3lwbHNoYWQxR2NiNTVUeFRIVC13RVpQNTVDcWhNUXVNWlh2alk3VHprWGVhN2I2aW5QMVJEWThseFh2QVdoRjVrcnN3bzNQQWNFUy13ZWxwX0FOSGhDZ0Q4VzVkUmxjb2Y4YjJ1aEhpQm9LQTBxN1dlWHQyYWNRZ2xDbXp1UmZDR09Sb0xZcUNvOVAwWjdxNDJWSURiNEwwR21pcG8?oc=5",
+   "official": "https://labour.gov.in"
+  },
+  {
+   "id": "amxk5cjxi3",
+   "auto": true,
+   "added": "2026-12-12T08:22:14.502Z",
+   "tags": [],
+   "pdf": "",
+   "urgent": false,
+   "date": "2026-12-11",
+   "jurisdiction": "State",
+   "state": "Delhi",
+   "category": "EPFO / ESIC",
+   "title": "ITAT Delhi Allows Appeal of Sudhakar Arora, Restores PF/ESIC Disallowance of Rs. 7,22,060 to AO for Verification of Technical Clearance Delays",
+   "summary": "Reported by TaxCorp AI. Open the notice for details and confirm in the official Gazette.",
+   "source": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQZV9abXdUQ3dIWHMybDRFNk43OW13NHFMbW1XVXRKM3J0SWVIR0pKZDRvOUd1Z1EwSUlhV3Exc1AzaFQ4YmZldWVTcTdfcXdZelRrcFZFTWVBZGdjZTNaWGZHem5aTlJhUlkyRzBaU0J0SE05NFVRZmoxdWZkWDdEX2U1T3dFTDBKYndOSl81WTJsS0hId3VzUlloU3dnZnBuVjJoVk1ITzBnUk0?oc=5",
+   "official": "https://egazette.gov.in"
+  },
+  {
+   "id": "amxk5cjxi4",
+   "auto": true,
+   "added": "2026-12-12T08:22:14.502Z",
+   "tags": [],
+   "pdf": "",
+   "urgent": false,
+   "date": "2026-12-11",
+   "jurisdiction": "State",
+   "state": "Delhi",
+   "category": "EPFO / ESIC",
+   "title": "PF/ESIC Disallowance Not Justified for Technical Clearance Delays: ITAT Delhi",
+   "summary": "Reported by TaxGuru. Open the notice for details and confirm in the official Gazette.",
+   "source": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOTVdsYm5XUGRqS3FyaUtSTmtEZkNEQ0FYOXctQXRvMnd6bFFSZy1YOWdCUm9lVEt2TFFEVjJ6QmVPbkVTVC03STV2WkdENGJzUUJCaXR2MXBkTjJZWE0ycE5FNVNjX3A4Q0FJT2laOTFBS3NDcURPMDRRa2gwNVJMQkY2bnRQQ3VOVlJPcW5ORnduNkRZVkgwODhtdHBySHNXQkpKc0x2OU5BZkU?oc=5",
+   "official": "https://egazette.gov.in"
+  },
+  {
+   "id": "amxk5cjxi5",
+   "auto": true,
+   "added": "2026-12-12T08:22:14.502Z",
+   "tags": [],
+   "pdf": "",
+   "urgent": false,
+   "date": "2026-12-11",
+   "jurisdiction": "Central",
+   "state": "",
+   "category": "EPFO / ESIC",
+   "title": "ESIC Recruitment 2026 – Apply Online for 7 Junior Engineer Posts",
+   "summary": "Reported by FreeJobAlert.Com. Open the notice for details and confirm in the official Gazette.",
+   "source": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPREMtNERZLTRZaERGaDBWa05JWGhiTXUyelI0bmtYYkg1Vnp2dWhwRFRTSUw2aWI0MEplNFRxNkh3cXNyWU9jS0duU1RjMGQyYVJncUZEeGRMQzFMeTdPUzRrVlhDWEFJV0F3SUN3bHZOMktSVzRlOThKMGFlUVVSbm5ZUTVDN0pOSzdTVEo5bw?oc=5",
+   "official": "https://labour.gov.in"
+  },
   {
    "id": "amxh66nhc2",
    "auto": true,
@@ -2459,25 +2555,6 @@
    "curated": true
   },
   {
-   "id": "n003",
-   "date": "2026-11-01",
-   "approx": false,
-   "jurisdiction": "Central",
-   "state": "",
-   "category": "EPFO / ESIC",
-   "title": "EPFO: WhatsApp services and automatic settlement of inoperative accounts",
-   "summary": "From 1 Nov 2026 members can get balance and passbook on WhatsApp; inoperative EPF accounts are settled automatically (PIB release 2331157).",
-   "source": "https://www.corplawupdates.in/updates/epfo-ecr-filing-guide",
-   "official": "https://www.epfindia.gov.in",
-   "pdf": "",
-   "tags": [
-    "EPFO",
-    "Members"
-   ],
-   "urgent": false,
-   "curated": true
-  },
-  {
    "id": "n011",
    "date": "2026-11-01",
    "approx": true,
@@ -2497,22 +2574,22 @@
    "curated": true
   },
   {
-   "id": "n004",
-   "date": "2026-10-13",
+   "id": "n003",
+   "date": "2026-11-01",
    "approx": false,
    "jurisdiction": "Central",
    "state": "",
    "category": "EPFO / ESIC",
-   "title": "EPFO: ECR due date for September 2026 extended to 31 October",
-   "summary": "One-time extension from 15 October. For October 2026 wages the due date is Sunday 15 November 2026; no extension announced.",
+   "title": "EPFO: WhatsApp services and automatic settlement of inoperative accounts",
+   "summary": "From 1 Nov 2026 members can get balance and passbook on WhatsApp; inoperative EPF accounts are settled automatically (PIB release 2331157).",
    "source": "https://www.corplawupdates.in/updates/epfo-ecr-filing-guide",
    "official": "https://www.epfindia.gov.in",
    "pdf": "",
    "tags": [
     "EPFO",
-    "Deadline"
+    "Members"
    ],
-   "urgent": true,
+   "urgent": false,
    "curated": true
   },
   {
@@ -2531,6 +2608,25 @@
     "State rules"
    ],
    "urgent": false,
+   "curated": true
+  },
+  {
+   "id": "n004",
+   "date": "2026-10-13",
+   "approx": false,
+   "jurisdiction": "Central",
+   "state": "",
+   "category": "EPFO / ESIC",
+   "title": "EPFO: ECR due date for September 2026 extended to 31 October",
+   "summary": "One-time extension from 15 October. For October 2026 wages the due date is Sunday 15 November 2026; no extension announced.",
+   "source": "https://www.corplawupdates.in/updates/epfo-ecr-filing-guide",
+   "official": "https://www.epfindia.gov.in",
+   "pdf": "",
+   "tags": [
+    "EPFO",
+    "Deadline"
+   ],
+   "urgent": true,
    "curated": true
   },
   {

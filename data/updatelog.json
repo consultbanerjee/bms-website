@@ -1,6 +1,37 @@
 {
  "runs": [
   {
+   "at": "2026-12-12T08:22:15.688Z",
+   "secs": 3,
+   "added": {
+    "press": 0,
+    "photos": 0,
+    "videos": 0,
+    "notices": 6
+   },
+   "totals": {
+    "press": 25,
+    "photos": 24,
+    "videos": 29,
+    "notices": 178,
+    "slides": 23
+   },
+   "new": [
+    "Notice: Nine Indian circular-economy start-ups divert over 2,150 tonnes of waste from landfills",
+    "Notice: One-Day PF Payment Delay Due to EPFO Portal Glitch Cannot Justify Disallowance: ITAT Pune",
+    "Notice: Lookout Circular Issued Against Kingpin Of Bhubaneswar Multi-Crore Call Centre Fraud",
+    "Notice: ITAT Delhi Allows Appeal of Sudhakar Arora, Restores PF/ESIC Disallowance of Rs. 7,22,060 ",
+    "Notice: PF/ESIC Disallowance Not Justified for Technical Clearance Delays: ITAT Delhi",
+    "Notice: ESIC Recruitment 2026 – Apply Online for 7 Junior Engineer Posts"
+   ],
+   "problems": [
+    "bms.org.in skipped: Unexpected token '<', \"<!DOCTYPE \"... is not valid JSON",
+    "image skipped: https://www.bms.org.in/wp-content/uploads/2026/09/Photo-01-m download 403",
+    "cgit failed: fetch failed"
+   ],
+   "ok": false
+  },
+  {
    "at": "2026-12-11T08:09:43.734Z",
    "secs": 6,
    "added": {
@@ -1542,5 +1573,5 @@
    "ok": false
   }
  ],
- "updated": "2026-12-11T08:09:43.734Z"
+ "updated": "2026-12-12T08:22:15.688Z"
 }
