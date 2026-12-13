@@ -1,7 +1,7 @@
 {
  "updated": "2026-12-13",
- "last_check": "2026-12-13T06:34:16.552Z",
- "checks": 104,
+ "last_check": "2026-12-13T14:40:06.754Z",
+ "checks": 105,
  "note": "Curated by Claude on 15 Nov 2026 from public sources; the daily job adds auto-detected items.",
  "items": [
   {
@@ -114,6 +114,22 @@
    "title": "ESIC Recruitment 2026 – Apply Online for 7 Junior Engineer Posts",
    "summary": "Reported by FreeJobAlert.Com. Open the notice for details and confirm in the official Gazette.",
    "source": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPREMtNERZLTRZaERGaDBWa05JWGhiTXUyelI0bmtYYkg1Vnp2dWhwRFRTSUw2aWI0MEplNFRxNkh3cXNyWU9jS0duU1RjMGQyYVJncUZEeGRMQzFMeTdPUzRrVlhDWEFJV0F3SUN3bHZOMktSVzRlOThKMGFlUVVSbm5ZUTVDN0pOSzdTVEo5bw?oc=5",
+   "official": "https://labour.gov.in"
+  },
+  {
+   "id": "amxlyabjq0",
+   "auto": true,
+   "added": "2026-12-13T14:40:05.366Z",
+   "tags": [],
+   "pdf": "",
+   "urgent": false,
+   "date": "2026-12-11",
+   "jurisdiction": "Central",
+   "state": "",
+   "category": "Gazette",
+   "title": "RBI Grade A Notification 2026 Out for 40 Posts, Apply Online Till 24 December",
+   "summary": "Reported by Adda247. Open the notice for details and confirm in the official Gazette.",
+   "source": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1BaVcyOTkwTG1vUVBXWFNEMXJ3ZGE1dVVRaTk0aVdFelhiODRSNlZxbHE1SlFpTUQzODF2bklGNVlqVHQ2SlRnZkVCZHQzY0lnaGZYQWliNGg3OWlHNkZiME5ELW9TLWdacXh2enZrWllkUDlFVUtZUA?oc=5",
    "official": "https://labour.gov.in"
   },
   {
@@ -2571,25 +2587,6 @@
    "curated": true
   },
   {
-   "id": "n011",
-   "date": "2026-11-01",
-   "approx": true,
-   "jurisdiction": "Central",
-   "state": "",
-   "category": "Tribunal",
-   "title": "CGIT special campaign for EPF appeals, 16–27 November 2026",
-   "summary": "Central Government Industrial Tribunal, Chennai has preponed listed EPF appeals for a special campaign; other CGIT benches have issued campaign notices too.",
-   "source": "https://apps.labour.gov.in/cgit/notices-circulars",
-   "official": "https://apps.labour.gov.in/cgit/notices-circulars",
-   "pdf": "",
-   "tags": [
-    "CGIT",
-    "EPF appeals"
-   ],
-   "urgent": true,
-   "curated": true
-  },
-  {
    "id": "n003",
    "date": "2026-11-01",
    "approx": false,
@@ -2609,21 +2606,22 @@
    "curated": true
   },
   {
-   "id": "n013",
-   "date": "2026-10-13",
-   "approx": false,
-   "jurisdiction": "State",
-   "state": "Mizoram",
-   "category": "Codes & Rules",
-   "title": "Mizoram notifies OSH and Social Security Code Rules, 2026",
-   "summary": "Gazette notifications of 13 Oct 2026 give Mizoram its own rules under two of the four Labour Codes.",
-   "source": "https://www.comply360.in/labor-law-library/gazette-notifications/",
-   "official": "https://egazette.gov.in",
+   "id": "n011",
+   "date": "2026-11-01",
+   "approx": true,
+   "jurisdiction": "Central",
+   "state": "",
+   "category": "Tribunal",
+   "title": "CGIT special campaign for EPF appeals, 16–27 November 2026",
+   "summary": "Central Government Industrial Tribunal, Chennai has preponed listed EPF appeals for a special campaign; other CGIT benches have issued campaign notices too.",
+   "source": "https://apps.labour.gov.in/cgit/notices-circulars",
+   "official": "https://apps.labour.gov.in/cgit/notices-circulars",
    "pdf": "",
    "tags": [
-    "State rules"
+    "CGIT",
+    "EPF appeals"
    ],
-   "urgent": false,
+   "urgent": true,
    "curated": true
   },
   {
@@ -2643,6 +2641,24 @@
     "Deadline"
    ],
    "urgent": true,
+   "curated": true
+  },
+  {
+   "id": "n013",
+   "date": "2026-10-13",
+   "approx": false,
+   "jurisdiction": "State",
+   "state": "Mizoram",
+   "category": "Codes & Rules",
+   "title": "Mizoram notifies OSH and Social Security Code Rules, 2026",
+   "summary": "Gazette notifications of 13 Oct 2026 give Mizoram its own rules under two of the four Labour Codes.",
+   "source": "https://www.comply360.in/labor-law-library/gazette-notifications/",
+   "official": "https://egazette.gov.in",
+   "pdf": "",
+   "tags": [
+    "State rules"
+   ],
+   "urgent": false,
    "curated": true
   },
   {
