@@ -1,6 +1,31 @@
 {
  "runs": [
   {
+   "at": "2026-12-13T01:15:27.996Z",
+   "secs": 6,
+   "added": {
+    "press": 0,
+    "photos": 0,
+    "videos": 0,
+    "notices": 1
+   },
+   "totals": {
+    "press": 25,
+    "photos": 24,
+    "videos": 29,
+    "notices": 179,
+    "slides": 23
+   },
+   "new": [
+    "Notice: Draft recommendations propose Tk 17,000 minimum wage for RMG workers"
+   ],
+   "problems": [
+    "image skipped: https://www.bms.org.in/wp-content/uploads/2026/09/Photo-01-m download 404",
+    "cgit failed: fetch failed"
+   ],
+   "ok": false
+  },
+  {
    "at": "2026-12-12T08:22:15.688Z",
    "secs": 3,
    "added": {
@@ -1573,5 +1598,5 @@
    "ok": false
   }
  ],
- "updated": "2026-12-12T08:22:15.688Z"
+ "updated": "2026-12-13T01:15:27.996Z"
 }

@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-12",
- "last_check": "2026-12-12T08:22:15.684Z",
- "checks": 102,
+ "updated": "2026-12-13",
+ "last_check": "2026-12-13T01:15:27.993Z",
+ "checks": 103,
  "note": "Curated by Claude on 15 Nov 2026 from public sources; the daily job adds auto-detected items.",
  "items": [
   {
@@ -18,6 +18,22 @@
    "title": "Nine Indian circular-economy start-ups divert over 2,150 tonnes of waste from landfills",
    "summary": "Reported by ANI News. Open the notice for details and confirm in the official Gazette.",
    "source": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPM0NyUU4wRFFxRDJDVkVNU1ZxdzlnM2FhanNOU185QkdaeTZPRWxiTjR1S0FRaUV0THQyRTV3WmtPS2ExM0J0MXhfTlZ0d2RmMkQ1YkhvdDdVUWZGVmlHOFhxZVZjYmxsNFpIamw2enlqN0V5VmZzYXJfQVdSc1E4OUxSaDRZcTk0S2FJNHZiY180My1qUVBENGdLdlNld2pndmR4MG1qbWs5aUVSMk02dWswMl9iQ2lHMmEzazhXTGNVVlRQQlpJY3oySFN3V2s4b1JGbg?oc=5",
+   "official": "https://labour.gov.in"
+  },
+  {
+   "id": "amxl5jint0",
+   "auto": true,
+   "added": "2026-12-13T01:15:25.625Z",
+   "tags": [],
+   "pdf": "",
+   "urgent": false,
+   "date": "2026-12-12",
+   "jurisdiction": "Central",
+   "state": "",
+   "category": "Minimum Wages",
+   "title": "Draft recommendations propose Tk 17,000 minimum wage for RMG workers",
+   "summary": "Reported by The Financial Express. Open the notice for details and confirm in the official Gazette.",
+   "source": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNTW43RHE1aFRQQUlhSkQ0RWFwb3FhRFhSejFzTnpoemxtQ2E5bVcwWXJJcGRKbEJrQTNfREJsSE96TGVSYnNoTFdtaGphcmtYRE9YdkRFLS0yQS1UT3FTVGJQUUdMa3hjOHFBVmE5Mmo3b3d4R1ZXVi1uUzQ2Mi1uUWhneTU5dHl6MGxIQzhVVEFPeDdDOWZhbm5mVWZ4anAyQzBKWVhBVnY0eEhl?oc=5",
    "official": "https://labour.gov.in"
   },
   {
@@ -2555,25 +2571,6 @@
    "curated": true
   },
   {
-   "id": "n011",
-   "date": "2026-11-01",
-   "approx": true,
-   "jurisdiction": "Central",
-   "state": "",
-   "category": "Tribunal",
-   "title": "CGIT special campaign for EPF appeals, 16–27 November 2026",
-   "summary": "Central Government Industrial Tribunal, Chennai has preponed listed EPF appeals for a special campaign; other CGIT benches have issued campaign notices too.",
-   "source": "https://apps.labour.gov.in/cgit/notices-circulars",
-   "official": "https://apps.labour.gov.in/cgit/notices-circulars",
-   "pdf": "",
-   "tags": [
-    "CGIT",
-    "EPF appeals"
-   ],
-   "urgent": true,
-   "curated": true
-  },
-  {
    "id": "n003",
    "date": "2026-11-01",
    "approx": false,
@@ -2593,21 +2590,22 @@
    "curated": true
   },
   {
-   "id": "n013",
-   "date": "2026-10-13",
-   "approx": false,
-   "jurisdiction": "State",
-   "state": "Mizoram",
-   "category": "Codes & Rules",
-   "title": "Mizoram notifies OSH and Social Security Code Rules, 2026",
-   "summary": "Gazette notifications of 13 Oct 2026 give Mizoram its own rules under two of the four Labour Codes.",
-   "source": "https://www.comply360.in/labor-law-library/gazette-notifications/",
-   "official": "https://egazette.gov.in",
+   "id": "n011",
+   "date": "2026-11-01",
+   "approx": true,
+   "jurisdiction": "Central",
+   "state": "",
+   "category": "Tribunal",
+   "title": "CGIT special campaign for EPF appeals, 16–27 November 2026",
+   "summary": "Central Government Industrial Tribunal, Chennai has preponed listed EPF appeals for a special campaign; other CGIT benches have issued campaign notices too.",
+   "source": "https://apps.labour.gov.in/cgit/notices-circulars",
+   "official": "https://apps.labour.gov.in/cgit/notices-circulars",
    "pdf": "",
    "tags": [
-    "State rules"
+    "CGIT",
+    "EPF appeals"
    ],
-   "urgent": false,
+   "urgent": true,
    "curated": true
   },
   {
@@ -2627,6 +2625,24 @@
     "Deadline"
    ],
    "urgent": true,
+   "curated": true
+  },
+  {
+   "id": "n013",
+   "date": "2026-10-13",
+   "approx": false,
+   "jurisdiction": "State",
+   "state": "Mizoram",
+   "category": "Codes & Rules",
+   "title": "Mizoram notifies OSH and Social Security Code Rules, 2026",
+   "summary": "Gazette notifications of 13 Oct 2026 give Mizoram its own rules under two of the four Labour Codes.",
+   "source": "https://www.comply360.in/labor-law-library/gazette-notifications/",
+   "official": "https://egazette.gov.in",
+   "pdf": "",
+   "tags": [
+    "State rules"
+   ],
+   "urgent": false,
    "curated": true
   },
   {
