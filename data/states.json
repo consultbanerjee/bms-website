@@ -1,7 +1,7 @@
 {
  "note": "State and UT units of BMS. Office details are refreshed weekly from bms.org.in/states by scripts/sync.mjs. Facebook pages are discovered and read by the daily Mac capture task and recorded here.",
  "source": "https://www.bms.org.in/states/",
- "updated": "2026-12-01",
+ "updated": "2026-12-14",
  "units": [
   {
    "name": "Andaman and Nicobar Islands",
@@ -20,7 +20,7 @@
    "email": "bmsap2014@gmail.com",
    "president": "T. Raghu Ram",
    "gensec": "M.V.S. Naidu",
-   "facebook": "",
+   "facebook": "https://www.facebook.com/bharatiyamazdoorsanghap",
    "website": ""
   },
   {
@@ -30,7 +30,7 @@
    "email": "",
    "president": "Ringu Chapo",
    "gensec": "Donik Taling",
-   "facebook": "",
+   "facebook": "https://www.facebook.com/profile.php?id=61577137217851",
    "website": ""
   },
   {
@@ -70,7 +70,7 @@
    "email": "",
    "president": "Indumati Jamwal",
    "gensec": "Deependra Chahar",
-   "facebook": "",
+   "facebook": "https://www.facebook.com/bharatiyamazdoorsanghdelhi",
    "website": ""
   },
   {
@@ -170,7 +170,7 @@
    "email": "mahabms55@gmail.com",
    "president": "Anil Dhumne",
    "gensec": "Kiran Milgir",
-   "facebook": "",
+   "facebook": "https://www.facebook.com/mahabms",
    "website": ""
   },
   {
@@ -230,7 +230,7 @@
    "email": "",
    "president": "Kalal Srinivas",
    "gensec": "TurpuRam Reddy",
-   "facebook": "",
+   "facebook": "https://www.facebook.com/profile.php?id=100085697474353",
    "website": ""
   },
   {
@@ -260,7 +260,7 @@
    "email": "",
    "president": "Umeshchand Joshi",
    "gensec": "Sumit Singhal",
-   "facebook": "",
+   "facebook": "https://www.facebook.com/profile.php?id=100085539851769",
    "website": ""
   },
   {
