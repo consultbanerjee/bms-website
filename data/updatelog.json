@@ -1,6 +1,36 @@
 {
  "runs": [
   {
+   "at": "2026-12-15T12:56:19.235Z",
+   "secs": 7,
+   "added": {
+    "press": 0,
+    "photos": 0,
+    "videos": 0,
+    "notices": 6
+   },
+   "totals": {
+    "press": 25,
+    "photos": 24,
+    "videos": 29,
+    "notices": 186,
+    "slides": 23
+   },
+   "new": [
+    "Notice: Ministry Of Labour Revises Investment Pattern And Contribution Transfer Requirements For E",
+    "Notice: ESIC approves land acquisition for new hospitals and medical colleges in 4 states",
+    "Notice: ESIC extends amnesty scheme deadline to Dec 31: Know who can use it",
+    "Notice: ESIC to set up 4 hospitals including one in Leh",
+    "Notice: ESIC’s holds first meeting under Social Security Code; beneficiaries reach 15.83 cr",
+    "Notice: ESIC Asansol Recruitment 2026 – Walkin for 110 Junior Resident, Professor and More Posts"
+   ],
+   "problems": [
+    "image skipped: https://www.bms.org.in/wp-content/uploads/2026/09/Photo-01-m download 404",
+    "cgit failed: fetch failed"
+   ],
+   "ok": false
+  },
+  {
    "at": "2026-12-14T06:39:21.256Z",
    "secs": 7,
    "added": {
@@ -1670,5 +1700,5 @@
    "ok": false
   }
  ],
- "updated": "2026-12-14T06:39:21.256Z"
+ "updated": "2026-12-15T12:56:19.235Z"
 }
