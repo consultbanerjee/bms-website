@@ -1,9 +1,41 @@
 {
- "updated": "2026-12-15",
- "last_check": "2026-12-15T12:56:19.184Z",
- "checks": 107,
+ "updated": "2026-12-16",
+ "last_check": "2026-12-16T07:44:51.448Z",
+ "checks": 108,
  "note": "Curated by Claude on 15 Nov 2026 from public sources; the daily job adds auto-detected items.",
  "items": [
+  {
+   "id": "amxptruug0",
+   "auto": true,
+   "added": "2026-12-16T07:44:50.152Z",
+   "tags": [],
+   "pdf": "",
+   "urgent": false,
+   "date": "2026-12-16",
+   "jurisdiction": "Central",
+   "state": "",
+   "category": "EPFO / ESIC",
+   "title": "ESIC gives employers more time to resolve legal disputes",
+   "summary": "Reported by HR Katha. Open the notice for details and confirm in the official Gazette.",
+   "source": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNTzh0dW1TQnMwVnVtM1RkVHNhMm85VFVxQ1J1U0kxclFTcTBCbzhqMlFJczREcENTSWFJZEVKRlFLUjFwY25yZkRNVURqNEM2VXFQcnVwTEhNVkQwdVZqQWExNzBqMkxhWTlHbnRucmR1SHVEY1ZPYmgwMm52dEw0TFlodFdYVVdvMW8zZ2N4VHVuTXJMTjBwaWNPUUVMdXFFcUs1aGZIZGJob0ND?oc=5",
+   "official": "https://labour.gov.in"
+  },
+  {
+   "id": "amxptrv8v3",
+   "auto": true,
+   "added": "2026-12-16T07:44:50.671Z",
+   "tags": [],
+   "pdf": "",
+   "urgent": false,
+   "date": "2026-12-16",
+   "jurisdiction": "Central",
+   "state": "",
+   "category": "Wages / Bonus",
+   "title": "Gratuity Ceiling Hike for Bank Employees: Chief Labour Commissioner Forwards Proposal to Raise Limit from ₹20 Lakh to ₹25 Lakh",
+   "summary": "Reported by Thekanal. Open the notice for details and confirm in the official Gazette.",
+   "source": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxPTjdNbWJCR0xVQkZ5SW1xLWEyVzN0NWthSDhUcDBKNTdzZzR0OVdBbXAzQ3BSdWo3YjhGaGhuV0Zwemx2d2RvdEM4aTJqZ1JubzJnY0V3WUZERnYtZ0xBS1B2QWhtSFA2SjBaZFpNeHFaT0dHT2VpUmJsN1lKMGFGX2w1YUdOeXFEa3dGd21WcUI3UkdDLXYtYlkxbWZfM2JJdlRTQTdOS1IwbkU5Q0FBRGlJMnBjRzh3UDRJb250dGVWRjZsYUttenlFOEZfckcyRllZVXRwVG5VRXFRYVI2Slo4TnVIV0stelhSUUgxaFRnNGV6YlE?oc=5",
+   "official": "https://labour.gov.in"
+  },
   {
    "id": "amxopgimt0",
    "auto": true,
@@ -53,6 +85,22 @@
    "official": "https://labour.gov.in"
   },
   {
+   "id": "amxptruuh2",
+   "auto": true,
+   "added": "2026-12-16T07:44:50.153Z",
+   "tags": [],
+   "pdf": "",
+   "urgent": false,
+   "date": "2026-12-15",
+   "jurisdiction": "State",
+   "state": "Delhi",
+   "category": "EPFO / ESIC",
+   "title": "Delhi HC: Employer's Failure to Produce Registers Sustains ESIC Coverage",
+   "summary": "Reported by CAclubindia. Open the notice for details and confirm in the official Gazette.",
+   "source": "https://news.google.com/rss/articles/CBMihAJBVV95cUxNOEFqekRuR1pDN0poWnZOWkdNV0JiNXJMZnBqRHZpTUVKeVRseUVwYTJ3UmtwdUxXbWNKSGd3Sk1MaWxmZVpFdDc4aERJOFNLTF9fRVB2RkpiTEFoUjZwZDRFV3gtUXVGT1FQajFYX3JYX0lpREZ0QnBIOGhxTFh4bGF3LU9zODlRRF8wVHRsMnQzYWNVU01vQVktWWRrRXZSaGVaUlZmMExuQUw0ZjVjeWR4NHlfbmkxejB5OG1sS1doWTlpQTA5dE9KbmpBcGFkQmpmdkRSX01Md05vNDlVLXItX1d6UlB2SHN4WlpzQ0Z3bFZHM0dlVkZmNXRMQnhsM1A3NA?oc=5",
+   "official": "https://egazette.gov.in"
+  },
+  {
    "id": "amxopgimu1",
    "auto": true,
    "added": "2026-12-15T12:56:16.470Z",
@@ -98,6 +146,22 @@
    "title": "ESIC Asansol Recruitment 2026 – Walkin for 110 Junior Resident, Professor and More Posts",
    "summary": "Reported by FreeJobAlert.Com. Open the notice for details and confirm in the official Gazette.",
    "source": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOd3BnMFFIMFJzNW9yNnJEOGRiUlN1bUdHNWFmc3hOODV4R2tfZDI0UFZqb2ZETTIxazZTTXd6LWNwVmRmVHVoVHpjS1BFU3hXNHFjLUZFZjBIUDNrM2hJNDV3dm5nNEY3ZE5xTF95NVZnd1J5WWhKX2xCeEpEekRLUHBOVGlObTd6WEpIYXYxZ2huWlp0WFk4TVkwOHBpcDBYRERrZm1BS1J0REhpR2FNZUp3OFJxY0dDV2ctSzgxMzN5VHB6N29Dd1R2VQ?oc=5",
+   "official": "https://labour.gov.in"
+  },
+  {
+   "id": "amxptruuh1",
+   "auto": true,
+   "added": "2026-12-16T07:44:50.153Z",
+   "tags": [],
+   "pdf": "",
+   "urgent": false,
+   "date": "2026-12-14",
+   "jurisdiction": "Central",
+   "state": "",
+   "category": "EPFO / ESIC",
+   "title": "ESIC Amnesty Scheme deadline extended to December 31, 2026: Employers and insured persons get new due date",
+   "summary": "Reported by The Economic Times. Open the notice for details and confirm in the official Gazette.",
+   "source": "https://news.google.com/rss/articles/CBMingJBVV95cUxNQW4wVjFlU1k2ODRodmU0a1ptaDMwR3RzeVZScWJjOVZ4dXZIY3V3b0FJOUExWnFGWVlTcVpBRWpMY2J6c20yb05wenRUN3lHb2RSSXh5ZXdwZmw1S0JhbDF6cTMxMlBCTi02aWpzSnp0QmRzNGZVaUNBdnR1MUVPOFllM0tmXy1VSU9jYk9NSloxNE85bVg5VURoZGVEMDY1ZURwVzNDNXVuamtqTHRpdVV4Nm9vaS12c0VKeXdSOGlDQTV0NWRlMzZKVm1vQjNVbWVQRzhGblRDWG5qYmlyMjE5Slk4OUZNaE9wU2ZzT3dXNzFLb3B5Slc1U01CZUY5R0Jnb0dqNFd2Tm5qSlBVVUdNdE9XUGpPWEtRRUZn0gGjAkFVX3lxTE1EOTh2NDdISEdHTFI4OUNibDhjU210cUZZamh5UUxfWXJhbnBDZ01ucDlIdG8zRlF3WGFWbWFwZG5BZzFMVVhKVEpuWWQwUlpVb0RGME90czExbXFWdGtUOEZfQ0dBZV9NRmZtSWhwekJLNmkxTHJPX2Z3SzRzZHZybWV6eWVPLVY3azgzeVJRS3dtM1pvN2tvdC1Sc0xodFZLQ0Q1TzZqM3lSeVZ3ekw2SzdfdTJDVUFSTUJ3ZjI0dXUta2ZKZC1tVkJ5MnlvMFhIOHBXaVZEcmRvdUNvcl9kTlp3VFBNZXFhY19mQUl3U0tvV2dRTGRlRnVXekU5RTNUVGZRV3lvRERiUXB4R0RyZmoyaEMxOU5fSjliZWdVOGRJVQ?oc=5",
    "official": "https://labour.gov.in"
   },
   {
@@ -2683,25 +2747,6 @@
    "curated": true
   },
   {
-   "id": "n003",
-   "date": "2026-11-01",
-   "approx": false,
-   "jurisdiction": "Central",
-   "state": "",
-   "category": "EPFO / ESIC",
-   "title": "EPFO: WhatsApp services and automatic settlement of inoperative accounts",
-   "summary": "From 1 Nov 2026 members can get balance and passbook on WhatsApp; inoperative EPF accounts are settled automatically (PIB release 2331157).",
-   "source": "https://www.corplawupdates.in/updates/epfo-ecr-filing-guide",
-   "official": "https://www.epfindia.gov.in",
-   "pdf": "",
-   "tags": [
-    "EPFO",
-    "Members"
-   ],
-   "urgent": false,
-   "curated": true
-  },
-  {
    "id": "n011",
    "date": "2026-11-01",
    "approx": true,
@@ -2721,22 +2766,22 @@
    "curated": true
   },
   {
-   "id": "n004",
-   "date": "2026-10-13",
+   "id": "n003",
+   "date": "2026-11-01",
    "approx": false,
    "jurisdiction": "Central",
    "state": "",
    "category": "EPFO / ESIC",
-   "title": "EPFO: ECR due date for September 2026 extended to 31 October",
-   "summary": "One-time extension from 15 October. For October 2026 wages the due date is Sunday 15 November 2026; no extension announced.",
+   "title": "EPFO: WhatsApp services and automatic settlement of inoperative accounts",
+   "summary": "From 1 Nov 2026 members can get balance and passbook on WhatsApp; inoperative EPF accounts are settled automatically (PIB release 2331157).",
    "source": "https://www.corplawupdates.in/updates/epfo-ecr-filing-guide",
    "official": "https://www.epfindia.gov.in",
    "pdf": "",
    "tags": [
     "EPFO",
-    "Deadline"
+    "Members"
    ],
-   "urgent": true,
+   "urgent": false,
    "curated": true
   },
   {
@@ -2755,6 +2800,25 @@
     "State rules"
    ],
    "urgent": false,
+   "curated": true
+  },
+  {
+   "id": "n004",
+   "date": "2026-10-13",
+   "approx": false,
+   "jurisdiction": "Central",
+   "state": "",
+   "category": "EPFO / ESIC",
+   "title": "EPFO: ECR due date for September 2026 extended to 31 October",
+   "summary": "One-time extension from 15 October. For October 2026 wages the due date is Sunday 15 November 2026; no extension announced.",
+   "source": "https://www.corplawupdates.in/updates/epfo-ecr-filing-guide",
+   "official": "https://www.epfindia.gov.in",
+   "pdf": "",
+   "tags": [
+    "EPFO",
+    "Deadline"
+   ],
+   "urgent": true,
    "curated": true
   },
   {

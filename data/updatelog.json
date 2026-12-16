@@ -1,6 +1,34 @@
 {
  "runs": [
   {
+   "at": "2026-12-16T07:44:51.452Z",
+   "secs": 6,
+   "added": {
+    "press": 0,
+    "photos": 0,
+    "videos": 0,
+    "notices": 4
+   },
+   "totals": {
+    "press": 25,
+    "photos": 24,
+    "videos": 29,
+    "notices": 190,
+    "slides": 23
+   },
+   "new": [
+    "Notice: ESIC gives employers more time to resolve legal disputes",
+    "Notice: Gratuity Ceiling Hike for Bank Employees: Chief Labour Commissioner Forwards Proposal to R",
+    "Notice: Delhi HC: Employer's Failure to Produce Registers Sustains ESIC Coverage",
+    "Notice: ESIC Amnesty Scheme deadline extended to December 31, 2026: Employers and insured persons "
+   ],
+   "problems": [
+    "image skipped: https://www.bms.org.in/wp-content/uploads/2026/09/Photo-01-m download 404",
+    "cgit failed: fetch failed"
+   ],
+   "ok": false
+  },
+  {
    "at": "2026-12-15T12:56:19.235Z",
    "secs": 7,
    "added": {
@@ -1700,5 +1728,5 @@
    "ok": false
   }
  ],
- "updated": "2026-12-15T12:56:19.235Z"
+ "updated": "2026-12-16T07:44:51.452Z"
 }
