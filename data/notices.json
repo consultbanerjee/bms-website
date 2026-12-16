@@ -1,7 +1,7 @@
 {
  "updated": "2026-12-16",
- "last_check": "2026-12-16T07:44:51.448Z",
- "checks": 108,
+ "last_check": "2026-12-16T23:11:25.131Z",
+ "checks": 109,
  "note": "Curated by Claude on 15 Nov 2026 from public sources; the daily job adds auto-detected items.",
  "items": [
   {
@@ -35,6 +35,38 @@
    "summary": "Reported by Thekanal. Open the notice for details and confirm in the official Gazette.",
    "source": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxPTjdNbWJCR0xVQkZ5SW1xLWEyVzN0NWthSDhUcDBKNTdzZzR0OVdBbXAzQ3BSdWo3YjhGaGhuV0Zwemx2d2RvdEM4aTJqZ1JubzJnY0V3WUZERnYtZ0xBS1B2QWhtSFA2SjBaZFpNeHFaT0dHT2VpUmJsN1lKMGFGX2w1YUdOeXFEa3dGd21WcUI3UkdDLXYtYlkxbWZfM2JJdlRTQTdOS1IwbkU5Q0FBRGlJMnBjRzh3UDRJb250dGVWRjZsYUttenlFOEZfckcyRllZVXRwVG5VRXFRYVI2Slo4TnVIV0stelhSUUgxaFRnNGV6YlE?oc=5",
    "official": "https://labour.gov.in"
+  },
+  {
+   "id": "amxqqvezg0",
+   "auto": true,
+   "added": "2026-12-16T23:11:23.548Z",
+   "tags": [],
+   "pdf": "",
+   "urgent": false,
+   "date": "2026-12-16",
+   "jurisdiction": "State",
+   "state": "Delhi",
+   "category": "EPFO / ESIC",
+   "title": "PF Disallowance Deleted for One-Day Delay Due to EPFO Portal Glitches: ITAT Delhi",
+   "summary": "Reported by TaxGuru. Open the notice for details and confirm in the official Gazette.",
+   "source": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQZHR1clNlbGVMcE1OaGhKYkNmX2U1WHJFNG5ncVZpN3pvR0xYWk9vQm5WaXY1Vk9uVk1kZ0FxVEljTWxMai10eDBjSE4xenBJTHdZSTZFOW8tMktHNG5xd0Jjd0pkMFVsWlA4OE9pcmFCT3VLc2JVV2ZQYVB2bkt1aDh5UE9JVmx3VUo1dnJHLTNSdHNOTmota2lfYUs3bGgtTW5pOGp6WQ?oc=5",
+   "official": "https://egazette.gov.in"
+  },
+  {
+   "id": "amxqqvezg1",
+   "auto": true,
+   "added": "2026-12-16T23:11:23.548Z",
+   "tags": [],
+   "pdf": "",
+   "urgent": false,
+   "date": "2026-12-16",
+   "jurisdiction": "State",
+   "state": "Delhi",
+   "category": "EPFO / ESIC",
+   "title": "PF Disallowance Deleted for EPFO Glitches and Aadhaar Non-Seeding: ITAT Delhi",
+   "summary": "Reported by TaxGuru. Open the notice for details and confirm in the official Gazette.",
+   "source": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPWVdmQko5ME04cUMwTlBZSFF1dFZvR0lWcVFacnZsVkRhV1R3dERtMVZqeHVhQ0U1XzExV1RIU2RiN0Y2dGQtVkVnWHFSWURXQWRDeWJRZE1YRzFNRHlpejlWVjc3U1RxWmsyWXlmTDRBMVdScmlxdFkwcVRscGRucDh0THphVlp4SFZmdXZ2R1lLWjBqZE9RV0s1VXI5ZTA5LVRBNGtn?oc=5",
+   "official": "https://egazette.gov.in"
   },
   {
    "id": "amxopgimt0",
@@ -2747,25 +2779,6 @@
    "curated": true
   },
   {
-   "id": "n011",
-   "date": "2026-11-01",
-   "approx": true,
-   "jurisdiction": "Central",
-   "state": "",
-   "category": "Tribunal",
-   "title": "CGIT special campaign for EPF appeals, 16–27 November 2026",
-   "summary": "Central Government Industrial Tribunal, Chennai has preponed listed EPF appeals for a special campaign; other CGIT benches have issued campaign notices too.",
-   "source": "https://apps.labour.gov.in/cgit/notices-circulars",
-   "official": "https://apps.labour.gov.in/cgit/notices-circulars",
-   "pdf": "",
-   "tags": [
-    "CGIT",
-    "EPF appeals"
-   ],
-   "urgent": true,
-   "curated": true
-  },
-  {
    "id": "n003",
    "date": "2026-11-01",
    "approx": false,
@@ -2785,21 +2798,22 @@
    "curated": true
   },
   {
-   "id": "n013",
-   "date": "2026-10-13",
-   "approx": false,
-   "jurisdiction": "State",
-   "state": "Mizoram",
-   "category": "Codes & Rules",
-   "title": "Mizoram notifies OSH and Social Security Code Rules, 2026",
-   "summary": "Gazette notifications of 13 Oct 2026 give Mizoram its own rules under two of the four Labour Codes.",
-   "source": "https://www.comply360.in/labor-law-library/gazette-notifications/",
-   "official": "https://egazette.gov.in",
+   "id": "n011",
+   "date": "2026-11-01",
+   "approx": true,
+   "jurisdiction": "Central",
+   "state": "",
+   "category": "Tribunal",
+   "title": "CGIT special campaign for EPF appeals, 16–27 November 2026",
+   "summary": "Central Government Industrial Tribunal, Chennai has preponed listed EPF appeals for a special campaign; other CGIT benches have issued campaign notices too.",
+   "source": "https://apps.labour.gov.in/cgit/notices-circulars",
+   "official": "https://apps.labour.gov.in/cgit/notices-circulars",
    "pdf": "",
    "tags": [
-    "State rules"
+    "CGIT",
+    "EPF appeals"
    ],
-   "urgent": false,
+   "urgent": true,
    "curated": true
   },
   {
@@ -2819,6 +2833,24 @@
     "Deadline"
    ],
    "urgent": true,
+   "curated": true
+  },
+  {
+   "id": "n013",
+   "date": "2026-10-13",
+   "approx": false,
+   "jurisdiction": "State",
+   "state": "Mizoram",
+   "category": "Codes & Rules",
+   "title": "Mizoram notifies OSH and Social Security Code Rules, 2026",
+   "summary": "Gazette notifications of 13 Oct 2026 give Mizoram its own rules under two of the four Labour Codes.",
+   "source": "https://www.comply360.in/labor-law-library/gazette-notifications/",
+   "official": "https://egazette.gov.in",
+   "pdf": "",
+   "tags": [
+    "State rules"
+   ],
+   "urgent": false,
    "curated": true
   },
   {

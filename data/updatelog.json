@@ -1,6 +1,32 @@
 {
  "runs": [
   {
+   "at": "2026-12-16T23:11:25.137Z",
+   "secs": 9,
+   "added": {
+    "press": 0,
+    "photos": 0,
+    "videos": 0,
+    "notices": 2
+   },
+   "totals": {
+    "press": 25,
+    "photos": 24,
+    "videos": 29,
+    "notices": 192,
+    "slides": 23
+   },
+   "new": [
+    "Notice: PF Disallowance Deleted for One-Day Delay Due to EPFO Portal Glitches: ITAT Delhi",
+    "Notice: PF Disallowance Deleted for EPFO Glitches and Aadhaar Non-Seeding: ITAT Delhi"
+   ],
+   "problems": [
+    "image skipped: https://www.bms.org.in/wp-content/uploads/2026/09/Photo-01-m download 404",
+    "cgit failed: fetch failed"
+   ],
+   "ok": false
+  },
+  {
    "at": "2026-12-16T07:44:51.452Z",
    "secs": 6,
    "added": {
@@ -1728,5 +1754,5 @@
    "ok": false
   }
  ],
- "updated": "2026-12-16T07:44:51.452Z"
+ "updated": "2026-12-16T23:11:25.137Z"
 }
