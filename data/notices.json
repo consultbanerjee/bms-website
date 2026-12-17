@@ -1,9 +1,41 @@
 {
- "updated": "2026-12-16",
- "last_check": "2026-12-16T23:11:25.131Z",
- "checks": 109,
+ "updated": "2026-12-17",
+ "last_check": "2026-12-17T20:41:46.238Z",
+ "checks": 110,
  "note": "Curated by Claude on 15 Nov 2026 from public sources; the daily job adds auto-detected items.",
  "items": [
+  {
+   "id": "amxs0ytra0",
+   "auto": true,
+   "added": "2026-12-17T20:41:44.998Z",
+   "tags": [],
+   "pdf": "",
+   "urgent": false,
+   "date": "2026-12-17",
+   "jurisdiction": "Central",
+   "state": "",
+   "category": "EPFO / ESIC",
+   "title": "ESIC Digital Life Certificate: Here's how to submit via Health Connect app using Aadhaar face authentication",
+   "summary": "Reported by Livemint. Open the notice for details and confirm in the official Gazette.",
+   "source": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxNYl9LZklLVWtBeWN5dUlMTUgteUw0aDA1RWI0b1NHR01DTUI3N3BHeU13aTE1NlRXZ0dOTTdTY2ZvRkxOSVlNdUx5RjI2M1RsZGcxaUFQaW11NU5PNGtrY0o2TTdoeU5DR0Nsajg1SVA1blF5aDBHVXAtelh4RFN5Skw1WmJRckNkcVY4M0RmQWlzc2NFQkRmb1pleGNvNGFyRkV5Q2M1cXM0LTdJMmpTTkw4eG8zcEJpcTE1QjlSOEJibDBLeXhQS2g0LVRVMjB5a3YwNjNEVmcxMHFFUFpaYlp5OXljb28xdU1uTjZn0gHzAUFVX3lxTFB0R0RWczF6X2JNbkhTMkQ5Q25kTUlQQjV4TlptcVdndTNnVTUwbmV0U1poLW1TR3N4QlM5UGtGdzFTZGxPZ25BX2Q2Y3B4Z1dPYWt3anM3bXV2Y0pvRHRVbTZTbVBJcjd4MTZzSXlZWjZuNzluRER1VllpS2hmZjZyNE5famJUSEFGLTZsQmlnWWdpQTdtZHU0a21LVE1YNUtCRDNmVG5Lb2dZUDJ4VGZLQW1CZ3htWmNyQWlUQnNPdF9paE1PXzFHcGlfcXJxSlR5Um9kLWYzbmRMa1BpVW1jUzBfT21mR0QweUd2Uy1EcDRBTQ?oc=5",
+   "official": "https://labour.gov.in"
+  },
+  {
+   "id": "amxs0yu5d3",
+   "auto": true,
+   "added": "2026-12-17T20:41:45.505Z",
+   "tags": [],
+   "pdf": "",
+   "urgent": false,
+   "date": "2026-12-17",
+   "jurisdiction": "Central",
+   "state": "",
+   "category": "Gazette",
+   "title": "Mohammad Mohsin Moved From Medical Education to Labour Department as Additional Chief Secretary",
+   "summary": "Reported by The Bengaluru Live. Open the notice for details and confirm in the official Gazette.",
+   "source": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNR0o1dVNjTmsyZkpxbW90YzFoaWZIc28ydVZDd2RDczlQVk1CdXgydWRXMWo4bjN0RVFFdldiNDhyd1RfV21qZVlWeGsyanFrQ0NaNUJ2Q2dVREVTY215TFRTT0FnV09yOTU4MGNzaXg2c3U2Y1hHYmg1YUhGcG1RMlUzcXF5eFByaGY2Zll4WjY2dFNSWEtGMHJRUG5HQ3FzWmJ6a0JsTjBDTTdfdTFmeTN2bjB6dDRvSF94NVZITTFXZw?oc=5",
+   "official": "https://labour.gov.in"
+  },
   {
    "id": "amxptruug0",
    "auto": true,
@@ -69,6 +101,22 @@
    "official": "https://egazette.gov.in"
   },
   {
+   "id": "amxs0ytra1",
+   "auto": true,
+   "added": "2026-12-17T20:41:44.998Z",
+   "tags": [],
+   "pdf": "",
+   "urgent": false,
+   "date": "2026-12-16",
+   "jurisdiction": "Central",
+   "state": "",
+   "category": "EPFO / ESIC",
+   "title": "ESIC approves land for new hospitals and medical colleges in Leh, Haridwar, Varanasi and Una",
+   "summary": "Reported by PropNewsTime. Open the notice for details and confirm in the official Gazette.",
+   "source": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPbVBRSW1US3VwTEdVaGJtN19kY3Nyb0t0OWhQQURoczlTXy0zcTV3amJZT2YzQUZ4dk1sRjNSLWF4WDhDTFJVV2g5THlWWjlRN1VkYjRwbzZhS3B0bjBDcXNMSVV5Z014VUhKZkVkenNxWnRxOTVFNEE0RGtBeDFrZ3RtdGlJLWJnel9lVnQ0c0MwS09RSFhoVDdtU19tX2NxZ1NYQ2FGTEJSbkgxT2lnSUxDVVJxYVpyV3ppQ2dnMXUwX0pDRmZ1cGhIbWpuX0xudEFGV21PcHU2dw?oc=5",
+   "official": "https://labour.gov.in"
+  },
+  {
    "id": "amxopgimt0",
    "auto": true,
    "added": "2026-12-15T12:56:16.469Z",
@@ -131,6 +179,22 @@
    "summary": "Reported by CAclubindia. Open the notice for details and confirm in the official Gazette.",
    "source": "https://news.google.com/rss/articles/CBMihAJBVV95cUxNOEFqekRuR1pDN0poWnZOWkdNV0JiNXJMZnBqRHZpTUVKeVRseUVwYTJ3UmtwdUxXbWNKSGd3Sk1MaWxmZVpFdDc4aERJOFNLTF9fRVB2RkpiTEFoUjZwZDRFV3gtUXVGT1FQajFYX3JYX0lpREZ0QnBIOGhxTFh4bGF3LU9zODlRRF8wVHRsMnQzYWNVU01vQVktWWRrRXZSaGVaUlZmMExuQUw0ZjVjeWR4NHlfbmkxejB5OG1sS1doWTlpQTA5dE9KbmpBcGFkQmpmdkRSX01Md05vNDlVLXItX1d6UlB2SHN4WlpzQ0Z3bFZHM0dlVkZmNXRMQnhsM1A3NA?oc=5",
    "official": "https://egazette.gov.in"
+  },
+  {
+   "id": "amxs0ytra2",
+   "auto": true,
+   "added": "2026-12-17T20:41:44.998Z",
+   "tags": [],
+   "pdf": "",
+   "urgent": false,
+   "date": "2026-12-15",
+   "jurisdiction": "Central",
+   "state": "",
+   "category": "EPFO / ESIC",
+   "title": "ESIC Faculty Recruitment 2026 Out for 153 Posts, Eligibility and Interview Schedule",
+   "summary": "Reported by Adda247. Open the notice for details and confirm in the official Gazette.",
+   "source": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9ZVlRHT2J1eEk1WEloM1NzUnlDZHJ6RkhTOUp6U3JKYjcyZWx4WU1HY09Tc05oeF9lSXpiWVVsUXh3RHZ5aW9zVzNhV0QtZldoOUVkUThZZlB1MnR4U3k3S182Y3VyVDcxOG40MHd6NUc4VE9lSDFPZnZ5SUhyZw?oc=5",
+   "official": "https://labour.gov.in"
   },
   {
    "id": "amxopgimu1",
@@ -2779,25 +2843,6 @@
    "curated": true
   },
   {
-   "id": "n003",
-   "date": "2026-11-01",
-   "approx": false,
-   "jurisdiction": "Central",
-   "state": "",
-   "category": "EPFO / ESIC",
-   "title": "EPFO: WhatsApp services and automatic settlement of inoperative accounts",
-   "summary": "From 1 Nov 2026 members can get balance and passbook on WhatsApp; inoperative EPF accounts are settled automatically (PIB release 2331157).",
-   "source": "https://www.corplawupdates.in/updates/epfo-ecr-filing-guide",
-   "official": "https://www.epfindia.gov.in",
-   "pdf": "",
-   "tags": [
-    "EPFO",
-    "Members"
-   ],
-   "urgent": false,
-   "curated": true
-  },
-  {
    "id": "n011",
    "date": "2026-11-01",
    "approx": true,
@@ -2817,22 +2862,22 @@
    "curated": true
   },
   {
-   "id": "n004",
-   "date": "2026-10-13",
+   "id": "n003",
+   "date": "2026-11-01",
    "approx": false,
    "jurisdiction": "Central",
    "state": "",
    "category": "EPFO / ESIC",
-   "title": "EPFO: ECR due date for September 2026 extended to 31 October",
-   "summary": "One-time extension from 15 October. For October 2026 wages the due date is Sunday 15 November 2026; no extension announced.",
+   "title": "EPFO: WhatsApp services and automatic settlement of inoperative accounts",
+   "summary": "From 1 Nov 2026 members can get balance and passbook on WhatsApp; inoperative EPF accounts are settled automatically (PIB release 2331157).",
    "source": "https://www.corplawupdates.in/updates/epfo-ecr-filing-guide",
    "official": "https://www.epfindia.gov.in",
    "pdf": "",
    "tags": [
     "EPFO",
-    "Deadline"
+    "Members"
    ],
-   "urgent": true,
+   "urgent": false,
    "curated": true
   },
   {
@@ -2851,6 +2896,25 @@
     "State rules"
    ],
    "urgent": false,
+   "curated": true
+  },
+  {
+   "id": "n004",
+   "date": "2026-10-13",
+   "approx": false,
+   "jurisdiction": "Central",
+   "state": "",
+   "category": "EPFO / ESIC",
+   "title": "EPFO: ECR due date for September 2026 extended to 31 October",
+   "summary": "One-time extension from 15 October. For October 2026 wages the due date is Sunday 15 November 2026; no extension announced.",
+   "source": "https://www.corplawupdates.in/updates/epfo-ecr-filing-guide",
+   "official": "https://www.epfindia.gov.in",
+   "pdf": "",
+   "tags": [
+    "EPFO",
+    "Deadline"
+   ],
+   "urgent": true,
    "curated": true
   },
   {

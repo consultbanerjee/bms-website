@@ -1,6 +1,35 @@
 {
  "runs": [
   {
+   "at": "2026-12-17T20:41:46.243Z",
+   "secs": 9,
+   "added": {
+    "press": 0,
+    "photos": 0,
+    "videos": 0,
+    "notices": 4
+   },
+   "totals": {
+    "press": 25,
+    "photos": 24,
+    "videos": 29,
+    "notices": 196,
+    "slides": 23
+   },
+   "new": [
+    "Notice: ESIC Digital Life Certificate: Here's how to submit via Health Connect app using Aadhaar f",
+    "Notice: Mohammad Mohsin Moved From Medical Education to Labour Department as Additional Chief Secr",
+    "Notice: ESIC approves land for new hospitals and medical colleges in Leh, Haridwar, Varanasi and U",
+    "Notice: ESIC Faculty Recruitment 2026 Out for 153 Posts, Eligibility and Interview Schedule"
+   ],
+   "problems": [
+    "bms.org.in skipped: fetch failed",
+    "image skipped: https://www.bms.org.in/wp-content/uploads/2026/09/Photo-01-m fetch failed",
+    "cgit failed: fetch failed"
+   ],
+   "ok": false
+  },
+  {
    "at": "2026-12-16T23:11:25.137Z",
    "secs": 9,
    "added": {
@@ -1754,5 +1783,5 @@
    "ok": false
   }
  ],
- "updated": "2026-12-16T23:11:25.137Z"
+ "updated": "2026-12-17T20:41:46.243Z"
 }
