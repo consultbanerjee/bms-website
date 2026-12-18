@@ -1,9 +1,41 @@
 {
- "updated": "2026-12-17",
- "last_check": "2026-12-17T20:41:46.238Z",
- "checks": 110,
+ "updated": "2026-12-18",
+ "last_check": "2026-12-18T20:44:02.273Z",
+ "checks": 111,
  "note": "Curated by Claude on 15 Nov 2026 from public sources; the daily job adds auto-detected items.",
  "items": [
+  {
+   "id": "amxtghl0v0",
+   "auto": true,
+   "added": "2026-12-18T20:44:00.559Z",
+   "tags": [],
+   "pdf": "",
+   "urgent": false,
+   "date": "2026-12-18",
+   "jurisdiction": "Central",
+   "state": "",
+   "category": "Minimum Wages",
+   "title": "Coal India Wage-Board Employees Get 29.8% VDA From 1 December 2026 to 28 February 2027",
+   "summary": "Reported by PSU Connect. Open the notice for details and confirm in the official Gazette.",
+   "source": "https://news.google.com/rss/articles/CBMingFBVV95cUxOZUNaWWJ1SFVmUU13dzF3REVFbHhlMEd4M1NsVHh1LUNzeWNjcmxuaVZHNDZkSzAybk9vY1ZMTmZfRk1WaTVUSEtGMVdnLVVWQ01xQm9HMDRPSjA3Tlc3Y01hLUFrZkdnZk10STYySHlRMDRHZkFRN2ZJX0lzb2xBZV9hdHJYdTU3U2JScUtrUzlVMTZDdU9faktmSEZxQQ?oc=5",
+   "official": "https://labour.gov.in"
+  },
+  {
+   "id": "amxtghl7i1",
+   "auto": true,
+   "added": "2026-12-18T20:44:00.798Z",
+   "tags": [],
+   "pdf": "",
+   "urgent": false,
+   "date": "2026-12-18",
+   "jurisdiction": "Central",
+   "state": "",
+   "category": "EPFO / ESIC",
+   "title": "Ineligible for EPS, yet money is being deducted from salary? Here is how to fix the EPFO mismatch",
+   "summary": "Reported by Upstox. Open the notice for details and confirm in the official Gazette.",
+   "source": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxQYm56QVJtLWtveG5KT1h2bHFhV25CUDg3bC1XV0xrbkxhMW00bzd6UldHTkRFc0lyckYwaGgwNDlrcTJEYUVDeHR0YnpMU01VV0ZBSURwVDdMT3ktLXdGcTJieGt4ZXphVW1IREVBVzk1YzVnZTFDZnRGdU80aTJBOWdTaWdYWUtwdmE2N2sxRnE4SUM1MXlGSnNscS1mMlpBdUFsUmtfMUNvMzJ1WC1SdXpnVjJFUkdmUnlyUWpjS3lLdVRadGUzQ0xGbHNOMjdLam5rcjBWeURlbGduMlpEZzhxN1FQQzA1endvRUQ1dFdFeG4y?oc=5",
+   "official": "https://labour.gov.in"
+  },
   {
    "id": "amxs0ytra0",
    "auto": true,
@@ -2843,25 +2875,6 @@
    "curated": true
   },
   {
-   "id": "n011",
-   "date": "2026-11-01",
-   "approx": true,
-   "jurisdiction": "Central",
-   "state": "",
-   "category": "Tribunal",
-   "title": "CGIT special campaign for EPF appeals, 16–27 November 2026",
-   "summary": "Central Government Industrial Tribunal, Chennai has preponed listed EPF appeals for a special campaign; other CGIT benches have issued campaign notices too.",
-   "source": "https://apps.labour.gov.in/cgit/notices-circulars",
-   "official": "https://apps.labour.gov.in/cgit/notices-circulars",
-   "pdf": "",
-   "tags": [
-    "CGIT",
-    "EPF appeals"
-   ],
-   "urgent": true,
-   "curated": true
-  },
-  {
    "id": "n003",
    "date": "2026-11-01",
    "approx": false,
@@ -2881,21 +2894,22 @@
    "curated": true
   },
   {
-   "id": "n013",
-   "date": "2026-10-13",
-   "approx": false,
-   "jurisdiction": "State",
-   "state": "Mizoram",
-   "category": "Codes & Rules",
-   "title": "Mizoram notifies OSH and Social Security Code Rules, 2026",
-   "summary": "Gazette notifications of 13 Oct 2026 give Mizoram its own rules under two of the four Labour Codes.",
-   "source": "https://www.comply360.in/labor-law-library/gazette-notifications/",
-   "official": "https://egazette.gov.in",
+   "id": "n011",
+   "date": "2026-11-01",
+   "approx": true,
+   "jurisdiction": "Central",
+   "state": "",
+   "category": "Tribunal",
+   "title": "CGIT special campaign for EPF appeals, 16–27 November 2026",
+   "summary": "Central Government Industrial Tribunal, Chennai has preponed listed EPF appeals for a special campaign; other CGIT benches have issued campaign notices too.",
+   "source": "https://apps.labour.gov.in/cgit/notices-circulars",
+   "official": "https://apps.labour.gov.in/cgit/notices-circulars",
    "pdf": "",
    "tags": [
-    "State rules"
+    "CGIT",
+    "EPF appeals"
    ],
-   "urgent": false,
+   "urgent": true,
    "curated": true
   },
   {
@@ -2915,6 +2929,24 @@
     "Deadline"
    ],
    "urgent": true,
+   "curated": true
+  },
+  {
+   "id": "n013",
+   "date": "2026-10-13",
+   "approx": false,
+   "jurisdiction": "State",
+   "state": "Mizoram",
+   "category": "Codes & Rules",
+   "title": "Mizoram notifies OSH and Social Security Code Rules, 2026",
+   "summary": "Gazette notifications of 13 Oct 2026 give Mizoram its own rules under two of the four Labour Codes.",
+   "source": "https://www.comply360.in/labor-law-library/gazette-notifications/",
+   "official": "https://egazette.gov.in",
+   "pdf": "",
+   "tags": [
+    "State rules"
+   ],
+   "urgent": false,
    "curated": true
   },
   {
