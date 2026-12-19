@@ -1,9 +1,25 @@
 {
- "updated": "2026-12-18",
- "last_check": "2026-12-18T20:44:02.273Z",
- "checks": 111,
+ "updated": "2026-12-19",
+ "last_check": "2026-12-19T19:55:47.803Z",
+ "checks": 112,
  "note": "Curated by Claude on 15 Nov 2026 from public sources; the daily job adds auto-detected items.",
  "items": [
+  {
+   "id": "amxuu7f3r0",
+   "auto": true,
+   "added": "2026-12-19T19:55:47.127Z",
+   "tags": [],
+   "pdf": "",
+   "urgent": false,
+   "date": "2026-12-19",
+   "jurisdiction": "Central",
+   "state": "",
+   "category": "Gazette",
+   "title": "Labour commissioner summons OMDC over salary dues to 370 staff",
+   "summary": "Reported by The Times of India. Open the notice for details and confirm in the official Gazette.",
+   "source": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNdmxDVU5NckFUcjhxZjRyMFpOR0hfMjczQ1psci1BT3VEakV4cVhaUWFPTElvaTdQazNjbTVVRm5sVzhLYk9NZ3FnMDJ0YVA3TEFKbVFMQ19EYmQ2OWJUU0xIVTNsZ2hWNzVMTm9maVZ2cGlBOWFPQVJSbWQwMERhYVFlTjllZXptUzk1Tk04MzVWZUwtWEZocllKOFQ0UC14M3ExMGtRdjdFRVZVNjZsSUJ0cGdtX0U5YWZaOWxuSW1wODZ2cmFuQmpZYVJITjMyZWdCZkJfOHTSAd4BQVVfeXFMUFphcFlwaDRvZkVseTRXY1J2ZWZnVk1tclZOYklYeU1JMk9YNEhKY2NaaWxTNm4yMXlSd3V0MDA2ZU9ZUTNrdmZkT0x4MDl2VkRobVlVdFVYY1gyemtnbDJseE56S0E3UVBadHdoQjQ5RV9EY1hDZWt3dEVsckZMT1BJVmd2U01RWjV5SURRd1lCU3M0VG8zeUo5RnplMGVkQ2NUeklXUnUzd3Z3TC1FbUhiMnd2ejlubk5YNUxidUJfZURVaUljY1VaTFpzLWNpRlozTVBxSFE2cWtjRGp3?oc=5",
+   "official": "https://labour.gov.in"
+  },
   {
    "id": "amxtghl0v0",
    "auto": true,
@@ -66,6 +82,22 @@
    "title": "Mohammad Mohsin Moved From Medical Education to Labour Department as Additional Chief Secretary",
    "summary": "Reported by The Bengaluru Live. Open the notice for details and confirm in the official Gazette.",
    "source": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNR0o1dVNjTmsyZkpxbW90YzFoaWZIc28ydVZDd2RDczlQVk1CdXgydWRXMWo4bjN0RVFFdldiNDhyd1RfV21qZVlWeGsyanFrQ0NaNUJ2Q2dVREVTY215TFRTT0FnV09yOTU4MGNzaXg2c3U2Y1hHYmg1YUhGcG1RMlUzcXF5eFByaGY2Zll4WjY2dFNSWEtGMHJRUG5HQ3FzWmJ6a0JsTjBDTTdfdTFmeTN2bjB6dDRvSF94NVZITTFXZw?oc=5",
+   "official": "https://labour.gov.in"
+  },
+  {
+   "id": "amxuu7f3r1",
+   "auto": true,
+   "added": "2026-12-19T19:55:47.127Z",
+   "tags": [],
+   "pdf": "",
+   "urgent": false,
+   "date": "2026-12-17",
+   "jurisdiction": "Central",
+   "state": "",
+   "category": "Wages / Bonus",
+   "title": "Bombay High Court Dismisses Writ Petition Challenging Gratuity Order Due to Availability of Alternative Remedy Under Section 7(7) of Payment of Gratuity Act, 19",
+   "summary": "Reported by Lawtext. Open the notice for details and confirm in the official Gazette.",
+   "source": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE11aUp2cVJHMHV2YW5hZ3N0RmVaZEx6ZWxQUEtiYldaMThLR3pYaU5TMjFFajR3ZUkyZm5FcU9IblRLeFMtNGpySndPMTFCWHRjdkhuNWJKOWp1eFNid250bjFtdXlxNDVE?oc=5",
    "official": "https://labour.gov.in"
   },
   {
@@ -2875,25 +2907,6 @@
    "curated": true
   },
   {
-   "id": "n003",
-   "date": "2026-11-01",
-   "approx": false,
-   "jurisdiction": "Central",
-   "state": "",
-   "category": "EPFO / ESIC",
-   "title": "EPFO: WhatsApp services and automatic settlement of inoperative accounts",
-   "summary": "From 1 Nov 2026 members can get balance and passbook on WhatsApp; inoperative EPF accounts are settled automatically (PIB release 2331157).",
-   "source": "https://www.corplawupdates.in/updates/epfo-ecr-filing-guide",
-   "official": "https://www.epfindia.gov.in",
-   "pdf": "",
-   "tags": [
-    "EPFO",
-    "Members"
-   ],
-   "urgent": false,
-   "curated": true
-  },
-  {
    "id": "n011",
    "date": "2026-11-01",
    "approx": true,
@@ -2913,22 +2926,22 @@
    "curated": true
   },
   {
-   "id": "n004",
-   "date": "2026-10-13",
+   "id": "n003",
+   "date": "2026-11-01",
    "approx": false,
    "jurisdiction": "Central",
    "state": "",
    "category": "EPFO / ESIC",
-   "title": "EPFO: ECR due date for September 2026 extended to 31 October",
-   "summary": "One-time extension from 15 October. For October 2026 wages the due date is Sunday 15 November 2026; no extension announced.",
+   "title": "EPFO: WhatsApp services and automatic settlement of inoperative accounts",
+   "summary": "From 1 Nov 2026 members can get balance and passbook on WhatsApp; inoperative EPF accounts are settled automatically (PIB release 2331157).",
    "source": "https://www.corplawupdates.in/updates/epfo-ecr-filing-guide",
    "official": "https://www.epfindia.gov.in",
    "pdf": "",
    "tags": [
     "EPFO",
-    "Deadline"
+    "Members"
    ],
-   "urgent": true,
+   "urgent": false,
    "curated": true
   },
   {
@@ -2947,6 +2960,25 @@
     "State rules"
    ],
    "urgent": false,
+   "curated": true
+  },
+  {
+   "id": "n004",
+   "date": "2026-10-13",
+   "approx": false,
+   "jurisdiction": "Central",
+   "state": "",
+   "category": "EPFO / ESIC",
+   "title": "EPFO: ECR due date for September 2026 extended to 31 October",
+   "summary": "One-time extension from 15 October. For October 2026 wages the due date is Sunday 15 November 2026; no extension announced.",
+   "source": "https://www.corplawupdates.in/updates/epfo-ecr-filing-guide",
+   "official": "https://www.epfindia.gov.in",
+   "pdf": "",
+   "tags": [
+    "EPFO",
+    "Deadline"
+   ],
+   "urgent": true,
    "curated": true
   },
   {
