@@ -1,6 +1,32 @@
 {
  "runs": [
   {
+   "at": "2026-12-20T06:45:43.608Z",
+   "secs": 4,
+   "added": {
+    "press": 0,
+    "photos": 0,
+    "videos": 0,
+    "notices": 1
+   },
+   "totals": {
+    "press": 25,
+    "photos": 24,
+    "videos": 29,
+    "notices": 201,
+    "slides": 23
+   },
+   "new": [
+    "Notice: ESIC Notifies Employees’ State Insurance (General) Regulations, Introduces Revised Registr"
+   ],
+   "problems": [
+    "bms.org.in skipped: fetch failed",
+    "image skipped: https://www.bms.org.in/wp-content/uploads/2026/09/Photo-01-m fetch failed",
+    "cgit failed: fetch failed"
+   ],
+   "ok": false
+  },
+  {
    "at": "2026-12-19T19:55:47.808Z",
    "secs": 4,
    "added": {
@@ -1836,5 +1862,5 @@
    "ok": false
   }
  ],
- "updated": "2026-12-19T19:55:47.808Z"
+ "updated": "2026-12-20T06:45:43.608Z"
 }
