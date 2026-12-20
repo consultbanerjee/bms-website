@@ -1,6 +1,31 @@
 {
  "runs": [
   {
+   "at": "2026-12-20T20:14:18.647Z",
+   "secs": 6,
+   "added": {
+    "press": 0,
+    "photos": 0,
+    "videos": 0,
+    "notices": 1
+   },
+   "totals": {
+    "press": 25,
+    "photos": 24,
+    "videos": 29,
+    "notices": 202,
+    "slides": 23
+   },
+   "new": [
+    "Notice: Health minister orders probe into ESIC procurement system, denies kin were involved in gov"
+   ],
+   "problems": [
+    "image skipped: https://www.bms.org.in/wp-content/uploads/2026/09/Photo-01-m download 404",
+    "cgit failed: fetch failed"
+   ],
+   "ok": false
+  },
+  {
    "at": "2026-12-20T06:45:43.608Z",
    "secs": 4,
    "added": {
@@ -1862,5 +1887,5 @@
    "ok": false
   }
  ],
- "updated": "2026-12-20T06:45:43.608Z"
+ "updated": "2026-12-20T20:14:18.647Z"
 }
