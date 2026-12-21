@@ -1,6 +1,33 @@
 {
  "runs": [
   {
+   "at": "2026-12-21T23:11:40.003Z",
+   "secs": 4,
+   "added": {
+    "press": 0,
+    "photos": 0,
+    "videos": 0,
+    "notices": 2
+   },
+   "totals": {
+    "press": 25,
+    "photos": 24,
+    "videos": 29,
+    "notices": 204,
+    "slides": 23
+   },
+   "new": [
+    "Notice: Karnataka Govt’s Refusal to Hand Over Mangaluru ESI Hospital to ESIC Shows Disregard for W",
+    "Notice: ESIC Launches VRS Insight Open CS2 Rankings Tracker"
+   ],
+   "problems": [
+    "bms.org.in skipped: fetch failed",
+    "image skipped: https://www.bms.org.in/wp-content/uploads/2026/09/Photo-01-m fetch failed",
+    "cgit failed: fetch failed"
+   ],
+   "ok": false
+  },
+  {
    "at": "2026-12-20T20:14:18.647Z",
    "secs": 6,
    "added": {
@@ -1887,5 +1914,5 @@
    "ok": false
   }
  ],
- "updated": "2026-12-20T20:14:18.647Z"
+ "updated": "2026-12-21T23:11:40.003Z"
 }
