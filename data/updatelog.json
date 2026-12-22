@@ -1,6 +1,39 @@
 {
  "runs": [
   {
+   "at": "2026-12-22T21:38:23.410Z",
+   "secs": 7,
+   "added": {
+    "press": 0,
+    "photos": 0,
+    "videos": 0,
+    "notices": 9
+   },
+   "totals": {
+    "press": 25,
+    "photos": 24,
+    "videos": 29,
+    "notices": 213,
+    "slides": 23
+   },
+   "new": [
+    "Notice: EPZ wage board formed to set new minimum wages for 5.61 lakh workers",
+    "Notice: Govt forms minimum wage board for EPZ workers",
+    "Notice: EPFO clears 99.2% higher pension applications, issues 1.53 lakh PPOs: What next?",
+    "Notice: The circular 'word of the year' economy",
+    "Notice: Delhi HC Directs Fresh Adjudication of EPF Damages and Interest",
+    "Notice: State govt refuses ESIC takeover of Mangaluru ESI Hospital: MP",
+    "Notice: ESIC's new daily VRS tracker puts FURIA at No. 1 before Valve's January rankings update",
+    "Notice: Karnataka government decides against handing over Mangaluru ESI hospital to ESIC",
+    "Notice: UFBU Approaches Chief Labour Commissioner Over IBA's Leave Without Pay Directive for Sunda"
+   ],
+   "problems": [
+    "image skipped: https://www.bms.org.in/wp-content/uploads/2026/09/Photo-01-m download 404",
+    "cgit failed: fetch failed"
+   ],
+   "ok": false
+  },
+  {
    "at": "2026-12-21T23:11:40.003Z",
    "secs": 4,
    "added": {
@@ -1914,5 +1947,5 @@
    "ok": false
   }
  ],
- "updated": "2026-12-21T23:11:40.003Z"
+ "updated": "2026-12-22T21:38:23.410Z"
 }
