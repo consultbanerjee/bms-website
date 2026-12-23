@@ -1,6 +1,42 @@
 {
  "runs": [
   {
+   "at": "2026-12-23T21:27:42.473Z",
+   "secs": 9,
+   "added": {
+    "press": 0,
+    "photos": 0,
+    "videos": 0,
+    "notices": 12
+   },
+   "totals": {
+    "press": 25,
+    "photos": 24,
+    "videos": 29,
+    "notices": 221,
+    "slides": 23
+   },
+   "new": [
+    "Notice: ESIC Recovery Officer Acquitted: Delhi HC Says Hand Wash Does Not Prove Acceptance",
+    "Notice: Karnataka rejects ESIC takeover proposal for Mangaluru Hospital, MP expresses concern",
+    "Notice: KP orders 113 newspapers to pay Rs40,000 minimum wage",
+    "Notice: Chief Labour Commissioner (Central) engages with Central Public Works Department to streng",
+    "Notice: EPFO Hosts Benchmarking And Knowledge Exchange Programme For National Social Security Fund",
+    "Notice: CGIT: CGIT, CHENNAI - PRESIDING OFFICER ON LEAVE FROM 28.12.2026 TO 31.12.2026",
+    "Notice: CGIT: CGIT, Chennai - Additional Cause List on 23.12.2026 for Camp Court at Coimbatore",
+    "Notice: CGIT: NOTICE CGIT JABALPUR 18.12.2026",
+    "Notice: CGIT: PRESIDING OFFICER, CGIT NO. 1, DHANBAD WILL BE IN CGIT NO. 2, DHANBAD ON SPECIAL CAM",
+    "Notice: CGIT: CGIT, Chennai - Cause List for Camp Court at Coimbatore (23.12.2026 and 24.12.2026)",
+    "Notice: CGIT: Updated Case List of CGIT-2, Mumbai for Special Campaign- 14.12.2026 to 18.12.2026",
+    "Notice: Minimum wage board for EPZ workers formed"
+   ],
+   "problems": [
+    "bms.org.in skipped: fetch failed",
+    "image skipped: https://www.bms.org.in/wp-content/uploads/2026/09/Photo-01-m fetch failed"
+   ],
+   "ok": false
+  },
+  {
    "at": "2026-12-22T21:38:23.410Z",
    "secs": 7,
    "added": {
@@ -1947,5 +1983,5 @@
    "ok": false
   }
  ],
- "updated": "2026-12-22T21:38:23.410Z"
+ "updated": "2026-12-23T21:27:42.473Z"
 }
