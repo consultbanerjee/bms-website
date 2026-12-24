@@ -1,6 +1,42 @@
 {
  "runs": [
   {
+   "at": "2026-12-24T21:23:36.167Z",
+   "secs": 7,
+   "added": {
+    "press": 0,
+    "photos": 0,
+    "videos": 0,
+    "notices": 13
+   },
+   "totals": {
+    "press": 25,
+    "photos": 24,
+    "videos": 29,
+    "notices": 221,
+    "slides": 23
+   },
+   "new": [
+    "Notice: Govt extends EPFO Amnesty Scheme deadline to June 28",
+    "Notice: EPFO Amnesty Scheme Deadline Extended To 2027",
+    "Notice: EPFO Amnesty Scheme For PF Trusts 2026 Extended By Six Months, New Deadline Set For June 2",
+    "Notice: EPFO extends PF trust amnesty scheme: Who gets 6 more months?",
+    "Notice: EPFO Amnesty Scheme 2026 Extended by Six Months: New Deadline June 28, 2027",
+    "Notice: EPFO Amnesty Scheme Gets Extension Till June 28, 2027, PF Trusts Get Fresh Window To Fix C",
+    "Notice: Govt extends EPFO Amnesty Scheme 2026 By Six Months; PF Trusts Get Until June 28, 2027 To ",
+    "Notice: Parliamentary panel seeks early hike in ₹21,000 ESIC wage ceiling after EPF limit raised t",
+    "Notice: Parliamentary panel seeks hike in Rs 1,000 EPS-95 minimum pension, early revision of ESIC ",
+    "Notice: Parliament panel urges hike in EPS-95 pension, swift ESIC wage ceiling review",
+    "Notice: ESIC and Polymarket disrupt esports forfeit manipulation",
+    "Notice: KP orders 113 newspapers to pay Rs 40,000 minimum wage",
+    "Notice: One year on, India's Labour Codes face their real test at the workplace"
+   ],
+   "problems": [
+    "image skipped: https://www.bms.org.in/wp-content/uploads/2026/09/Photo-01-m download 404"
+   ],
+   "ok": false
+  },
+  {
    "at": "2026-12-23T21:27:42.473Z",
    "secs": 9,
    "added": {
@@ -1983,5 +2019,5 @@
    "ok": false
   }
  ],
- "updated": "2026-12-23T21:27:42.473Z"
+ "updated": "2026-12-24T21:23:36.167Z"
 }
