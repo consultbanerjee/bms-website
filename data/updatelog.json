@@ -1,6 +1,32 @@
 {
  "runs": [
   {
+   "at": "2026-12-25T21:26:52.991Z",
+   "secs": 6,
+   "added": {
+    "press": 0,
+    "photos": 0,
+    "videos": 0,
+    "notices": 3
+   },
+   "totals": {
+    "press": 25,
+    "photos": 24,
+    "videos": 29,
+    "notices": 221,
+    "slides": 23
+   },
+   "new": [
+    "Notice: New Labour Codes: How salary, PF, gratuity and leave rules changed; what to expect in 2027",
+    "Notice: Big relief for employers and trusts: EPFO extends provident fund amnesty scheme by 6 month",
+    "Notice: More time to settle pending EPFO cases: VISHWAS Scheme, 2026 extended by six months until "
+   ],
+   "problems": [
+    "image skipped: https://www.bms.org.in/wp-content/uploads/2026/09/Photo-01-m download 404"
+   ],
+   "ok": false
+  },
+  {
    "at": "2026-12-24T21:23:36.167Z",
    "secs": 7,
    "added": {
@@ -2019,5 +2045,5 @@
    "ok": false
   }
  ],
- "updated": "2026-12-24T21:23:36.167Z"
+ "updated": "2026-12-25T21:26:52.991Z"
 }

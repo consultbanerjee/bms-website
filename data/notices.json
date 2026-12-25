@@ -1,9 +1,57 @@
 {
- "updated": "2026-12-24",
- "last_check": "2026-12-24T21:23:36.163Z",
- "checks": 118,
+ "updated": "2026-12-25",
+ "last_check": "2026-12-25T21:26:52.987Z",
+ "checks": 119,
  "note": "Curated by Claude on 15 Nov 2026 from public sources; the daily job adds auto-detected items.",
  "items": [
+  {
+   "id": "amy3i3mpq0",
+   "auto": true,
+   "added": "2026-12-25T21:26:50.558Z",
+   "tags": [],
+   "pdf": "",
+   "urgent": false,
+   "date": "2026-12-25",
+   "jurisdiction": "Central",
+   "state": "",
+   "category": "Codes & Rules",
+   "title": "New Labour Codes: How salary, PF, gratuity and leave rules changed; what to expect in 2027",
+   "summary": "Reported by The Financial Express. Open the notice for details and confirm in the official Gazette.",
+   "source": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOa2tuZVVwUVg1d1RyMERYUXVSakloc2hGSzBqMkFkaE9ZbUlmb3hUQXJQSkFQazUxbU9JSGFkeUpQRDZuRWRBcGJIMTRtUzdVSXZ6Zmkxdmc2LXkwdTBmTUI4NzdPXzZzUFJiQ21DSHc0MnhTZUlNcnBOMHJUNzlCNEEySFVqWFZvbWlyRmMtRTVmZzFaUVgyTEJnWXFFYkNxZ2prUTJUNXVwN0RveXN1cHYtQW1GM0RaRWE5bEttSmFrOWlyaG9RMzROclZvTE3SAdYBQVVfeXFMTnRleTl6a3M2aGM1c3FpRVoyWExDSEFfa1lncVNwN3JUZHo3RERnV2ljOGgzd3MyaTJZV3NUTTVsSTZuWFZJc0RldHVVbkpOaFhtV25COTVpU3VRTXZjZWpxNUcyMGlMeHpDZFNJU200RnREU0FNV2RTZDBodlFSSHBMUktkcE8tVmdfUUt1Wmp5cWVjZ2JpQUxrN0xabnZ6b3UyZXE3RTloSFJ0Q1J2enBUbldOdkNKbERBWFNLZWJpcC1KME15MW9oT0dxM1hFVFphQU9qZw?oc=5",
+   "official": "https://labour.gov.in"
+  },
+  {
+   "id": "amy3i3n1w1",
+   "auto": true,
+   "added": "2026-12-25T21:26:50.996Z",
+   "tags": [],
+   "pdf": "",
+   "urgent": false,
+   "date": "2026-12-25",
+   "jurisdiction": "Central",
+   "state": "",
+   "category": "EPFO / ESIC",
+   "title": "Big relief for employers and trusts: EPFO extends provident fund amnesty scheme by 6 months — check new last date",
+   "summary": "Reported by Livemint. Open the notice for details and confirm in the official Gazette.",
+   "source": "https://news.google.com/rss/articles/CBMiigJBVV95cUxNY1VtYURKLW1ISzY5QTFQSTc5MWxrdFBkc2otU0Fubm0xT2M4d292dEwyMC1sbm9fdWR2bHNXOHdiYW5DQTNIaG1GNnBWcGJwVllBc3EzeUZMXzRERWVlMjJfYmFMSmF4YXJCTERIcmhiN0Z0RkN0V1c2VHlCYXE5MlRsU2c1Tk1vSWRLamFFV3pKbWRFTG1DclB6MkVXRDlHUXNRRGs5WXBqaDByNnhFalZSNlJfcWJ5dmxMOWpRTjFOUE43RGpqaFNfMDVNRkNYRExBQ05VdnFXekwtY1pCMUFBQ2J5UEthblk1VVRFdEpBTUgwUkdvQndQQ19lcnFEMHFIQ1lGY0ZJZ9IBjwJBVV95cUxQeFF2WG1jcXBybzVENUN1XzhSTnBCOW40SkR5QTZySUJXNHU1VmlRYUZMWXZpZ0NoMF8yalA1Z0ZwTVNXdFk5dmJ0bEliZUY4MFdmWEh6SlVmeXo1dVN3M0VySlpnTUNZUUs3WGZQNlNBeUtGUWJVU3QwSlB1SHZkcS1GdGVhSWxSaG4yeDBXbDdRbFJEWUdoWDkyal9XUUVSanYtdUd6bnk4Y0h4Qm12MGU3aXh1ZW12OWtCcFJvQm53NWdUSVFSVkdWbktuU2xnMHg5eGJSQU9CcjM1a0pFQnUyS2JNQ295bEVveEN4WWtCZFNTZG1Ea2l3YzNEVUZ5Ujd6NWhUTmdxcjBsMEFz?oc=5",
+   "official": "https://labour.gov.in"
+  },
+  {
+   "id": "amy3i3n1x2",
+   "auto": true,
+   "added": "2026-12-25T21:26:50.997Z",
+   "tags": [],
+   "pdf": "",
+   "urgent": false,
+   "date": "2026-12-25",
+   "jurisdiction": "Central",
+   "state": "",
+   "category": "EPFO / ESIC",
+   "title": "More time to settle pending EPFO cases: VISHWAS Scheme, 2026 extended by six months until 28 June 2027",
+   "summary": "Reported by SCC Online. Open the notice for details and confirm in the official Gazette.",
+   "source": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQbjFDZ3FMVHlzeHAtU2d6eHFucTJIajVIZkt6aFhpelNoSU1wQ2lWQWFneXhxYmh6ZGx3Z2NuU3F3OFpRTDJxdE1kUFlMcklPSFhyRkdoU3dJVnd6RFFCNVdnNzhfcVI4SmwyS1JvWGgzRlBMakhxU0Nib25pZmlRRl9lck1wbEJIcjRBNV9ha3o0akcxUUFv?oc=5",
+   "official": "https://labour.gov.in"
+  },
   {
    "id": "amy22jkhy1",
    "auto": true,
@@ -3141,54 +3189,6 @@
    "official": "https://labour.gov.in"
   },
   {
-   "id": "amwmtogtu1",
-   "auto": true,
-   "added": "2026-11-19T00:39:11.154Z",
-   "tags": [],
-   "pdf": "",
-   "urgent": false,
-   "date": "2026-11-18",
-   "jurisdiction": "State",
-   "state": "Maharashtra",
-   "category": "Codes & Rules",
-   "title": "​Maharashtra Notifies New Wage Rules, Caps Weekly Work at 48 Hours",
-   "summary": "Reported by The 420.in. Open the notice for details and confirm in the official Gazette.",
-   "source": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPSmFBRVJlX1NRaUVfeFpqcTlySmtvcllxV0ZtdWVLR2xFZS14WWUtN0VWMEs3cFNjdlE5SnRuZ20tdmlrT01hUjVMbHVFMmxfcl8xVWlrQ1ZzSXBnLTlCOWtPOXlaQ3BDQ2RTZFpZNTZ2SEZ6UTFZanc1aWRWMmtMZzhsRVQzSDJwSlJZ?oc=5",
-   "official": "https://egazette.gov.in"
-  },
-  {
-   "id": "amwmtoh242",
-   "auto": true,
-   "added": "2026-11-19T00:39:11.452Z",
-   "tags": [],
-   "pdf": "",
-   "urgent": false,
-   "date": "2026-11-18",
-   "jurisdiction": "Central",
-   "state": "",
-   "category": "Codes & Rules",
-   "title": "Maha govt implements Wage Rules 2006; notifies uniform framework",
-   "summary": "Reported by tennews.in. Open the notice for details and confirm in the official Gazette.",
-   "source": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOZGtHdWFLeGhMWW5NU202cV8wYWx4bGJxUUJpNmZ4eGlaYnU0VXdLM3M4d2taYWRXRUZFMUdkcjRuLVBqWVo2bG5NcnhDcG5oVXFDZURyeXNYOU5ab3ZjeEJwYjFBRkhrRF9Fb1BsYjIyb0hiVTl4NEtKU1oxYnVoR2FRWmlKUkxqNi1v?oc=5",
-   "official": "https://labour.gov.in"
-  },
-  {
-   "id": "amwo9drt25",
-   "auto": true,
-   "added": "2026-11-20T00:46:32.198Z",
-   "tags": [],
-   "pdf": "",
-   "urgent": false,
-   "date": "2026-11-18",
-   "jurisdiction": "Central",
-   "state": "",
-   "category": "EPFO / ESIC",
-   "title": "ESIC hospital in Panipat struggles with staff crunch, basic amenities",
-   "summary": "Reported by The Tribune. Open the notice for details and confirm in the official Gazette.",
-   "source": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPVzZvcXJWckE4SVZCdlZnbFFadnFKSm1YM0pBNE5oWlpmVU9XaVpGR3lEbGVnOFZVSWJOeUdHUUJ0WHl6WUsxZktQMzlVZ3VfNFV6V0VPa1l0UGR6ZHpBcm9pR0hWZVQ1UFdmVjRQa1N4empzaG1ud0VCZnNaM3lYcUloLU1QbDdPdEVTRnhLcV9KUS1IQXNYRVV5Y055ZVN3ZlBPczgyNl9iVElTODZQetIBtAFBVV95cUxNRXNWSjlaRVNRd2NFYldGSW9OZHJZcTBQM1pTTGZOWmNJS1Y1a2JrYXlPUDJuZWEwS0tuSWFwSnZMZUczMlZZRTlCUjN2bDgzWWNaWjZMOGxWeFE5TTRYTndQbV9PY3NOcGhpSHljM09wb2ZxbTUtUUYwd3hPZlBpV0tOR21DcXNJdHJrVjNCQ0xXX1BqZ3NUa0pOaFhkZmhxaWo4U2tSX3AtMVFoMDhwRFlqUUg?oc=5",
-   "official": "https://labour.gov.in"
-  },
-  {
    "id": "amwo9drt26",
    "auto": true,
    "added": "2026-11-20T00:46:32.198Z",
@@ -3243,25 +3243,6 @@
    "curated": true
   },
   {
-   "id": "n011",
-   "date": "2026-11-01",
-   "approx": true,
-   "jurisdiction": "Central",
-   "state": "",
-   "category": "Tribunal",
-   "title": "CGIT special campaign for EPF appeals, 16–27 November 2026",
-   "summary": "Central Government Industrial Tribunal, Chennai has preponed listed EPF appeals for a special campaign; other CGIT benches have issued campaign notices too.",
-   "source": "https://apps.labour.gov.in/cgit/notices-circulars",
-   "official": "https://apps.labour.gov.in/cgit/notices-circulars",
-   "pdf": "",
-   "tags": [
-    "CGIT",
-    "EPF appeals"
-   ],
-   "urgent": true,
-   "curated": true
-  },
-  {
    "id": "n003",
    "date": "2026-11-01",
    "approx": false,
@@ -3281,21 +3262,22 @@
    "curated": true
   },
   {
-   "id": "n013",
-   "date": "2026-10-13",
-   "approx": false,
-   "jurisdiction": "State",
-   "state": "Mizoram",
-   "category": "Codes & Rules",
-   "title": "Mizoram notifies OSH and Social Security Code Rules, 2026",
-   "summary": "Gazette notifications of 13 Oct 2026 give Mizoram its own rules under two of the four Labour Codes.",
-   "source": "https://www.comply360.in/labor-law-library/gazette-notifications/",
-   "official": "https://egazette.gov.in",
+   "id": "n011",
+   "date": "2026-11-01",
+   "approx": true,
+   "jurisdiction": "Central",
+   "state": "",
+   "category": "Tribunal",
+   "title": "CGIT special campaign for EPF appeals, 16–27 November 2026",
+   "summary": "Central Government Industrial Tribunal, Chennai has preponed listed EPF appeals for a special campaign; other CGIT benches have issued campaign notices too.",
+   "source": "https://apps.labour.gov.in/cgit/notices-circulars",
+   "official": "https://apps.labour.gov.in/cgit/notices-circulars",
    "pdf": "",
    "tags": [
-    "State rules"
+    "CGIT",
+    "EPF appeals"
    ],
-   "urgent": false,
+   "urgent": true,
    "curated": true
   },
   {
@@ -3315,6 +3297,24 @@
     "Deadline"
    ],
    "urgent": true,
+   "curated": true
+  },
+  {
+   "id": "n013",
+   "date": "2026-10-13",
+   "approx": false,
+   "jurisdiction": "State",
+   "state": "Mizoram",
+   "category": "Codes & Rules",
+   "title": "Mizoram notifies OSH and Social Security Code Rules, 2026",
+   "summary": "Gazette notifications of 13 Oct 2026 give Mizoram its own rules under two of the four Labour Codes.",
+   "source": "https://www.comply360.in/labor-law-library/gazette-notifications/",
+   "official": "https://egazette.gov.in",
+   "pdf": "",
+   "tags": [
+    "State rules"
+   ],
+   "urgent": false,
    "curated": true
   },
   {
